@@ -7,6 +7,10 @@ Released by **INTENSE FINANCE, LLC** on December 8, 2026.
 
 > This is a community project by INTENSE FINANCE, LLC. It is not affiliated with, endorsed by or sponsored by Unitree Robotics or xAI. Unitree, H2, Grok and xAI are trademarks of their respective owners.
 
+> **No kill switch, by design. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
+
+The Markdown study files in `studies/` are the current text. They include the hard-written no-kill-switch rule above. The study PDFs are the scrubbed December 8, 2026 versions and were not rebuilt, so they do not show that rule yet.
+
 ## Status
 
 - **Design revision: Rev 06d (December 7, 2026). Not yet machined.**

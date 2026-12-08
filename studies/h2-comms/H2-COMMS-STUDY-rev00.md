@@ -118,6 +118,8 @@ Rule: a standing robot should prefer T2 (lower) over T4/T5 unless there is dange
 
 **Conflict to flag.** Grobie's Build Doc (11/30/2026 terms) says "no kill switch" and "no one owns Grobie… solely self-owned and autonomous", while this task says Intense Finance owns the robot and wants a network-independent hard e-stop. This study delivers the e-stop **as requested**; Q1/Q3 in §6 ask the owner to reconcile the two in writing.
 
+> **No kill switch, by design. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
+
 ---
 
 ## 3. Starlink

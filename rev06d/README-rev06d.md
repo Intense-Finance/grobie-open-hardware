@@ -12,3 +12,5 @@ Rev 06d draws the options for four open items and lists the calls the Proprietor
 - CAD: `cad/*.stl` (51, option study, NOT FOR MANUFACTURE). Data: `work/*.json`. Scripts: `scripts/`.
 - To rebuild, run with `/workspace/grobie/.venv-rev06d/bin/python`: the `build_*`, then `make_sheets_rev06d.py`, `rerun_verify_rev06d.py`, `make_bom_register_rev06d.py`, `make_package_rev06d.py`.
 - Materials rule applied on the sheets: real glass only on rigid parts that do not move; moving parts get faceted polycarbonate shells with TPU over the joints; coat and structural shells are printed ASA or MJF PA12; every shell panel bolts to standard mounts (M3 heat-set + ISO 7380 M3x8, E3).
+
+> **No kill switch, by design. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.

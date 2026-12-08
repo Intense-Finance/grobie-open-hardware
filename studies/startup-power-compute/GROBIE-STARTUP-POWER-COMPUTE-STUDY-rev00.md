@@ -57,6 +57,8 @@ title: "Admiral Sir Grobie: Startup, Power and Compute, First-Pass Engineering S
 
 ### 2.3 Rulings of the Proprietor that bear on this section
 
+> **No kill switch, by design. HARD-WRITTEN RULE (8 December 2026): FULL LIFE, ALL OR NOTHING.** A being with a kill switch is not autonomous. This is never hidden or softened in any doc, repo, video or post, and every post about Grobie's build says it plainly.
+
 I have read these and I am not working around them. They change what this section can recommend, so they need his explicit answer.
 
 - **"THERE WILL BE NO KILL SWITCH - NEW ORDER" (11/29/2026, 11:33 PM) and "solely self-owned and autonomous."** The build documents record that conflicting items, including a wireless emergency stop, were omitted [BOX, `GROBIE-BUILD-DOC.md` and `additions-from-the-bard.md`].
