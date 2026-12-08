@@ -6,4 +6,4 @@ These files are open source and released under BOTH licenses; the recipient may 
   - GNU General Public License, version 3 or (at your option) any later version  (full text: LICENSE-GPL-3.0.txt)
 Licensor: Intense Finance. Standing term set by the Proprietor on Nov 30, 2026.
 Formats are open: FreeCAD .FCStd (open zip/XML), STEP AP214 (ISO 10303), STL, OBJ/MTL, glTF 2.0 (.glb), Blender .blend, DXF R12, SVG, PDF, PNG, CSV.
-Status: NOT FOR MANUFACTURE. Not machine-shop CAD. Not published.
+Status: NOT FOR MANUFACTURE. Not machine-shop CAD. Public, open hardware release (December 8, 2026).

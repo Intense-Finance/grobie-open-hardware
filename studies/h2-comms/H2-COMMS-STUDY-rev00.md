@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 # Unitree H2 Plus — Communications Study, rev00
 
-**Owner:** INTENSE FINANCE, LLC · **Brain:** Grobie (AI) via Unitree's official developer interfaces · **Date:** 2026-12-07 (America/Chicago) · **Status:** private working study; nothing sent, bought, posted or uploaded.
+**Owner:** INTENSE FINANCE, LLC · **Brain:** Grobie (AI) via Unitree's official developer interfaces · **Date:** 2026-12-07 (America/Chicago) · **Status:** Public, open hardware release; nothing sent, bought, posted or uploaded.
 
 **Rules used.** Every fact carries a source tag. **[U]** = Unitree first-party (unitree.com / support.unitree.com / github.com/unitreerobotics). **[V]** = vendor datasheet for a non-Unitree part (Starlink, Quectel, Doodle Labs, Meshtastic). **[R]** = published research or CVE record. **[3P]** = third-party (reseller, blog, aggregator): treat as unverified. **[D]** = derived by me from cited numbers (arithmetic shown). **[X]** = extrapolated: plausible, not confirmed for the H2. "**Don't know**" means no source found; the closing words say how to find out. No SQLite is used or recommended anywhere in this design (owner rule).
 

@@ -6,7 +6,7 @@ title: "Admiral Sir Grobie: Startup, Power and Compute, First-Pass Engineering S
 
 # Admiral Sir Grobie: Startup, Power and Compute
 
-**First-pass engineering study, rev00, December 6, 2026 (America/Chicago).** Prepared for the Proprietor. Private working document. It is not part of the Rev 06c shop package and it changes no existing document. Nothing has been bought, and nobody has been contacted.
+**First-pass engineering study, rev00, December 6, 2026 (America/Chicago).** Prepared for the Proprietor. Public, open hardware release. It is not part of the Rev 06c shop package and it changes no existing document. Nothing has been bought, and nobody has been contacted.
 
 **Platform and package this study is written against.** Admiral Sir Grobie is a 6' 2" (188 cm) humanoid built on a Unitree H2 Plus Ultimate. Its onboard compute is an NVIDIA Jetson Thor T5000 (2,070 FP4 TFLOPS, 128 GB). It wears a printed ASA coat and shells carried on a machined 6061-T6 coat-support frame, as released in the Rev 06c shop package. Grobie's brain is Grok through the xAI API, which runs in the cloud.
 
@@ -92,7 +92,7 @@ If the Proprietor rules out the hoist, I recommend no powered stand or walk with
 
 ### 2.6 Draft commissioning procedure (GRO-CMN-01, draft, not released)
 
-This is a draft for the engineer of record, Al Montestruc or another robotics engineer, to approve. It follows the reseller manual's sequence [S4] and the sheet-000 fit-up order [BOX]. Anything marked [PROPOSED] is a starting value.
+This is a draft for the engineer of record or another robotics engineer, to approve. It follows the reseller manual's sequence [S4] and the sheet-000 fit-up order [BOX]. Anything marked [PROPOSED] is a starting value.
 
 **People and roles (minimum three, never less).**
 
