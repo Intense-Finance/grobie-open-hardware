@@ -1,0 +1,1877 @@
+{
+ "wall_mm": 3.0,
+ "shell_volume_cm3": 3604.7,
+ "shell_mass_ASA_kg": 3.86,
+ "shell_mass_PA12_kg": 3.64,
+ "badge": {
+  "centre": [
+   149.3,
+   99.0,
+   1424.0
+  ],
+  "rim_dia": 95.0,
+  "field": [
+   76,
+   63
+  ],
+  "note": "from DET_LOG_yinyang_ring (CAD), upper-left chest (C3)"
+ },
+ "options": {
+  "P-A/F1": {
+   "panels": [
+    {
+     "panel": "SHL-003-T1-FL",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       551.2
+      ],
+      [
+       166.0,
+       264.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      329.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 350,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-FR",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -264.0,
+       551.2
+      ],
+      [
+       160.5,
+       -65.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      160.5,
+      199.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 233,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BL",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       0.0,
+       551.2
+      ],
+      [
+       0.0,
+       265.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 302,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BR",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       -265.0,
+       551.2
+      ],
+      [
+       0.0,
+       0.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 302,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FL",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       830.0
+      ],
+      [
+       161.2,
+       237.9,
+       1110.0
+      ]
+     ],
+     "extents": [
+      161.2,
+      302.9,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 332,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FR",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -237.9,
+       830.0
+      ],
+      [
+       155.0,
+       -65.0,
+       1110.0
+      ]
+     ],
+     "extents": [
+      155.0,
+      172.9,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 214,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BL",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       -155.5,
+       0.0,
+       830.0
+      ],
+      [
+       0.0,
+       237.7,
+       1110.0
+      ]
+     ],
+     "extents": [
+      155.5,
+      237.7,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 255,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BR",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       -155.5,
+       -237.7,
+       830.0
+      ],
+      [
+       0.0,
+       0.0,
+       1110.0
+      ]
+     ],
+     "extents": [
+      155.5,
+      237.7,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 255,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FL",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       1110.0
+      ],
+      [
+       159.7,
+       212.4,
+       1345.0
+      ]
+     ],
+     "extents": [
+      159.7,
+      277.4,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 266,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FR",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -212.4,
+       1110.0
+      ],
+      [
+       151.0,
+       -65.0,
+       1345.0
+      ]
+     ],
+     "extents": [
+      151.0,
+      147.4,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 167,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BL",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       -149.2,
+       0.0,
+       1110.0
+      ],
+      [
+       0.0,
+       210.7,
+       1345.0
+      ]
+     ],
+     "extents": [
+      149.2,
+      210.7,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BR",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       -149.2,
+       -210.7,
+       1110.0
+      ],
+      [
+       0.0,
+       0.0,
+       1345.0
+      ]
+     ],
+     "extents": [
+      149.2,
+      210.7,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 197,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-FL",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       1345.0
+      ],
+      [
+       159.8,
+       213.8,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      278.8,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 244,
+     "badge_cutout": true,
+     "badge_rim_to_nearest_seam_mm": 31.5
+    },
+    {
+     "panel": "SHL-003-T4-FR",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -213.8,
+       1345.0
+      ],
+      [
+       151.1,
+       -65.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      151.1,
+      148.8,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 147,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BL",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       0.0,
+       1345.0
+      ],
+      [
+       0.0,
+       215.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BR",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       -215.0,
+       1345.0
+      ],
+      [
+       0.0,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    }
+   ],
+   "n_panels": 16,
+   "all_fit_350": true,
+   "seam_lengths": {
+    "horizontal_tier_seams_mm": 3488,
+    "side_seams_mm": 2071,
+    "front_seam_mm": 1023,
+    "back_seam_mm": 1026,
+    "coat_to_cowl_edge_mm": 892
+   },
+   "total_panel_seam_mm": 7608,
+   "M3_inserts_if_every_seam_removable_at_80": 96,
+   "M3_inserts_coat_to_cowl_at_80": 12
+  },
+  "P-A/F2": {
+   "panels": [
+    {
+     "panel": "SHL-003-T1-FL",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       551.2
+      ],
+      [
+       166.0,
+       264.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      264.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 292,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-FR",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -264.0,
+       551.2
+      ],
+      [
+       166.0,
+       0.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      264.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 292,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BL",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       0.0,
+       551.2
+      ],
+      [
+       0.0,
+       265.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 302,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BR",
+     "z": [
+      551.2,
+      830.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       -265.0,
+       551.2
+      ],
+      [
+       0.0,
+       0.0,
+       830.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      278.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 302,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FL",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       830.0
+      ],
+      [
+       161.2,
+       237.9,
+       1110.0
+      ]
+     ],
+     "extents": [
+      161.2,
+      237.9,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 273,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FR",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -237.9,
+       830.0
+      ],
+      [
+       161.2,
+       0.0,
+       1110.0
+      ]
+     ],
+     "extents": [
+      161.2,
+      237.9,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 273,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BL",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       -155.5,
+       0.0,
+       830.0
+      ],
+      [
+       0.0,
+       237.7,
+       1110.0
+      ]
+     ],
+     "extents": [
+      155.5,
+      237.7,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 255,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BR",
+     "z": [
+      830.0,
+      1110.0
+     ],
+     "bounds": [
+      [
+       -155.5,
+       -237.7,
+       830.0
+      ],
+      [
+       0.0,
+       0.0,
+       1110.0
+      ]
+     ],
+     "extents": [
+      155.5,
+      237.7,
+      280.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 255,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FL",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       1110.0
+      ],
+      [
+       159.7,
+       212.4,
+       1345.0
+      ]
+     ],
+     "extents": [
+      159.7,
+      212.4,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 217,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FR",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -212.4,
+       1110.0
+      ],
+      [
+       159.7,
+       0.0,
+       1345.0
+      ]
+     ],
+     "extents": [
+      159.7,
+      212.4,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 217,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BL",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       -149.2,
+       0.0,
+       1110.0
+      ],
+      [
+       0.0,
+       210.7,
+       1345.0
+      ]
+     ],
+     "extents": [
+      149.2,
+      210.7,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BR",
+     "z": [
+      1110.0,
+      1345.0
+     ],
+     "bounds": [
+      [
+       -149.2,
+       -210.7,
+       1110.0
+      ],
+      [
+       0.0,
+       0.0,
+       1345.0
+      ]
+     ],
+     "extents": [
+      149.2,
+      210.7,
+      235.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 197,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-FL",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       1345.0
+      ],
+      [
+       159.8,
+       213.8,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      213.8,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 195,
+     "badge_cutout": true,
+     "badge_rim_to_nearest_seam_mm": 31.5
+    },
+    {
+     "panel": "SHL-003-T4-FR",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -213.8,
+       1345.0
+      ],
+      [
+       159.8,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      213.8,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 195,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BL",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       0.0,
+       1345.0
+      ],
+      [
+       0.0,
+       215.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BR",
+     "z": [
+      1345.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       -215.0,
+       1345.0
+      ],
+      [
+       0.0,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      215.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 198,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    }
+   ],
+   "n_panels": 16,
+   "all_fit_350": true,
+   "seam_lengths": {
+    "horizontal_tier_seams_mm": 3488,
+    "side_seams_mm": 2071,
+    "front_seam_mm": 1024,
+    "back_seam_mm": 1026,
+    "coat_to_cowl_edge_mm": 892
+   },
+   "total_panel_seam_mm": 7609,
+   "M3_inserts_if_every_seam_removable_at_80": 96,
+   "M3_inserts_coat_to_cowl_at_80": 12
+  },
+  "P-B/F1": {
+   "panels": [
+    {
+     "panel": "SHL-003-T1-FL",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       551.2
+      ],
+      [
+       166.0,
+       264.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      329.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 399,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-FR",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -264.0,
+       551.2
+      ],
+      [
+       160.5,
+       -65.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      160.5,
+      199.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 265,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BL",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       0.0,
+       551.2
+      ],
+      [
+       0.0,
+       265.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 342,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BR",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       -265.0,
+       551.2
+      ],
+      [
+       0.0,
+       0.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 342,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FL",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       870.0
+      ],
+      [
+       160.5,
+       234.2,
+       1190.0
+      ]
+     ],
+     "extents": [
+      160.5,
+      299.2,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 375,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FR",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -234.2,
+       870.0
+      ],
+      [
+       154.2,
+       -65.0,
+       1190.0
+      ]
+     ],
+     "extents": [
+      154.2,
+      169.2,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 240,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BL",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       -149.5,
+       0.0,
+       870.0
+      ],
+      [
+       0.0,
+       233.6,
+       1190.0
+      ]
+     ],
+     "extents": [
+      149.5,
+      233.6,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 281,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BR",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       -149.5,
+       -233.6,
+       870.0
+      ],
+      [
+       0.0,
+       0.0,
+       1190.0
+      ]
+     ],
+     "extents": [
+      149.5,
+      233.6,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 281,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FL",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       1190.0
+      ],
+      [
+       159.8,
+       207.6,
+       1360.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      272.6,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 191,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FR",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -207.6,
+       1190.0
+      ],
+      [
+       151.1,
+       -65.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      151.1,
+      142.6,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 120,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BL",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       -151.7,
+       0.0,
+       1190.0
+      ],
+      [
+       0.0,
+       206.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      151.7,
+      206.0,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 145,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BR",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       -151.7,
+       -206.0,
+       1190.0
+      ],
+      [
+       0.0,
+       0.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      151.7,
+      206.0,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 145,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-FL",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -65.0,
+       1360.0
+      ],
+      [
+       159.6,
+       213.8,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.6,
+      278.8,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 227,
+     "badge_cutout": true,
+     "badge_rim_to_nearest_seam_mm": 16.5
+    },
+    {
+     "panel": "SHL-003-T4-FR",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -213.8,
+       1360.0
+      ],
+      [
+       150.9,
+       -65.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      150.9,
+      148.8,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 136,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BL",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       0.0,
+       1360.0
+      ],
+      [
+       0.0,
+       215.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 185,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BR",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       -215.0,
+       1360.0
+      ],
+      [
+       0.0,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 185,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    }
+   ],
+   "n_panels": 16,
+   "all_fit_350": true,
+   "seam_lengths": {
+    "horizontal_tier_seams_mm": 3459,
+    "side_seams_mm": 2071,
+    "front_seam_mm": 1023,
+    "back_seam_mm": 1026,
+    "coat_to_cowl_edge_mm": 892
+   },
+   "total_panel_seam_mm": 7579,
+   "M3_inserts_if_every_seam_removable_at_80": 95,
+   "M3_inserts_coat_to_cowl_at_80": 12
+  },
+  "P-B/F2": {
+   "panels": [
+    {
+     "panel": "SHL-003-T1-FL",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       551.2
+      ],
+      [
+       166.0,
+       264.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      264.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 332,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-FR",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -264.0,
+       551.2
+      ],
+      [
+       166.0,
+       0.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      166.0,
+      264.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 332,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BL",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       0.0,
+       551.2
+      ],
+      [
+       0.0,
+       265.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 342,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T1-BR",
+     "z": [
+      551.2,
+      870.0
+     ],
+     "bounds": [
+      [
+       -186.0,
+       -265.0,
+       551.2
+      ],
+      [
+       0.0,
+       0.0,
+       870.0
+      ]
+     ],
+     "extents": [
+      186.0,
+      265.0,
+      318.8
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 342,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FL",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       870.0
+      ],
+      [
+       160.5,
+       234.2,
+       1190.0
+      ]
+     ],
+     "extents": [
+      160.5,
+      234.2,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 308,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-FR",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -234.2,
+       870.0
+      ],
+      [
+       160.5,
+       0.0,
+       1190.0
+      ]
+     ],
+     "extents": [
+      160.5,
+      234.2,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 308,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BL",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       -149.5,
+       0.0,
+       870.0
+      ],
+      [
+       0.0,
+       233.6,
+       1190.0
+      ]
+     ],
+     "extents": [
+      149.5,
+      233.6,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 281,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T2-BR",
+     "z": [
+      870.0,
+      1190.0
+     ],
+     "bounds": [
+      [
+       -149.5,
+       -233.6,
+       870.0
+      ],
+      [
+       0.0,
+       0.0,
+       1190.0
+      ]
+     ],
+     "extents": [
+      149.5,
+      233.6,
+      320.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 281,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FL",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       1190.0
+      ],
+      [
+       159.8,
+       207.6,
+       1360.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      207.6,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 155,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-FR",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -207.6,
+       1190.0
+      ],
+      [
+       159.8,
+       0.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      159.8,
+      207.6,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 155,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BL",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       -151.7,
+       0.0,
+       1190.0
+      ],
+      [
+       0.0,
+       206.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      151.7,
+      206.0,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 145,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T3-BR",
+     "z": [
+      1190.0,
+      1360.0
+     ],
+     "bounds": [
+      [
+       -151.7,
+       -206.0,
+       1190.0
+      ],
+      [
+       0.0,
+       0.0,
+       1360.0
+      ]
+     ],
+     "extents": [
+      151.7,
+      206.0,
+      170.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 145,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-FL",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       0.0,
+       1360.0
+      ],
+      [
+       159.6,
+       213.8,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.6,
+      213.8,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 182,
+     "badge_cutout": true,
+     "badge_rim_to_nearest_seam_mm": 16.5
+    },
+    {
+     "panel": "SHL-003-T4-FR",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       0.0,
+       -213.8,
+       1360.0
+      ],
+      [
+       159.6,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      159.6,
+      213.8,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 182,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BL",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       0.0,
+       1360.0
+      ],
+      [
+       0.0,
+       215.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 185,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    },
+    {
+     "panel": "SHL-003-T4-BR",
+     "z": [
+      1360.0,
+      1560.0
+     ],
+     "bounds": [
+      [
+       -154.5,
+       -215.0,
+       1360.0
+      ],
+      [
+       0.0,
+       0.0,
+       1560.0
+      ]
+     ],
+     "extents": [
+      154.5,
+      215.0,
+      200.0
+     ],
+     "fits_350": true,
+     "mass_ASA_g": 185,
+     "badge_cutout": false,
+     "badge_rim_to_nearest_seam_mm": null
+    }
+   ],
+   "n_panels": 16,
+   "all_fit_350": true,
+   "seam_lengths": {
+    "horizontal_tier_seams_mm": 3459,
+    "side_seams_mm": 2071,
+    "front_seam_mm": 1024,
+    "back_seam_mm": 1026,
+    "coat_to_cowl_edge_mm": 892
+   },
+   "total_panel_seam_mm": 7580,
+   "M3_inserts_if_every_seam_removable_at_80": 95,
+   "M3_inserts_coat_to_cowl_at_80": 12
+  }
+ }
+}

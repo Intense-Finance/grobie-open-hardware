@@ -1,0 +1,447 @@
+{
+ "option_B_caps": {
+  "L": {
+   "axis_centre": [
+    3.2,
+    112.9,
+    1561.6
+   ],
+   "axis": [
+    0.0,
+    0.964,
+    0.2659
+   ],
+   "pitch_link_r_max": 86.1,
+   "cap_inner_r": 94.1,
+   "cap_outer_r": 97.1,
+   "axial_span_s": [
+    -8.0,
+    61.5
+   ],
+   "roll_joint_s": 61.5
+  },
+  "R": {
+   "axis_centre": [
+    3.2,
+    -112.9,
+    1561.6
+   ],
+   "axis": [
+    0.0,
+    0.964,
+    -0.2659
+   ],
+   "pitch_link_r_max": 86.1,
+   "cap_inner_r": 94.1,
+   "cap_outer_r": 97.1,
+   "axial_span_s": [
+    -61.5,
+    8.0
+   ],
+   "roll_joint_s": -61.5
+  }
+ },
+ "method": "see header",
+ "params": {
+  "ZB": 1540.0,
+  "GROW": 6.0,
+  "WALL": 3.0,
+  "KO": 8.0,
+  "ZTOP": 1640.0,
+  "HEADKO": 12.0
+ },
+ "shoulder_keepout_L": {
+  "centre": [
+   3.17,
+   112.86,
+   1561.55
+  ],
+  "axis": [
+   0.0,
+   0.9640005735805119,
+   0.2659001582106412
+  ],
+  "s_range": [
+   -12.0,
+   114.0
+  ],
+  "r_max": 165.27326364062515
+ },
+ "shoulder_keepout_R": {
+  "centre": [
+   3.17,
+   -112.86,
+   1561.55
+  ],
+  "axis": [
+   0.0,
+   0.9640005735805119,
+   -0.2659001582106412
+  ],
+  "s_range": [
+   -113.0,
+   13.0
+  ],
+  "r_max": 165.27544803997088
+ },
+ "head_sweep_lowest_Z_full_limits": 1573.9,
+ "head_cut_surface_min_Z": 1561.9,
+ "options": {
+  "butt_Z1560": {
+   "A1_one_piece": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -109.9,
+       -99.8,
+       1560.0
+      ],
+      [
+       94.2,
+       100.8,
+       1640.0
+      ]
+     ],
+     "extents": [
+      204.1,
+      200.6,
+      80.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 79.2,
+     "mass_ASA_g": 85,
+     "mass_PA12_g": 80
+    }
+   ],
+   "A2_split_LR_at_Y0": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -109.9,
+       -99.8,
+       1560.0
+      ],
+      [
+       94.2,
+       0.0,
+       1640.0
+      ]
+     ],
+     "extents": [
+      204.1,
+      99.8,
+      80.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 39.2,
+     "mass_ASA_g": 42,
+     "mass_PA12_g": 40
+    },
+    {
+     "piece": 2,
+     "bounds": [
+      [
+       -109.9,
+       0.0,
+       1560.0
+      ],
+      [
+       94.2,
+       100.8,
+       1640.0
+      ]
+     ],
+     "extents": [
+      204.1,
+      100.8,
+      80.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 40.1,
+     "mass_ASA_g": 43,
+     "mass_PA12_g": 40
+    }
+   ],
+   "A3_split_front_back_at_X0": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -109.9,
+       -99.8,
+       1560.0
+      ],
+      [
+       0.0,
+       100.8,
+       1640.0
+      ]
+     ],
+     "extents": [
+      109.9,
+      200.6,
+      80.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 54.6,
+     "mass_ASA_g": 58,
+     "mass_PA12_g": 55
+    },
+    {
+     "piece": 2,
+     "bounds": [
+      [
+       0.0,
+       -99.8,
+       1560.0
+      ],
+      [
+       94.2,
+       100.8,
+       1640.0
+      ]
+     ],
+     "extents": [
+      94.2,
+      200.6,
+      80.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 24.6,
+     "mass_ASA_g": 26,
+     "mass_PA12_g": 25
+    }
+   ],
+   "option_B_moving_cap_room": {
+    "L": {
+     "min_radius_from_pitch_axis_to_fixed_cowl_mm": null,
+     "cap_outer_r_needed_mm": 97.1,
+     "running_clearance_mm": 3.0,
+     "fits": true
+    },
+    "R": {
+     "min_radius_from_pitch_axis_to_fixed_cowl_mm": null,
+     "cap_outer_r_needed_mm": 97.1,
+     "running_clearance_mm": 3.0,
+     "fits": true
+    }
+   },
+   "checks_one_piece": {
+    "min_to_H2_torso_mm": 2.91,
+    "surface_points_inside_torso": 0,
+    "head_full_H2_limits": {
+     "min_clearance_mm": 12.28,
+     "points_inside_cowl": 0
+    },
+    "head_soft_limits_pitch1_48_yaw55": {
+     "min_clearance_mm": 13.65,
+     "points_inside_cowl": 0
+    },
+    "collar_seat_at_Z1640": {
+     "cowl_top_ring_area_mm2": 626,
+     "collar_base_area_mm2": 1063,
+     "overlap_mm2": 107,
+     "cowl_top_bounds": [
+      -47.6,
+      -77.9,
+      34.1,
+      78.9
+     ],
+     "collar_base_bounds": [
+      -77.0,
+      -81.0,
+      18.7,
+      81.1
+     ]
+    },
+    "epaulette_vertices_inside_cowl_wall": 0,
+    "epaulette_vertices_total": 630
+   }
+  },
+  "lap_Z1540": {
+   "A1_one_piece": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -114.9,
+       -105.3,
+       1540.0
+      ],
+      [
+       99.8,
+       106.4,
+       1640.0
+      ]
+     ],
+     "extents": [
+      214.6,
+      211.7,
+      100.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 105.6,
+     "mass_ASA_g": 113,
+     "mass_PA12_g": 107
+    }
+   ],
+   "A2_split_LR_at_Y0": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -114.9,
+       -105.3,
+       1540.0
+      ],
+      [
+       99.8,
+       0.0,
+       1640.0
+      ]
+     ],
+     "extents": [
+      214.6,
+      105.3,
+      100.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 52.3,
+     "mass_ASA_g": 56,
+     "mass_PA12_g": 53
+    },
+    {
+     "piece": 2,
+     "bounds": [
+      [
+       -114.9,
+       0.0,
+       1540.0
+      ],
+      [
+       99.8,
+       106.4,
+       1640.0
+      ]
+     ],
+     "extents": [
+      214.6,
+      106.4,
+      100.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 53.3,
+     "mass_ASA_g": 57,
+     "mass_PA12_g": 54
+    }
+   ],
+   "A3_split_front_back_at_X0": [
+    {
+     "piece": 1,
+     "bounds": [
+      [
+       -114.9,
+       -105.3,
+       1540.0
+      ],
+      [
+       0.0,
+       106.4,
+       1640.0
+      ]
+     ],
+     "extents": [
+      114.9,
+      211.7,
+      100.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 67.8,
+     "mass_ASA_g": 73,
+     "mass_PA12_g": 68
+    },
+    {
+     "piece": 2,
+     "bounds": [
+      [
+       0.0,
+       -105.3,
+       1540.0
+      ],
+      [
+       99.8,
+       106.4,
+       1640.0
+      ]
+     ],
+     "extents": [
+      99.8,
+      211.7,
+      100.0
+     ],
+     "fits_350_bed_axis_aligned": true,
+     "watertight": true,
+     "volume_cm3": 37.8,
+     "mass_ASA_g": 40,
+     "mass_PA12_g": 38
+    }
+   ],
+   "option_B_moving_cap_room": {
+    "L": {
+     "min_radius_from_pitch_axis_to_fixed_cowl_mm": null,
+     "cap_outer_r_needed_mm": 97.1,
+     "running_clearance_mm": 3.0,
+     "fits": true
+    },
+    "R": {
+     "min_radius_from_pitch_axis_to_fixed_cowl_mm": null,
+     "cap_outer_r_needed_mm": 97.1,
+     "running_clearance_mm": 3.0,
+     "fits": true
+    }
+   },
+   "checks_one_piece": {
+    "min_to_H2_torso_mm": 2.85,
+    "surface_points_inside_torso": 0,
+    "head_full_H2_limits": {
+     "min_clearance_mm": 12.28,
+     "points_inside_cowl": 0
+    },
+    "head_soft_limits_pitch1_48_yaw55": {
+     "min_clearance_mm": 13.65,
+     "points_inside_cowl": 0
+    },
+    "collar_seat_at_Z1640": {
+     "cowl_top_ring_area_mm2": 626,
+     "collar_base_area_mm2": 1063,
+     "overlap_mm2": 107,
+     "cowl_top_bounds": [
+      -47.6,
+      -77.9,
+      34.1,
+      78.9
+     ],
+     "collar_base_bounds": [
+      -77.0,
+      -81.0,
+      18.7,
+      81.1
+     ]
+    },
+    "epaulette_vertices_inside_cowl_wall": 0,
+    "epaulette_vertices_total": 630
+   }
+  }
+ }
+}

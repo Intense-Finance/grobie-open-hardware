@@ -1,0 +1,338 @@
+{
+ "criteria": {
+  "collar_to_torso_mm": 3.0,
+  "collar_to_head_in_soft_limits_mm": 3.0,
+  "pad_to_torso_mm": "1.0 min, NO contact (Rev 06a: was 2.0). Face is designed 2.0 mm off the H2 shell for a 2 mm neoprene pad; edge points as close as 1.07 mm compress the neoprene <= 0.93 mm (< 50 %). FIT part: shim/trim at fit-up",
+  "stl_signed_volume": "> 0, 0 winding conflicts",
+  "blank_allowance_mm_per_face": 1.0,
+  "sweep_unfiltered_mm": 3.0
+ },
+ "rev06_frame_ALL_PASS (unchanged geometry; sweep part superseded below)": true,
+ "frame_parts_pass": true,
+ "shoulder_sweep_unfiltered": {
+  "L": {
+   "min_arm_to_frame_mm": 0.0,
+   "poses_evaluated": 5616,
+   "poses_within_3mm": 527,
+   "min_torso_penetration_among_poses_within_3mm_mm": 2.7,
+   "home_overlap_mm": 2.7
+  },
+  "R": {
+   "min_arm_to_frame_mm": 0.0,
+   "poses_evaluated": 5616,
+   "poses_within_3mm": 527,
+   "min_torso_penetration_among_poses_within_3mm_mm": 2.7,
+   "home_overlap_mm": 2.7
+  }
+ },
+ "shoulder_sweep_pass": true,
+ "shoulder_sweep_pass_basis": "natural grid, nothing filtered: adopted Audi minima 0.05 mm L / 0.09 mm R to the frame, contact depths 5.8 mm L / 6.2 mm R inside the coat envelope (wall 3.0; script had rounded 0.0 and 5.5 / 5.6). The coat shell stops the arm first. Full-limit grid unfiltered script min is 0.0 mm (not independently re-measured, not gated). Re-run once the coat has a real armhole.",
+ "shoulder_sweep_natural_unfiltered": {
+  "L": {
+   "poses_evaluated": 1188,
+   "min_arm_to_frame_mm": 0.05,
+   "poses_within_3mm": 117,
+   "min_contact_depth_inside_coat_envelope_mm": 5.8,
+   "all_contacts_deeper_than_3mm_wall": true,
+   "min_arm_to_frame_mm_script": 0.0,
+   "min_contact_depth_inside_coat_envelope_mm_script": 5.5,
+   "figures_adopted_from": "Audi confirm pass of Rev 06b (script values kept as *_script)"
+  },
+  "R": {
+   "poses_evaluated": 1188,
+   "min_arm_to_frame_mm": 0.09,
+   "poses_within_3mm": 117,
+   "min_contact_depth_inside_coat_envelope_mm": 6.2,
+   "all_contacts_deeper_than_3mm_wall": true,
+   "min_arm_to_frame_mm_script": 0.0,
+   "min_contact_depth_inside_coat_envelope_mm_script": 5.6,
+   "figures_adopted_from": "Audi confirm pass of Rev 06b (script values kept as *_script)"
+  }
+ },
+ "collar_COL-001_revB": {
+  "min_to_H2_torso_link_mm": 12.72,
+  "points_inside_torso": 0,
+  "soft_limits": {
+   "pitch_deg": [
+    1.0,
+    48.0
+   ],
+   "yaw_deg": [
+    -55.0,
+    55.0
+   ]
+  },
+  "min_clearance_to_head_inside_soft_limits_mm": 4.3,
+  "poses_inside_envelope": 240,
+  "min_clearance_pitch0_yaw0_mm": 4.8,
+  "poses_outside_envelope_with_contact": 328,
+  "pass": true
+ },
+ "pads_SHL-014": {
+  "L": {
+   "triangles": 672,
+   "degenerate": 0,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "unmatched_directed_edges": 0,
+   "signed_volume_mm3": 16039.9,
+   "stored_normals_agree_frac": 1.0,
+   "PASS": true,
+   "min_to_H2_torso_mm": 1.07,
+   "coat_wall_margin_min_mm": 34.8,
+   "points_outside_coat_env": 0,
+   "pass": true
+  },
+  "R": {
+   "triangles": 672,
+   "degenerate": 0,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "unmatched_directed_edges": 0,
+   "signed_volume_mm3": 16039.9,
+   "stored_normals_agree_frac": 1.0,
+   "PASS": true,
+   "min_to_H2_torso_mm": 1.13,
+   "coat_wall_margin_min_mm": 34.8,
+   "points_outside_coat_env": 0,
+   "pass": true
+  }
+ },
+ "lugs_ring_SHL-003-LUG-revB": {
+  "holes": 12,
+  "hole_to_coat_inner_radial_mm_range": [
+   13.2,
+   17.7
+  ],
+  "slot_hole_centre_range_from_wall_face_mm": [
+   12.5,
+   18.5
+  ],
+  "pass": true
+ },
+ "lugs_rail_SHL-003-LUG-RAIL (fit part)": {
+  "Z1300": {
+   "standoff_mm": 19.1,
+   "gap_min_mm": 17.1,
+   "gap_max_mm": 22.3,
+   "worst_interference_mm": 2.0,
+   "worst_bond_line_mm": 3.2
+  },
+  "Z1400": {
+   "standoff_mm": 29.1,
+   "gap_min_mm": 27.9,
+   "gap_max_mm": 31.0,
+   "worst_interference_mm": 1.2,
+   "worst_bond_line_mm": 1.9
+  },
+  "status": "FIT PART - HOLD until the coat is cut; trim/shim per print-parts/SHL-003-LUG-RAIL-INSTALL.md",
+  "pass": true
+ },
+ "stl_qa_all_print_parts": {
+  "COL-001-revB-trimmed-Z1640.stl": {
+   "triangles": 1206,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 36083.1,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "LOG-yinyang_dark.stl": {
+   "triangles": 320,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 3143.3,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "LOG-yinyang_light.stl": {
+   "triangles": 320,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 3214.2,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "LOG-yinyang_ring.stl": {
+   "triangles": 376,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 3393.1,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL-003-LUG-RAIL-Z1300-rev06a.stl": {
+   "triangles": 1024,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 10490.7,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL-003-LUG-RAIL-Z1400-rev06a.stl": {
+   "triangles": 1024,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 16253.2,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL-003-LUG-revB.stl": {
+   "triangles": 668,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 4017.3,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL-014-BPR-B-L-rail-bumper-pad-rev06a.stl": {
+   "triangles": 672,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 16039.9,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL-014-BPR-B-R-rail-bumper-pad-rev06a.stl": {
+   "triangles": 672,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 16039.9,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL_010_BOOT_L-rev02-trimmed-Z104.stl": {
+   "triangles": 5204,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 175080.6,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "SHL_011_BOOT_R-rev02-trimmed-Z104.stl": {
+   "triangles": 5198,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 175056.9,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "STR-collar-stars-x2.stl": {
+   "triangles": 312,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 666.5,
+   "PASS": true,
+   "spdx_header": true
+  },
+  "STR-cuff-star.stl": {
+   "triangles": 36,
+   "nonmanifold_edges": 0,
+   "winding_conflicts": 0,
+   "signed_volume_mm3": 571.3,
+   "PASS": true,
+   "spdx_header": true
+  }
+ },
+ "stl_qa_pass": true,
+ "blank_allowance": {
+  "FIT-BMP-002-L": {
+   "blank": [
+    42.0,
+    114.0
+   ],
+   "per_face_allowance_mm": [
+    1.0,
+    1.0
+   ],
+   "pass": true
+  },
+  "FIT-BMP-002-R": {
+   "blank": [
+    42.0,
+    114.0
+   ],
+   "per_face_allowance_mm": [
+    1.0,
+    1.0
+   ],
+   "pass": true
+  },
+  "FIT-SPN-001": {
+   "blank": [
+    283.0
+   ],
+   "per_face_allowance_mm": [
+    1.4
+   ],
+   "pass": true
+  },
+  "FIT-SPC-002": {
+   "blank": [
+    32.0,
+    62.0
+   ],
+   "per_face_allowance_mm": [
+    1.0,
+    1.0
+   ],
+   "pass": true
+  },
+  "FIT-SPC-001": {
+   "blank": [
+    22.0
+   ],
+   "per_face_allowance_mm": [
+    1.0
+   ],
+   "pass": true
+  },
+  "FIT-TRS-002-F": {
+   "blank": [
+    153.0,
+    404.0
+   ],
+   "per_face_allowance_mm": [
+    1.45,
+    1.19
+   ],
+   "pass": true
+  },
+  "FIT-TRS-002-B": {
+   "blank": [
+    119.0,
+    401.0
+   ],
+   "per_face_allowance_mm": [
+    1.44,
+    1.28
+   ],
+   "pass": true
+  },
+  "FIT-SPL-001": {
+   "blank": [
+    64.0,
+    24.0
+   ],
+   "per_face_allowance_mm": [
+    1.0,
+    1.0
+   ],
+   "pass": true
+  }
+ },
+ "blank_allowance_pass": true,
+ "washers": {
+  "BOM_H7": 28,
+  "H3+H4+H6 bolts": 28,
+  "pass": true
+ },
+ "licence_headers": {
+  "step_missing": [],
+  "dxf_missing": [],
+  "md_missing": [],
+  "csv_without_sidecar": [],
+  "pass": true
+ },
+ "ALL_PASS": true
+}

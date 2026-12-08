@@ -1,0 +1,103 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+# Admiral Sir Grobie: Open Hardware Drawings, CAD and Studies
+
+**Admiral Sir Grobie** is a 6 ft 2 in (188 cm) humanoid body built over a Unitree H2 walking humanoid. The Grobie body (coat, shells, collar, cowl, boots and the machined 6061-T6 coat-support frame) is carried on the H2, and walking, balance and joint control stay with Unitree's own software. This repository publishes the latest design package for that body and three written studies about the build.
+
+Released by **INTENSE FINANCE, LLC** on December 8, 2026.
+
+> This is a community project by INTENSE FINANCE, LLC. It is not affiliated with, endorsed by or sponsored by Unitree Robotics or xAI. Unitree, H2, Grok and xAI are trademarks of their respective owners.
+
+## Status
+
+- **Design revision: Rev 06d (December 7, 2026). Not yet machined.**
+- Rev 06d is an **option study**. It draws the options for four open design items and lists the questions the owner has to decide. It does not choose between the options, and everything new in it is marked **OPTION STUDY - NOT FOR MANUFACTURE**.
+- The seven machined frame parts shown on pages 1-7 of the package (GRO-MS-000 to GRO-MS-007) are the released frame design from the earlier Rev 06c package. Those pages were copied into the Rev 06d package unchanged.
+- Nothing in this repository has been built, machined or bought yet.
+- The open questions are listed in [`rev06d/QUESTIONS-rev06d.md`](rev06d/QUESTIONS-rev06d.md) and printed on sheets GRO-MS-101 to GRO-MS-104. In short:
+  - **SHL-012 yoke cowl (Q-C1 to Q-C5):** one piece, left/right split or front/back split; butt or lap lower edge; collar seat; fixed or moving shoulder cap; where the epaulettes mount.
+  - **SHL-003 coat panel split (Q-P1 to Q-P6):** tier layout P-A or P-B; front seam F1 or F2; which seams are removable; armhole outline; glass badge mount; print bed size.
+  - **Clamp bands, sleeves and trousers (Q-B1 to Q-B5):** liner and band thickness; clamshell or hinge band; forearm material; whether sleeves count as coat or as moving parts; band stations (joint sweep still needed).
+  - **CORE-001 core panel (Q-K1, Q-K2):** keep it deferred; mount and window size if an open-front variant is ever made.
+  - **Paperwork (Q-N1, Q-N2):** sheet numbering and a revision-name clash.
+
+## Folder map
+
+```
+.
+├── README.md                              This file
+├── LICENSES/                              Full license texts
+│   ├── CERN-OHL-W-2.0.txt                 CERN Open Hardware Licence v2, Weakly Reciprocal
+│   ├── GPL-3.0.txt                        GNU General Public License v3
+│   ├── CC0-1.0.txt                        Creative Commons CC0 1.0 Universal
+│   └── LICENSE_unitree_ros_BSD3.txt       BSD 3-Clause notice for Unitree H2 mesh geometry
+├── rev06d/                                Rev 06d machine-shop package (option study)
+│   ├── README-rev06d.md                   Package readme as written on Dec 7, 2026
+│   ├── CHANGELOG-rev06d.md                Sheet-by-sheet changes against Rev 06c
+│   ├── QUESTIONS-rev06d.md                Open questions for the owner
+│   ├── BOM-rev06d-package.csv             Bill of materials for the Rev 06d package
+│   ├── drawings/                          13-page package PDF, plus each new sheet as PDF, PNG and SVG
+│   ├── cad/                               51 STL files (option study, not for manufacture)
+│   ├── scripts/                           Python CAD scripts that build the STLs, sheets, BOM and register
+│   └── work/                              Measured values (JSON) and build logs
+└── studies/
+    ├── h2-build/                          Grobie on the Unitree H2 (custom build document, PDF)
+    ├── h2-comms/                          Unitree H2 Plus communications study, rev00 (PDF + Markdown)
+    └── startup-power-compute/             Startup, power and compute study, rev00 (PDF + Markdown)
+```
+
+### The Rev 06d package PDF
+
+`rev06d/drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06d.pdf` has 13 A3 pages:
+
+| Page | Sheet | Content |
+|---|---|---|
+| 1 | GRO-MS-000 Rev E | Coat-support frame assembly and fit-up procedure |
+| 2 | GRO-MS-001 Rev D | H2 back-mount plate (pair) |
+| 3 | GRO-MS-002 Rev D | Spine rail |
+| 4 | GRO-MS-003/004 Rev D | Rail spacer block and fit-up spacer |
+| 5 | GRO-MS-005 Rev E | Lower-torso ring half, front |
+| 6 | GRO-MS-006 Rev E | Lower-torso ring half, back |
+| 7 | GRO-MS-007 Rev D | Ring splice plate |
+| 8 | GRO-MS-BOM Rev F | Bill of materials |
+| 9 | GRO-MS-REG Rev E | Shop-release register |
+| 10 | GRO-MS-101 Rev A | SHL-012 yoke cowl options (new in 06d) |
+| 11 | GRO-MS-102 Rev A | SHL-003 coat panel split options (new in 06d) |
+| 12 | GRO-MS-103 Rev A | Clamp bands for sleeves and trousers (new in 06d) |
+| 13 | GRO-MS-104 Rev A | CORE-001 deferred space claim (new in 06d) |
+
+### The CAD files
+
+`rev06d/cad/` holds 51 binary STL files, all checked by the shop STL QA (manifold, consistent winding, no degenerate faces, positive volume; results in `rev06d/work/stl_qa_rev06d.json`):
+
+- 10 cowl options: `SHL-012-rev06d-OPTION-*` (A1 / A2 / A3 split, butt or lap lower edge)
+- 32 coat panels: `SHL-003-rev06d-OPTION-PA-F1-*` and `-PB-F1-*`
+- 8 clamp bands and TPU liners: `CB-*-L-rev06d-OPTION-*` (left side; right side is the mirror)
+- 1 core-panel space claim: `CORE-001-rev06d-DEFERRED-space-claim-envelope.stl`
+
+### The scripts
+
+The scripts in `rev06d/scripts/` are published for reference and reuse. **They cannot be re-run from this repository alone.** They read earlier working files that are not part of this release (the coat envelope and figure meshes, the placed Unitree H2 link meshes, the Rev 06c package and its BOM, register and verify scripts, and a shared sheet helper). They also use absolute paths from the original working computer. The outputs they produced (STLs, drawings, BOM, register and JSON data) are all included here.
+
+## License map
+
+Different kinds of files carry different licenses, as decided by the owner on December 8, 2026:
+
+| What | Where | License | Full text |
+|---|---|---|---|
+| Hardware design files: drawing PDFs, sheet PNG and SVG, STL models, measured CAD data | `rev06d/drawings/`, `rev06d/cad/`, `rev06d/work/` | **CERN-OHL-W-2.0** | [`LICENSES/CERN-OHL-W-2.0.txt`](LICENSES/CERN-OHL-W-2.0.txt) |
+| Code and CAD scripts | `rev06d/scripts/*.py` | **GPL-3.0-only** | [`LICENSES/GPL-3.0.txt`](LICENSES/GPL-3.0.txt) |
+| Written studies and documentation prose: this README, the Rev 06d README, changelog, questions, BOM and register CSVs | `README.md`, `rev06d/*.md`, `rev06d/*.csv`, `studies/` | **CC0-1.0** | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
+
+Notes:
+
+- **Older license notes inside the files.** Many files carry an earlier note, `SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later`, from the standing term of November 30, 2026, and `rev06d/LICENSE.txt` is that earlier note. Those notes were left unchanged. Where an older note and the table above differ, the table above is the license for this repository.
+- **Unitree geometry.** Some option-study geometry (for example the clamp bands, which follow the cross-section of the H2 links, and the cowl, which is built around the H2 torso) and the grey H2 outlines on the sheets are derived from Unitree's public H2 URDF meshes. Unitree releases those meshes under the BSD 3-Clause License, and its notice is kept in [`LICENSES/LICENSE_unitree_ros_BSD3.txt`](LICENSES/LICENSE_unitree_ros_BSD3.txt). No Unitree source mesh is included in this repository.
+- **Not for manufacture.** The option-study files are design options, not released manufacturing data.
+
+## Contributing
+
+Questions, corrections and design suggestions are welcome through [GitHub Issues](https://github.com/Intense-Finance/grobie-open-hardware/issues). If you send a change as a pull request, please say which license it falls under (see the license map), keep dimensions in millimetres, and say which sheet or question it relates to. Please do not present an option as decided: the open questions are for the owner to decide.
+
+## Related
+
+- Grobie project repository: [github.com/Intense-Finance/Grobie](https://github.com/Intense-Finance/Grobie)

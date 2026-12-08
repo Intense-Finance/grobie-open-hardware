@@ -1,0 +1,103 @@
+lathes 0.5
+head keep-out built 0.1 s, watertight True
+butt_Z1560 shell 7.3 4038
+dist 4.2
+lap_Z1540 shell 2.4 4268
+dist 3.2
+{
+ "option_B_caps": {
+  "L": {
+   "axis_centre": [
+    3.2,
+    112.9,
+    1561.6
+   ],
+   "axis": [
+    0.0,
+    0.964,
+    0.2659
+   ],
+   "pitch_link_r_max": 86.1,
+   "cap_inner_r": 94.1,
+   "cap_outer_r": 97.1,
+   "axial_span_s": [
+    -8.0,
+    61.5
+   ],
+   "roll_joint_s": 61.5
+  },
+  "R": {
+   "axis_centre": [
+    3.2,
+    -112.9,
+    1561.6
+   ],
+   "axis": [
+    0.0,
+    0.964,
+    -0.2659
+   ],
+   "pitch_link_r_max": 86.1,
+   "cap_inner_r": 94.1,
+   "cap_outer_r": 97.1,
+   "axial_span_s": [
+    -61.5,
+    8.0
+   ],
+   "roll_joint_s": -61.5
+  }
+ },
+ "method": "see header",
+ "params": {
+  "ZB": 1540.0,
+  "GROW": 6.0,
+  "WALL": 3.0,
+  "KO": 8.0,
+  "ZTOP": 1640.0,
+  "HEADKO": 12.0
+ },
+ "shoulder_keepout_L": {
+  "centre": [
+   3.17,
+   112.86,
+   1561.55
+  ],
+  "axis": [
+   0.0,
+   0.9640005735805119,
+   0.2659001582106412
+  ],
+  "s_range": [
+   -12.0,
+   114.0
+  ],
+  "r_max": 165.27326364062515
+ },
+ "shoulder_keepout_R": {
+  "centre": [
+   3.17,
+   -112.86,
+   1561.55
+  ],
+  "axis": [
+   0.0,
+   0.9640005735805119,
+   -0.2659001582106412
+  ],
+  "s_range": [
+   -113.0,
+   13.0
+  ],
+  "r_max": 165.27544803997088
+ },
+ "head_sweep_lowest_Z_full_limits": 1573.9,
+ "head_cut_surface_min_Z": 1561.9
+}
+butt_Z1560 {"min_to_H2_torso_mm": 2.91, "surface_points_inside_torso": 0, "head_full_H2_limits": {"min_clearance_mm": 12.28, "points_inside_cowl": 0}, "head_soft_limits_pitch1_48_yaw55": {"min_clearance_mm": 13.65, "points_inside_cowl": 0}, "collar_seat_at_Z1640": {"cowl_top_ring_area_mm2": 626, "collar_base_area_mm2": 1063, "overlap_mm2": 107, "cowl_top_bounds": [-47.6, -77.9, 34.1, 78.9], "collar_base_bounds": [-77.0, -81.0, 18.7, 81.1]}, "epaulette_vertices_inside_cowl_wall": 0, "epaulette_vertices_total": 630}
+   A1_one_piece [([204.1, 200.6, 80.0], True, True, 85)]
+   A2_split_LR_at_Y0 [([204.1, 99.8, 80.0], True, True, 42), ([204.1, 100.8, 80.0], True, True, 43)]
+   A3_split_front_back_at_X0 [([109.9, 200.6, 80.0], True, True, 58), ([94.2, 200.6, 80.0], True, True, 26)]
+lap_Z1540 {"min_to_H2_torso_mm": 2.85, "surface_points_inside_torso": 0, "head_full_H2_limits": {"min_clearance_mm": 12.28, "points_inside_cowl": 0}, "head_soft_limits_pitch1_48_yaw55": {"min_clearance_mm": 13.65, "points_inside_cowl": 0}, "collar_seat_at_Z1640": {"cowl_top_ring_area_mm2": 626, "collar_base_area_mm2": 1063, "overlap_mm2": 107, "cowl_top_bounds": [-47.6, -77.9, 34.1, 78.9], "collar_base_bounds": [-77.0, -81.0, 18.7, 81.1]}, "epaulette_vertices_inside_cowl_wall": 0, "epaulette_vertices_total": 630}
+   A1_one_piece [([214.6, 211.7, 100.0], True, True, 113)]
+   A2_split_LR_at_Y0 [([214.6, 105.3, 100.0], True, True, 56), ([214.6, 106.4, 100.0], True, True, 57)]
+   A3_split_front_back_at_X0 [([114.9, 211.7, 100.0], True, True, 73), ([99.8, 211.7, 100.0], True, True, 40)]

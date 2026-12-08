@@ -1,0 +1,29 @@
+Admiral Sir Grobie open hardware - license summary
+Copyright 2026 INTENSE FINANCE, LLC
+
+This repository uses three licenses. Which one applies depends on the kind of file:
+
+  Hardware design files (drawing PDFs, sheet PNG/SVG, STL models, measured CAD data)
+      rev06d/drawings/, rev06d/cad/, rev06d/work/
+      CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0)
+      Full text: LICENSES/CERN-OHL-W-2.0.txt
+
+  Code and CAD scripts
+      rev06d/scripts/*.py
+      GNU General Public License v3.0 only (GPL-3.0-only)
+      Full text: LICENSES/GPL-3.0.txt
+
+  Written studies and documentation prose
+      README.md, rev06d/*.md, rev06d/*.csv, studies/
+      Creative Commons CC0 1.0 Universal (CC0-1.0)
+      Full text: LICENSES/CC0-1.0.txt
+
+Some files carry an older note, "SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later",
+from the standing term of November 30, 2026 (see rev06d/LICENSE.txt). Those notes were
+left unchanged. Where an older note and this summary differ, this summary applies.
+
+Unitree H2 mesh geometry that some option-study shapes and drawing outlines are derived
+from is Unitree Robotics' under the BSD 3-Clause License:
+      LICENSES/LICENSE_unitree_ros_BSD3.txt
+
+See README.md for the full license map.

@@ -1,0 +1,25 @@
+section,part,description,drawing_or_route,check,status
+A machine shop,FIT-BMP-002-L/R,H2 back-mount plate pair (supersedes FIT-BMP-001),GRO-MS-001 D,2.41 to H2; coat wall margin 13.8; re-run the shoulder claim once the coat has a real armhole (Amend. B6),RELEASED
+A machine shop,FIT-SPN-001,"Spine rail, qty 2",GRO-MS-002 D,"14.2 to H2 (was 15.7, one-way samples; torso peak 14.16, Amend. B8); coat wall margin 6.1",RELEASED
+A machine shop,FIT-SPC-002,"Rail spacer block, qty 2",GRO-MS-003 D,8.4 to H2; margin 30.1,RELEASED
+A machine shop,FIT-SPC-001,"Fit-up spacer, qty 2+2",GRO-MS-004 D,"bearing spacer, intrusion <= 0.2 at nominal 3.4",RELEASED
+A machine shop,FIT-TRS-002-F,Ring half front,GRO-MS-005 E,42.7 to H2; margin 3.3,RELEASED
+A machine shop,FIT-TRS-002-B,Ring half back,GRO-MS-006 E,43.3 to H2; margin 3.4,RELEASED
+A machine shop,FIT-SPL-001,"Ring splice plate, qty 2",GRO-MS-007 D,58.6 to H2; margin 3.7,RELEASED
+A machine shop,(assembly),Frame assembly + fit-up + fasteners,GRO-MS-000 E,no part-to-part overlap; hand calc SF >= 10,RELEASED
+B hold/cancelled,FIT-BMP-001-L/R,Old plate Rev A (178 long),GRO-MS-001 A,"coat wall -0.6..-18.7 over Z 1564-1586, top Z 1612",HOLD/SUPERSEDED
+B hold/cancelled,FIT-PEL/TRS/SHL/HIP-001,Old adapter blanks,CNC Draft 06,no hole data; keep-out clashes,CANCELLED
+B hold/cancelled,FIT-HD-001,Old head/neck yoke,CNC Draft 06/10,overlapped H2 torso ~40 %,CANCELLED
+B hold/cancelled,SHL-*-bbox.dxf,Panel bounding boxes,-,not real outlines,WITHDRAWN
+C print/cast/buy,SHL-003-LUG B,Coat lugs on the ring (12),print,slot covers hole-to-coat 13.2-17.7,PRINT-READY
+C print/cast/buy,SHL-003-LUG-RAIL,Rail standoff lugs (4): FIT PART,print,gap varies about +-2 mm over the foot; install order written,FIT PART - HOLD UNTIL COAT CUT
+C print/cast/buy,SHL-014-BPR-B rev06a,Rail bumper pads L/R,print,"winding repaired, volume +16,040 mm3; face 2.0 to H2 torso (edge min 1.07, neoprene takes it up); fit part",PRINT-READY
+C print/cast/buy,SHL-010/011,"Ankle boots L/R, Z 0-104",print,4 mm gap to hem Z 108,PRINT-READY
+C print/cast/buy,COL-001 B,Collar trimmed Z >= 1640,print,"12.8 to torso; 4.3+ to head inside soft limits pitch +1..+48, yaw +-55","PRINT-READY, WITH H2 SOFT LIMITS"
+C print/cast/buy,STR,"Collar stars 2, cuff stars 2",SLA,manifold STL,PRINT-READY
+C print/cast/buy,T5 badge (was LOG),"Yin-yang as gold-rimmed glass badge, upper-left chest (Amend. C3)",GRO-MS-102 A,cut-out rim dia 95 in panel T4-FL; >= 16.5 to the nearest seam,OPEN (badge + mount design)
+C print/cast/buy,SHL-012,Yoke cowl over H2 torso top,GRO-MS-101 A,"options A1/A2/A3 x butt/lap; 2.9 to torso, 12.3 to head (full H2 limits); collar seat + shoulder cap open",OPTIONS DRAWN - CALL PENDING
+C print/cast/buy,SHL-003 panels,Coat panel split (16 panels),GRO-MS-102 A,"P-A / P-B x F1 / F2, all panels fit a 350 bed; armhole not cut (AH-1 / AH-2 candidates)",OPTIONS DRAWN - CALL PENDING
+C print/cast/buy,SHL-004/005/008/009 + CB-*,Sleeves/trousers + clamp bands,GRO-MS-103 A,"4 stations, link sections measured; zero-pose clearance only, joint sweep not run",OPTIONS DRAWN - CALL PENDING
+C print/cast/buy,"LNS/DSP/MNT, HND/FNG/ARM/JNT","Lens + display, PC shells, TPU covers (Amend. C2; silicone skins withdrawn)",-,-,OPEN
+C print/cast/buy,CORE-001,Core panel (hidden by closed front),GRO-MS-104 A,space claim 114 x 160 x 190; free depth 43-74,DEFERRED (A2a)

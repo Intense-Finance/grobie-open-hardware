@@ -1,0 +1,1951 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1683.779528pt" height="1190.551181pt" viewBox="0 0 1683.779528 1190.551181" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T08:51:21.492620</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1190.551181 
+L 1683.779528 1190.551181 
+L 1683.779528 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.346457 1162.204724 
+L 1655.433071 1162.204724 
+L 1655.433071 28.346457 
+L 28.346457 28.346457 
+L 28.346457 1162.204724 
+z
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 14.173228 1176.377953 
+L 1669.606299 1176.377953 
+L 1669.606299 14.173228 
+L 14.173228 14.173228 
+L 14.173228 1176.377953 
+z
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 42.519685 97.795276 
+L 1641.259843 97.795276 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 42.519685 121.322835 
+L 1641.259843 121.322835 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 42.519685 135.070866 
+L 1641.259843 135.070866 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 42.519685 142.582677 
+L 1641.259843 142.582677 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 42.519685 150.094488 
+L 1641.259843 150.094488 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 42.519685 163.84252 
+L 1641.259843 163.84252 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 42.519685 177.590551 
+L 1641.259843 177.590551 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 42.519685 191.338583 
+L 1641.259843 191.338583 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 42.519685 198.850394 
+L 1641.259843 198.850394 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 42.519685 212.598425 
+L 1641.259843 212.598425 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 42.519685 220.110236 
+L 1641.259843 220.110236 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 42.519685 227.622047 
+L 1641.259843 227.622047 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 42.519685 235.133858 
+L 1641.259843 235.133858 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 42.519685 242.645669 
+L 1641.259843 242.645669 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 42.519685 256.393701 
+L 1641.259843 256.393701 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 42.519685 270.141732 
+L 1641.259843 270.141732 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 42.519685 283.889764 
+L 1641.259843 283.889764 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 42.519685 291.401575 
+L 1641.259843 291.401575 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 42.519685 298.913386 
+L 1641.259843 298.913386 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 42.519685 306.425197 
+L 1641.259843 306.425197 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 42.519685 313.937008 
+L 1641.259843 313.937008 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 42.519685 321.448819 
+L 1641.259843 321.448819 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 42.519685 335.19685 
+L 1641.259843 335.19685 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 42.519685 342.708661 
+L 1641.259843 342.708661 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 42.519685 356.456693 
+L 1641.259843 356.456693 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 42.519685 363.968504 
+L 1641.259843 363.968504 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 42.519685 371.480315 
+L 1641.259843 371.480315 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 42.519685 385.228346 
+L 1641.259843 385.228346 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 42.519685 392.740157 
+L 1641.259843 392.740157 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 42.519685 400.251969 
+L 1641.259843 400.251969 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 42.519685 407.76378 
+L 1641.259843 407.76378 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 42.519685 427.748031 
+L 1641.259843 427.748031 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 42.519685 435.259843 
+L 1641.259843 435.259843 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 42.519685 455.244094 
+L 1641.259843 455.244094 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 42.519685 468.992126 
+L 1641.259843 468.992126 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 42.519685 476.503937 
+L 1641.259843 476.503937 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 42.519685 490.251969 
+L 1641.259843 490.251969 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 42.519685 504 
+L 1641.259843 504 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 42.519685 517.748031 
+L 1641.259843 517.748031 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 42.519685 537.732283 
+L 1641.259843 537.732283 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 42.519685 557.716535 
+L 1641.259843 557.716535 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 42.519685 571.464567 
+L 1641.259843 571.464567 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 42.519685 591.448819 
+L 1641.259843 591.448819 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 42.519685 605.19685 
+L 1641.259843 605.19685 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 42.519685 618.944882 
+L 1641.259843 618.944882 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 42.519685 632.692913 
+L 1641.259843 632.692913 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 42.519685 646.440945 
+L 1641.259843 646.440945 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 42.519685 660.188976 
+L 1641.259843 660.188976 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_49">
+    <path d="M 42.519685 673.937008 
+L 1641.259843 673.937008 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_50">
+    <path d="M 42.519685 687.685039 
+L 1641.259843 687.685039 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 42.519685 701.433071 
+L 1641.259843 701.433071 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_52">
+    <path d="M 42.519685 708.944882 
+L 1641.259843 708.944882 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 42.519685 716.456693 
+L 1641.259843 716.456693 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 42.519685 723.968504 
+L 1641.259843 723.968504 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 42.519685 731.480315 
+L 1641.259843 731.480315 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_56">
+    <path d="M 42.519685 751.464567 
+L 1641.259843 751.464567 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_57">
+    <path d="M 42.519685 758.976378 
+L 1641.259843 758.976378 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_58">
+    <path d="M 42.519685 766.488189 
+L 1641.259843 766.488189 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #cccccc; stroke-width: 0.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 946.771654 1162.204724 
+L 1655.433071 1162.204724 
+L 1655.433071 918.425197 
+L 946.771654 918.425197 
+z
+" clip-path="url(#p4311e0c893)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_59">
+    <path d="M 946.771654 1119.685039 
+L 1655.433071 1119.685039 
+" clip-path="url(#p4311e0c893)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="45.354331" transform="rotate(-0 42.519685 45.354331)">ADMIRAL SIR GROBIE - BILL OF MATERIALS, SHOP REV 06d (GRO-MS-BOM Rev F). Body decisions per ENGINEERING-DECISIONS-rev00 + Amendments A, B and C.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="65.19685" transform="rotate(-0 42.519685 65.19685)">Dec 7, 2026 (CST). Machined frame unchanged (1.36 kg calc., seven part numbers RELEASED in Rev 06c). Rev F prints the Amendment C rows (BOM-rev06d.csv, Dec 6) and the Rev 06d drawing items. CSV: cad/rev06-shop/rev06d/BOM-rev06d-package.csv. No price entered.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="90.708661" transform="rotate(-0 42.519685 90.708661)">ITEM</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="90.708661" transform="rotate(-0 79.370079 90.708661)">PART NO.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="90.708661" transform="rotate(-0 232.440945 90.708661)">DESCRIPTION</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="90.708661" transform="rotate(-0 561.259843 90.708661)">QTY</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="90.708661" transform="rotate(-0 589.606299 90.708661)">MATERIAL / SPEC</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="90.708661" transform="rotate(-0 827.716535 90.708661)">PROCESS</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="90.708661" transform="rotate(-0 924.094488 90.708661)">DWG</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="90.708661" transform="rotate(-0 997.795276 90.708661)">RELEASE STATUS</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="111.641085" transform="rotate(-0 42.519685 111.641085)">M1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="111.641085" transform="rotate(-0 79.370079 111.641085)">FIT-BMP-002-L</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="111.641343" transform="rotate(-0 232.440945 111.641343)">H2 back-mount plate L, 40x112x6 (lower H2 hole only)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="111.641085" transform="rotate(-0 561.259843 111.641085)">1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="111.641343" transform="rotate(-0 589.606299 111.641343)">6061-T6 aluminium, 1/4 in plate, blank 42x114</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="111.641343" transform="rotate(-0 827.716535 111.641343)">CNC mill</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="111.641085" transform="rotate(-0 924.094488 111.641085)">GRO-MS-001 D</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 111.971665)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass); H2</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 115.932567)">hole drilled at fit-up</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="125.389116" transform="rotate(-0 42.519685 125.389116)">M2</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="125.389116" transform="rotate(-0 79.370079 125.389116)">FIT-BMP-002-R</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="125.389374" transform="rotate(-0 232.440945 125.389374)">H2 back-mount plate R (mirror)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="125.389116" transform="rotate(-0 561.259843 125.389116)">1</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="125.389374" transform="rotate(-0 589.606299 125.389374)">6061-T6 aluminium, 1/4 in plate, blank 42x114</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="125.389374" transform="rotate(-0 827.716535 125.389374)">CNC mill</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="125.389116" transform="rotate(-0 924.094488 125.389116)">GRO-MS-001 D</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 125.719696)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass); H2</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 129.680599)">hole drilled at fit-up</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="139.137148" transform="rotate(-0 42.519685 139.137148)">M3</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="139.137148" transform="rotate(-0 79.370079 139.137148)">FIT-SPN-001</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="139.137406" transform="rotate(-0 232.440945 139.137406)">Spine rail 30x12x280.2 (Rev B holes)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="139.137148" transform="rotate(-0 561.259843 139.137148)">2</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="139.137406" transform="rotate(-0 589.606299 139.137406)">6061-T6 aluminium, 1-1/4x1/2 in bar, blank 283 (1.4 per end)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="139.137406" transform="rotate(-0 827.716535 139.137406)">CNC mill</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="139.137148" transform="rotate(-0 924.094488 139.137148)">GRO-MS-002 D</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="139.137406" transform="rotate(-0 997.795276 139.137406)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass)</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="146.648959" transform="rotate(-0 42.519685 146.648959)">M4</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="146.648959" transform="rotate(-0 79.370079 146.648959)">FIT-SPC-002</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="146.649217" transform="rotate(-0 232.440945 146.649217)">Rail spacer block 30x60x8</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="146.648959" transform="rotate(-0 561.259843 146.648959)">2</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="146.649217" transform="rotate(-0 589.606299 146.649217)">6061-T6 aluminium, 3/8 in plate, blank 32x62</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="146.649217" transform="rotate(-0 827.716535 146.649217)">CNC mill</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="146.648959" transform="rotate(-0 924.094488 146.648959)">GRO-MS-003 D</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="146.649217" transform="rotate(-0 997.795276 146.649217)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass)</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="154.16077" transform="rotate(-0 42.519685 154.16077)">M5</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="154.16077" transform="rotate(-0 79.370079 154.16077)">FIT-SPC-001</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="154.161028" transform="rotate(-0 232.440945 154.161028)">Fit-up spacer dia 16 x 20 supplied, faced at fit-up (nominal 3.4)</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="154.16077" transform="rotate(-0 561.259843 154.16077)">4</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="154.161028" transform="rotate(-0 589.606299 154.161028)">6061-T6 aluminium, 3/4 in round, blank 22</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="154.161028" transform="rotate(-0 827.716535 154.161028)">lathe</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="154.16077" transform="rotate(-0 924.094488 154.16077)">GRO-MS-004 D</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 154.49135)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass) (2 +</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 158.451994)">2 spare)</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="167.908801" transform="rotate(-0 42.519685 167.908801)">M6</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="167.908801" transform="rotate(-0 79.370079 167.908801)">FIT-TRS-002-F</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="167.909059" transform="rotate(-0 232.440945 167.909059)">Lower-torso ring half, front (6 thick, Z 1189.8-1195.8, 36 radial)</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="167.908801" transform="rotate(-0 561.259843 167.908801)">1</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 168.239381)">6061-T6 aluminium, 1/4 in plate, blank 153 x 404 (&gt;= 1.0 per</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 172.200284)">side)</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="167.909059" transform="rotate(-0 827.716535 167.909059)">CNC mill / router</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="167.908801" transform="rotate(-0 924.094488 167.908801)">GRO-MS-005 E</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="167.909059" transform="rotate(-0 997.795276 167.909059)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass)</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="181.656833" transform="rotate(-0 42.519685 181.656833)">M7</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="181.656833" transform="rotate(-0 79.370079 181.656833)">FIT-TRS-002-B</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="181.657091" transform="rotate(-0 232.440945 181.657091)">Lower-torso ring half, back</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="181.656833" transform="rotate(-0 561.259843 181.656833)">1</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 181.987413)">6061-T6 aluminium, 1/4 in plate, blank 119 x 401 (&gt;= 1.0 per</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 185.948315)">side)</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="181.657091" transform="rotate(-0 827.716535 181.657091)">CNC mill / router</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="181.656833" transform="rotate(-0 924.094488 181.656833)">GRO-MS-006 E</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 181.987413)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass); 4</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 185.948315)">rail holes drilled at fit-up</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="195.404864" transform="rotate(-0 42.519685 195.404864)">M8</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="195.404864" transform="rotate(-0 79.370079 195.404864)">FIT-SPL-001</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="195.405122" transform="rotate(-0 232.440945 195.405122)">Ring splice plate 62x22x6</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="195.404864" transform="rotate(-0 561.259843 195.404864)">2</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="195.405122" transform="rotate(-0 589.606299 195.405122)">6061-T6 aluminium, 1/4 in plate, blank 64x24</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="195.405122" transform="rotate(-0 827.716535 195.405122)">CNC mill</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="195.404864" transform="rotate(-0 924.094488 195.404864)">GRO-MS-007 D</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="195.405122" transform="rotate(-0 997.795276 195.405122)">RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026, no FAILs; Rev 06b confirm pass)</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="202.916675" transform="rotate(-0 42.519685 202.916675)">X1</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="202.916675" transform="rotate(-0 79.370079 202.916675)">FIT-BMP-001-L/R</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="202.916933" transform="rotate(-0 232.440945 202.916933)">Old back-mount plate (Rev A, 178 long)</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="202.916675" transform="rotate(-0 561.259843 202.916675)">0</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="202.916675" transform="rotate(-0 589.606299 202.916675)">-</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="202.916675" transform="rotate(-0 827.716535 202.916675)">-</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="202.916675" transform="rotate(-0 924.094488 202.916675)">GRO-MS-001 A</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 203.247255)">HOLD - SUPERSEDED BY FIT-BMP-002. DO NOT MAKE (coat wall margin -0.6 to -18.7 mm over Z</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 207.2079)">1564-1586; top Z 1612)</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="216.664707" transform="rotate(-0 42.519685 216.664707)">X2</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="216.664707" transform="rotate(-0 79.370079 216.664707)">FIT-PEL-001, FIT-TRS-001</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="216.664965" transform="rotate(-0 232.440945 216.664965)">Old pelvis / lower-torso adapter blanks</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="216.664707" transform="rotate(-0 561.259843 216.664707)">0</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="216.664707" transform="rotate(-0 589.606299 216.664707)">-</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="216.664707" transform="rotate(-0 827.716535 216.664707)">-</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="216.664965" transform="rotate(-0 924.094488 216.664965)">CNC Draft 06</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="216.664707" transform="rotate(-0 997.795276 216.664707)">CANCELLED - DO NOT MAKE</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="224.176518" transform="rotate(-0 42.519685 224.176518)">X3</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="224.176518" transform="rotate(-0 79.370079 224.176518)">FIT-SHL-L/R-001, FIT-HIP-L/R-001</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="224.176776" transform="rotate(-0 232.440945 224.176776)">Old shoulder / hip adapter blanks</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="224.176518" transform="rotate(-0 561.259843 224.176518)">0</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="224.176518" transform="rotate(-0 589.606299 224.176518)">-</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="224.176518" transform="rotate(-0 827.716535 224.176518)">-</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="224.176776" transform="rotate(-0 924.094488 224.176776)">CNC Draft 06</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="224.176518" transform="rotate(-0 997.795276 224.176518)">CANCELLED - DO NOT MAKE</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="231.688329" transform="rotate(-0 42.519685 231.688329)">X4</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="231.688587" transform="rotate(-0 79.370079 231.688587)">FIT-HD-001 (+ Rev 03 ALT pads)</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="231.688587" transform="rotate(-0 232.440945 231.688587)">Old head/neck yoke blank</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="231.688329" transform="rotate(-0 561.259843 231.688329)">0</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="231.688329" transform="rotate(-0 589.606299 231.688329)">-</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="231.688329" transform="rotate(-0 827.716535 231.688329)">-</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="231.688587" transform="rotate(-0 924.094488 231.688587)">CNC Draft 06/10</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="231.688329" transform="rotate(-0 997.795276 231.688329)">CANCELLED - DO NOT MAKE</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="239.20014" transform="rotate(-0 42.519685 239.20014)">X5</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="239.200398" transform="rotate(-0 79.370079 239.200398)">SHL-*-bbox.dxf</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="239.200398" transform="rotate(-0 232.440945 239.200398)">Old panel bounding-box DXFs</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="239.20014" transform="rotate(-0 561.259843 239.20014)">0</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="239.20014" transform="rotate(-0 589.606299 239.20014)">-</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="239.20014" transform="rotate(-0 827.716535 239.20014)">-</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="239.20014" transform="rotate(-0 924.094488 239.20014)">-</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="239.200398" transform="rotate(-0 997.795276 239.200398)">WITHDRAWN - never cut from them</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="246.711951" transform="rotate(-0 42.519685 246.711951)">X6</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="246.712209" transform="rotate(-0 79.370079 246.712209)">Bought naval officer coat</text>
+   </g>
+   <g id="text_117">
+    <!-- Old priced line ($199 to $3,499, Option B parts list). The coat is a printed ASA shell -->
+    <g transform="translate(232.440945 247.043047)">
+     <text>
+      <tspan x="0" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">O</tspan>
+      <tspan x="2.595001" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">l</tspan>
+      <tspan x="3.510986" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">d</tspan>
+      <tspan x="5.603729" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="6.651718" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">p</tspan>
+      <tspan x="8.744461" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">r</tspan>
+      <tspan x="10.099915" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="11.0159" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">c</tspan>
+      <tspan x="12.828537" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">e</tspan>
+      <tspan x="14.856888" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">d</tspan>
+      <tspan x="16.949631" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="17.99762" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">l</tspan>
+      <tspan x="18.913605" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="19.82959" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">n</tspan>
+      <tspan x="21.919113" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">e</tspan>
+      <tspan x="23.947464" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="24.995453" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">(</tspan>
+      <tspan x="26.281693" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">1</tspan>
+      <tspan x="28.379272" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">9</tspan>
+      <tspan x="30.476852" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">9</tspan>
+      <tspan x="35.884201" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">3</tspan>
+      <tspan x="37.981781" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">,</tspan>
+      <tspan x="39.02977" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">4</tspan>
+      <tspan x="41.12735" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">9</tspan>
+      <tspan x="43.22493" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">9</tspan>
+      <tspan x="45.32251" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">,</tspan>
+      <tspan x="46.370499" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="47.418488" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">O</tspan>
+      <tspan x="50.013489" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">p</tspan>
+      <tspan x="52.106232" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="53.398911" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="54.314896" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">o</tspan>
+      <tspan x="56.331985" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">n</tspan>
+      <tspan x="58.421509" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="59.469498" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">B</tspan>
+      <tspan x="61.731277" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="62.779266" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">p</tspan>
+      <tspan x="64.872009" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">a</tspan>
+      <tspan x="66.892319" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">r</tspan>
+      <tspan x="68.247772" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="69.540451" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">s</tspan>
+      <tspan x="71.258118" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="72.306107" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">l</tspan>
+      <tspan x="73.222092" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="74.138077" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">s</tspan>
+      <tspan x="75.855743" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="77.148422" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">)</tspan>
+      <tspan x="78.434662" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">.</tspan>
+      <tspan x="79.482651" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="80.53064" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">T</tspan>
+      <tspan x="82.54451" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">h</tspan>
+      <tspan x="84.634033" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">e</tspan>
+      <tspan x="86.662384" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="87.710373" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">c</tspan>
+      <tspan x="89.52301" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">o</tspan>
+      <tspan x="91.5401" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">a</tspan>
+      <tspan x="93.56041" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="94.853088" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="95.901077" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="96.817062" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">s</tspan>
+      <tspan x="98.534729" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="99.582718" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">a</tspan>
+      <tspan x="101.603027" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="102.651016" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">p</tspan>
+      <tspan x="104.743759" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">r</tspan>
+      <tspan x="106.099213" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">i</tspan>
+      <tspan x="107.015198" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">n</tspan>
+      <tspan x="109.104721" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="110.3974" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">e</tspan>
+      <tspan x="112.425751" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">d</tspan>
+      <tspan x="114.518494" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="115.566483" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">A</tspan>
+      <tspan x="117.821823" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">S</tspan>
+      <tspan x="119.914566" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">A</tspan>
+      <tspan x="122.169907" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'"> </tspan>
+      <tspan x="123.217896" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">s</tspan>
+      <tspan x="124.935562" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">h</tspan>
+      <tspan x="127.025085" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">e</tspan>
+      <tspan x="129.053436" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">l</tspan>
+      <tspan x="129.969421" y="-0.5" style="font-size: 3.3px; font-family: 'DejaVu Sans'">l</tspan>
+      <tspan x="32.574432" y="-0.5" style="font-style: oblique; font-size: 3.3px; font-family: 'DejaVu Sans'">t</tspan>
+      <tspan x="33.867111" y="-0.5" style="font-style: oblique; font-size: 3.3px; font-family: 'DejaVu Sans'">o</tspan>
+     </text>
+    </g>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 251.003949)">with bought trim (D2, D4): see P1, P2, P3, T1, T2, T4, T6</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="246.711951" transform="rotate(-0 561.259843 246.711951)">0</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="246.711951" transform="rotate(-0 589.606299 246.711951)">-</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="246.711951" transform="rotate(-0 827.716535 246.711951)">-</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="246.711951" transform="rotate(-0 924.094488 246.711951)">-</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="246.712209" transform="rotate(-0 997.795276 246.712209)">WITHDRAWN - stale price line removed; replaced by the P and T line items</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="260.459982" transform="rotate(-0 42.519685 260.459982)">X7</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="260.46024" transform="rotate(-0 79.370079 260.46024)">Crystal shells (quote needed)</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 260.790563)">Old quote-needed line for crystal / glass shells. Replaced by S1, S1a, S1b, S2a-S2e and</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 264.751465)">T5; real glass only on rigid non-moving parts</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="260.459982" transform="rotate(-0 561.259843 260.459982)">0</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="260.459982" transform="rotate(-0 589.606299 260.459982)">-</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="260.459982" transform="rotate(-0 827.716535 260.459982)">-</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="260.459982" transform="rotate(-0 924.094488 260.459982)">-</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="260.46024" transform="rotate(-0 997.795276 260.46024)">WITHDRAWN - replaced by the S and T5 line items</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="274.208014" transform="rotate(-0 42.519685 274.208014)">H1</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="274.208014" transform="rotate(-0 79.370079 274.208014)">ISO 10642 M6x20 A2-70</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 274.538594)">plate -&gt; H2 lower hole (20-6-3.4 spacer = 10.6 engaged = 1.8 d; use M6x25 if spacer &gt;</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 278.499239)">5.0), 6.0 N.m</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="274.208014" transform="rotate(-0 561.259843 274.208014)">4</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="274.208272" transform="rotate(-0 589.606299 274.208272)">stainless A2-70</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="274.208272" transform="rotate(-0 827.716535 274.208272)">purchase</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="274.208014" transform="rotate(-0 924.094488 274.208014)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="274.208272" transform="rotate(-0 997.795276 274.208272)">buy (2 + 2 spare)</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="287.956045" transform="rotate(-0 42.519685 287.956045)">H2</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="287.956045" transform="rotate(-0 79.370079 287.956045)">ISO 10642 M5x25 A2-70</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="287.956303" transform="rotate(-0 232.440945 287.956303)">plate -&gt; tapped rail (11 = 2.2 d), 4.0 N.m</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="287.956045" transform="rotate(-0 561.259843 287.956045)">4</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="287.956303" transform="rotate(-0 589.606299 287.956303)">stainless A2-70</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="287.956303" transform="rotate(-0 827.716535 287.956303)">purchase</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="287.956045" transform="rotate(-0 924.094488 287.956045)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="287.956303" transform="rotate(-0 997.795276 287.956303)">buy</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="295.467856" transform="rotate(-0 42.519685 295.467856)">H3</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="295.467856" transform="rotate(-0 79.370079 295.467856)">ISO 4762 M5x16 A2-70</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="295.468114" transform="rotate(-0 232.440945 295.468114)">ring -&gt; rail end, with 1 washer (16-6-1 = 9 engaged = 1.8 d), 4.0 N.m</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="295.467856" transform="rotate(-0 561.259843 295.467856)">4</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="295.468114" transform="rotate(-0 589.606299 295.468114)">stainless A2-70</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="295.468114" transform="rotate(-0 827.716535 295.468114)">purchase</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="295.467856" transform="rotate(-0 924.094488 295.467856)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="295.468114" transform="rotate(-0 997.795276 295.468114)">buy</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="302.979668" transform="rotate(-0 42.519685 302.979668)">H4</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="302.979668" transform="rotate(-0 79.370079 302.979668)">ISO 4762 M5x20 A2-70</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="302.979925" transform="rotate(-0 232.440945 302.979925)">splice -&gt; ring (8) + lug -&gt; ring (12), through-bolted</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="302.979668" transform="rotate(-0 561.259843 302.979668)">20</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="302.979925" transform="rotate(-0 589.606299 302.979925)">stainless A2-70</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="302.979925" transform="rotate(-0 827.716535 302.979925)">purchase</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="302.979668" transform="rotate(-0 924.094488 302.979668)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="302.979925" transform="rotate(-0 997.795276 302.979925)">buy; 4.0 N.m metal, 2.0 N.m lugs</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="310.491479" transform="rotate(-0 42.519685 310.491479)">H5</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="310.491736" transform="rotate(-0 79.370079 310.491736)">ISO 10511 M5 nyloc nut A2</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="310.491736" transform="rotate(-0 232.440945 310.491736)">for H4</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="310.491479" transform="rotate(-0 561.259843 310.491479)">20</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="310.491736" transform="rotate(-0 589.606299 310.491736)">stainless A2</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="310.491736" transform="rotate(-0 827.716535 310.491736)">purchase</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="310.491479" transform="rotate(-0 924.094488 310.491479)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="310.491736" transform="rotate(-0 997.795276 310.491736)">buy</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="318.00329" transform="rotate(-0 42.519685 318.00329)">H6</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="318.00329" transform="rotate(-0 79.370079 318.00329)">ISO 4762 M5x20 / M5x30 A2-70</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="318.003547" transform="rotate(-0 232.440945 318.003547)">rail lug standoff Z1300 (2x M5x20) / Z1400 (2x M5x30)</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="318.00329" transform="rotate(-0 561.259843 318.00329)">4</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="318.003547" transform="rotate(-0 589.606299 318.003547)">stainless A2-70</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="318.003547" transform="rotate(-0 827.716535 318.003547)">purchase</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="318.00329" transform="rotate(-0 924.094488 318.00329)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="318.003547" transform="rotate(-0 997.795276 318.003547)">buy; 2.0 N.m</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="325.515101" transform="rotate(-0 42.519685 325.515101)">H7</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="325.515101" transform="rotate(-0 79.370079 325.515101)">ISO 7089 M5 A2</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 325.845681)">flat washer, ONE per M5 bolt: H3 4 + H4 20 + H6 4 = 28 (sheet GRO-MS-000 E); none on</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 329.806583)">countersunk screws</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="325.515101" transform="rotate(-0 561.259843 325.515101)">28</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="325.515358" transform="rotate(-0 589.606299 325.515358)">stainless A2</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="325.515358" transform="rotate(-0 827.716535 325.515358)">purchase</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="325.515101" transform="rotate(-0 924.094488 325.515101)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="325.515358" transform="rotate(-0 997.795276 325.515358)">buy</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="339.263132" transform="rotate(-0 42.519685 339.263132)">H8</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="339.26339" transform="rotate(-0 79.370079 339.26339)">BPR-A M6x16 pad screw</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="339.26339" transform="rotate(-0 232.440945 339.26339)">bumper A: dia 20 NBR swivel pad, A2 screw + M6 jam nut</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="339.263132" transform="rotate(-0 561.259843 339.263132)">2</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="339.263132" transform="rotate(-0 589.606299 339.263132)">A2 / NBR</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="339.26339" transform="rotate(-0 827.716535 339.26339)">purchase</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="339.263132" transform="rotate(-0 924.094488 339.263132)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="339.26339" transform="rotate(-0 997.795276 339.26339)">buy</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="346.774943" transform="rotate(-0 42.519685 346.774943)">H9</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(79.370079 347.105523)">ISO 10642 M6x20 A2-70 + M6 brass heat-</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(79.370079 351.066426)">set insert</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="346.775201" transform="rotate(-0 232.440945 346.775201)">bumper B screw into printed pad SHL-014</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="346.774943" transform="rotate(-0 561.259843 346.774943)">2</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="346.775201" transform="rotate(-0 589.606299 346.775201)">A2 / brass</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="346.775201" transform="rotate(-0 827.716535 346.775201)">purchase</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="346.774943" transform="rotate(-0 924.094488 346.774943)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="346.775201" transform="rotate(-0 997.795276 346.775201)">buy</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="360.522975" transform="rotate(-0 42.519685 360.522975)">H10</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="360.523232" transform="rotate(-0 79.370079 360.523232)">M3 heat-set insert + ISO 7380 M3x8 A2</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="360.523232" transform="rotate(-0 232.440945 360.523232)">printed panel joints at ~80 pitch</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="360.522975" transform="rotate(-0 561.259843 360.522975)">200</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="360.523232" transform="rotate(-0 589.606299 360.523232)">brass / A2</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="360.523232" transform="rotate(-0 827.716535 360.523232)">purchase</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="360.522975" transform="rotate(-0 924.094488 360.522975)">ENG-DECISIONS</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="360.523232" transform="rotate(-0 997.795276 360.523232)">buy</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="368.034786" transform="rotate(-0 42.519685 368.034786)">H11</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="368.035043" transform="rotate(-0 79.370079 368.035043)">M6 transfer screws</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="368.035043" transform="rotate(-0 232.440945 368.035043)">fit-up tool</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="368.034786" transform="rotate(-0 561.259843 368.034786)">2</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="368.035043" transform="rotate(-0 589.606299 368.035043)">steel</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="368.035043" transform="rotate(-0 827.716535 368.035043)">purchase (tool)</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="368.034786" transform="rotate(-0 924.094488 368.034786)">GRO-MS-000 E</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="368.035043" transform="rotate(-0 997.795276 368.035043)">buy</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="375.546597" transform="rotate(-0 42.519685 375.546597)">H12</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="375.546854" transform="rotate(-0 79.370079 375.546854)">Bolt-on shell mounts</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 375.877177)">Standard mounts and fasteners so every shell panel, lens, badge and cover can be</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 379.838079)">swapped later (upgrade path). Qty fixed when S1b, S2 and T5 are designed</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="375.546597" transform="rotate(-0 561.259843 375.546597)">TBD</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="375.546854" transform="rotate(-0 589.606299 375.546854)">stainless A2-70 / brass inserts (standard sizes, TBD)</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="375.546854" transform="rotate(-0 827.716535 375.546854)">purchase</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="375.546597" transform="rotate(-0 924.094488 375.546597)">-</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="375.546854" transform="rotate(-0 997.795276 375.546854)">OPEN: with the mount designs</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="389.294628" transform="rotate(-0 42.519685 389.294628)">C1</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="389.294886" transform="rotate(-0 79.370079 389.294886)">Loctite 243, 10 ml</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="389.294886" transform="rotate(-0 232.440945 389.294886)">all metal threads</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="389.294628" transform="rotate(-0 561.259843 389.294628)">1</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="389.294628" transform="rotate(-0 589.606299 389.294628)">-</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="389.294886" transform="rotate(-0 827.716535 389.294886)">purchase</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="389.294628" transform="rotate(-0 924.094488 389.294628)">-</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="389.294886" transform="rotate(-0 997.795276 389.294886)">buy</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="396.806439" transform="rotate(-0 42.519685 396.806439)">C2</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="396.806697" transform="rotate(-0 79.370079 396.806697)">Plexus MA300 (or 3M DP8005)</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="396.806697" transform="rotate(-0 232.440945 396.806697)">lug / panel bonds</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="396.806439" transform="rotate(-0 561.259843 396.806439)">2</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="396.806697" transform="rotate(-0 589.606299 396.806697)">methacrylate</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="396.806697" transform="rotate(-0 827.716535 396.806697)">purchase</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="396.806439" transform="rotate(-0 924.094488 396.806439)">-</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="396.806697" transform="rotate(-0 997.795276 396.806697)">buy</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="404.31825" transform="rotate(-0 42.519685 404.31825)">C3</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="404.318508" transform="rotate(-0 79.370079 404.318508)">3M neoprene pad 2 mm, adhesive-backed</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="404.318508" transform="rotate(-0 232.440945 404.318508)">bumper B contact face + fit-up shims</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="404.31825" transform="rotate(-0 561.259843 404.31825)">1</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="404.31825" transform="rotate(-0 589.606299 404.31825)">neoprene</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="404.318508" transform="rotate(-0 827.716535 404.318508)">purchase</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="404.31825" transform="rotate(-0 924.094488 404.31825)">-</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="404.318508" transform="rotate(-0 997.795276 404.318508)">buy</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="411.830061" transform="rotate(-0 42.519685 411.830061)">P1</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="411.830061" transform="rotate(-0 79.370079 411.830061)">SHL-003</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="411.830319" transform="rotate(-0 232.440945 411.830319)">Coat/torso shell, CLOSED double-breasted</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="411.830061" transform="rotate(-0 561.259843 411.830061)">1</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="411.830061" transform="rotate(-0 589.606299 411.830061)">ASA FDM 3.0 (or PA12 MJF)</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="411.830319" transform="rotate(-0 827.716535 411.830319)">print in panels</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 412.160383)">GRO-MS-102 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 416.121286)">(options)</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 412.160641)">OPTIONS DRAWN (Rev 06d) - PROPRIETOR'S CALL PENDING: 16 panels in tiers P-A or P-B x</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 416.121544)">front seam F1/F2, all fit a 350 bed; armhole not cut (AH-1/AH-2 candidates); glass</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 420.082446)">badge cut-out in panel T4-FL (Q-P1..P6)</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="431.814313" transform="rotate(-0 42.519685 431.814313)">P2</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="431.814313" transform="rotate(-0 79.370079 431.814313)">SHL-003-LUG rev B</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="431.814571" transform="rotate(-0 232.440945 431.814571)">Coat lug on ring, radial slot (gap 13.2-17.7 fit)</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="431.814313" transform="rotate(-0 561.259843 431.814313)">12</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="431.814313" transform="rotate(-0 589.606299 431.814313)">ASA</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="431.814571" transform="rotate(-0 827.716535 431.814571)">print</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="431.814313" transform="rotate(-0 924.094488 431.814313)">-</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="431.814571" transform="rotate(-0 997.795276 431.814571)">PRINT-READY (fit part)</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="439.326124" transform="rotate(-0 42.519685 439.326124)">P3</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="439.326124" transform="rotate(-0 79.370079 439.326124)">SHL-003-LUG-RAIL</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="439.326382" transform="rotate(-0 232.440945 439.326382)">Rail lug standoffs Z1300 (19.1 thk) / Z1400 (29.1 thk), 2 each</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="439.326124" transform="rotate(-0 561.259843 439.326124)">4</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="439.326124" transform="rotate(-0 589.606299 439.326124)">ASA</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="439.326382" transform="rotate(-0 827.716535 439.326382)">print</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="439.326124" transform="rotate(-0 924.094488 439.326124)">-</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 439.656704)">FIT PART - HOLD UNTIL COAT IS CUT: standoff varies -1.9..+2.3 mm (Z1300) / -1.8..+2.0</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 443.617607)">(Z1400) over the 20x30 foot; print oversize + trim at fit-up; install order in print-</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 447.578509)">parts/SHL-003-LUG-RAIL-INSTALL.md</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="459.310376" transform="rotate(-0 42.519685 459.310376)">P4</text>
+   </g>
+   <g id="text_276">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="459.310376" transform="rotate(-0 79.370079 459.310376)">SHL-014-BPR-B-L/R</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="459.310634" transform="rotate(-0 232.440945 459.310634)">Bumper B pad shaped to the H2 back (18.5-36.7 tall)</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="459.310376" transform="rotate(-0 561.259843 459.310376)">2</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="459.310634" transform="rotate(-0 589.606299 459.310634)">ASA + C3 pad</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="459.310634" transform="rotate(-0 827.716535 459.310634)">print</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="459.310376" transform="rotate(-0 924.094488 459.310376)">-</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 459.640956)">PRINT-READY (fit part); winding repaired, signed volume +16,040 mm3; H2 torso clearance</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 463.601859)">face 2.0 mm, edge 1.07 mm (2 mm neoprene, BOM C3, takes up the edge)</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="473.058408" transform="rotate(-0 42.519685 473.058408)">P5</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="473.058408" transform="rotate(-0 79.370079 473.058408)">SHL-010/011</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="473.058665" transform="rotate(-0 232.440945 473.058665)">ANKLE boots L/R (decided A3a: shaft hidden by trousers), trimmed Z 104</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="473.058408" transform="rotate(-0 561.259843 473.058408)">2</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="473.058665" transform="rotate(-0 589.606299 473.058665)">ASA 3.0, gloss black</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="473.058665" transform="rotate(-0 827.716535 473.058665)">print</text>
+   </g>
+   <g id="text_289">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="473.058408" transform="rotate(-0 924.094488 473.058408)">-</text>
+   </g>
+   <g id="text_290">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="473.058408" transform="rotate(-0 997.795276 473.058408)">PRINT-READY</text>
+   </g>
+   <g id="text_291">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="480.570219" transform="rotate(-0 42.519685 480.570219)">P6</text>
+   </g>
+   <g id="text_292">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="480.570219" transform="rotate(-0 79.370079 480.570219)">SHL-004/005, SHL-008/009</text>
+   </g>
+   <g id="text_293">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="480.570477" transform="rotate(-0 232.440945 480.570477)">Sleeves, trousers</text>
+   </g>
+   <g id="text_294">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="480.570219" transform="rotate(-0 561.259843 480.570219)">4</text>
+   </g>
+   <g id="text_295">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="480.570219" transform="rotate(-0 589.606299 480.570219)">ASA 3.0</text>
+   </g>
+   <g id="text_296">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="480.570477" transform="rotate(-0 827.716535 480.570477)">print</text>
+   </g>
+   <g id="text_297">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 480.900541)">GRO-MS-103 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 484.861443)">(options)</text>
+   </g>
+   <g id="text_298">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 480.900799)">OPTIONS DRAWN (Rev 06d) - PROPRIETOR'S CALL PENDING: sleeve split shoulder/elbow,</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 484.861701)">trouser split knee (E2); carried by clamp bands P6a (Q-B3, Q-B4)</text>
+   </g>
+   <g id="text_299">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="494.31825" transform="rotate(-0 42.519685 494.31825)">P6a</text>
+   </g>
+   <g id="text_300">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="494.31825" transform="rotate(-0 79.370079 494.31825)">CB-UA/FA/TH/SH-L/R</text>
+   </g>
+   <g id="text_301">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 494.64883)">Clamp bands on the H2 links (upper arm, forearm, thigh, shin), L + R; sleeve / trouser</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 498.609733)">shells bolt on with M3 inserts + ISO 7380 M3x8 (standard mount)</text>
+   </g>
+   <g id="text_302">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(561.259843 494.648572)">TBD</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(561.259843 498.609217)">(8)</text>
+   </g>
+   <g id="text_303">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="494.318508" transform="rotate(-0 589.606299 494.318508)">ASA FDM or MJF PA12, 4.0 wall (proposal, Q-B1)</text>
+   </g>
+   <g id="text_304">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="494.318508" transform="rotate(-0 827.716535 494.318508)">print</text>
+   </g>
+   <g id="text_305">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 494.648572)">GRO-MS-103 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 498.609475)">(options)</text>
+   </g>
+   <g id="text_306">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 494.64883)">OPTIONS DRAWN (Rev 06d) - PROPRIETOR'S CALL PENDING: style C1 clamshell 2x M4 + nyloc</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 498.609733)">or C2 hinge (Q-B2); joint sweep not run</text>
+   </g>
+   <g id="text_307">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="508.066539" transform="rotate(-0 42.519685 508.066539)">P6b</text>
+   </g>
+   <g id="text_308">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="508.066282" transform="rotate(-0 79.370079 508.066282)">CB-*-TPU</text>
+   </g>
+   <g id="text_309">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="508.066539" transform="rotate(-0 232.440945 508.066539)">TPU liner inside each clamp band, 2.0 or 3.0 mm (Q-B1)</text>
+   </g>
+   <g id="text_310">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(561.259843 508.396604)">TBD</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(561.259843 512.357248)">(8)</text>
+   </g>
+   <g id="text_311">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="508.066282" transform="rotate(-0 589.606299 508.066282)">TPU</text>
+   </g>
+   <g id="text_312">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="508.066539" transform="rotate(-0 827.716535 508.066539)">print</text>
+   </g>
+   <g id="text_313">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 508.396604)">GRO-MS-103 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 512.357506)">(options)</text>
+   </g>
+   <g id="text_314">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="508.066539" transform="rotate(-0 997.795276 508.066539)">OPTIONS DRAWN (Rev 06d) - PROPRIETOR'S CALL PENDING</text>
+   </g>
+   <g id="text_315">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="521.814313" transform="rotate(-0 42.519685 521.814313)">P7</text>
+   </g>
+   <g id="text_316">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="521.814313" transform="rotate(-0 79.370079 521.814313)">COL-001 rev B</text>
+   </g>
+   <g id="text_317">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="521.814571" transform="rotate(-0 232.440945 521.814571)">Standing collar trimmed to Z &gt;= 1640 (clears torso 12.8 mm); cowl SHL-012 below</text>
+   </g>
+   <g id="text_318">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="521.814313" transform="rotate(-0 561.259843 521.814313)">1</text>
+   </g>
+   <g id="text_319">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="521.814571" transform="rotate(-0 589.606299 521.814571)">ASA, navy + gold piping</text>
+   </g>
+   <g id="text_320">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="521.814571" transform="rotate(-0 827.716535 521.814571)">print</text>
+   </g>
+   <g id="text_321">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="521.814313" transform="rotate(-0 924.094488 521.814313)">-</text>
+   </g>
+   <g id="text_322">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 522.144893)">PRINT-READY on condition: H2 head soft limits pitch +1..+48 deg, yaw +-55 deg (min</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 526.105796)">clearance 4.3 mm, verify_rev06a; contact beyond them). Decision A9 amended (Amendment</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 530.06644)">B)</text>
+   </g>
+   <g id="text_323">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="541.798823" transform="rotate(-0 42.519685 541.798823)">P7b</text>
+   </g>
+   <g id="text_324">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="541.798565" transform="rotate(-0 79.370079 541.798565)">SHL-012</text>
+   </g>
+   <g id="text_325">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="541.798823" transform="rotate(-0 232.440945 541.798823)">Yoke cowl over the H2 torso top Z 1561-1659</text>
+   </g>
+   <g id="text_326">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="541.798565" transform="rotate(-0 561.259843 541.798565)">1</text>
+   </g>
+   <g id="text_327">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="541.798565" transform="rotate(-0 589.606299 541.798565)">ASA 3.0</text>
+   </g>
+   <g id="text_328">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="541.798823" transform="rotate(-0 827.716535 541.798823)">print</text>
+   </g>
+   <g id="text_329">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 542.128887)">GRO-MS-101 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 546.08979)">(options)</text>
+   </g>
+   <g id="text_330">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 542.129145)">OPTIONS DRAWN (Rev 06d) - PROPRIETOR'S CALL PENDING: fixed cowl A1 one piece (204 x 201</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 546.090048)">x 80, fits 350 bed) / A2 L-R / A3 front-back, lower edge butt Z 1560 or lap Z 1540;</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 550.05095)">collar seat and moving shoulder cap B open (Q-C1..C5)</text>
+   </g>
+   <g id="text_331">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="561.782817" transform="rotate(-0 42.519685 561.782817)">P8</text>
+   </g>
+   <g id="text_332">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="561.782817" transform="rotate(-0 79.370079 561.782817)">CORE-001</text>
+   </g>
+   <g id="text_333">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="232.440945" y="561.783075" transform="rotate(-0 232.440945 561.783075)">Core panel behind the closed front (A2): not visible, DEFERRED to an open-front variant</text>
+   </g>
+   <g id="text_334">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="561.782817" transform="rotate(-0 561.259843 561.782817)">0</text>
+   </g>
+   <g id="text_335">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="561.782817" transform="rotate(-0 589.606299 561.782817)">-</text>
+   </g>
+   <g id="text_336">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="561.782817" transform="rotate(-0 827.716535 561.782817)">-</text>
+   </g>
+   <g id="text_337">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 562.113139)">GRO-MS-104 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 566.074042)">(space claim)</text>
+   </g>
+   <g id="text_338">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 562.113397)">DEFERRED - not built in build 1 (decision A2a); space claim 114 x 160 x 190 mm drawn,</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 566.0743)">mount options M-a/M-b/M-c listed (Q-K1, Q-K2)</text>
+   </g>
+   <g id="text_339">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="575.530849" transform="rotate(-0 42.519685 575.530849)">S1</text>
+   </g>
+   <g id="text_340">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="575.531106" transform="rotate(-0 79.370079 575.531106)">LNS-001 (replaces SKN-001)</text>
+   </g>
+   <g id="text_341">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 575.861429)">Face lens, rigid, non-moving: gold circuit print on the lens; right side = mirror of</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 579.822331)">left (A4a). Sits over the internal display (S1a). Rough size: head envelope 230 x 175 x</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 583.783233)">260 mm (CAD ALT smooth head); the lens is a part of it, not yet cut</text>
+   </g>
+   <g id="text_342">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="575.530849" transform="rotate(-0 561.259843 575.530849)">1</text>
+   </g>
+   <g id="text_343">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 575.861429)">chemically strengthened, laminated aluminosilicate glass +</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 579.822331)">gold circuit print</text>
+   </g>
+   <g id="text_344">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="575.531106" transform="rotate(-0 827.716535 575.531106)">cut / laminate / print</text>
+   </g>
+   <g id="text_345">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="575.530849" transform="rotate(-0 924.094488 575.530849)">-</text>
+   </g>
+   <g id="text_346">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 575.861429)">OPEN: lens + display mount design. Replaces the withdrawn cast silicone head skin</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(997.795276 579.822331)">SKN-001 (Sorta-Clear 37)</text>
+   </g>
+   <g id="text_347">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="595.515101" transform="rotate(-0 42.519685 595.515101)">S1a</text>
+   </g>
+   <g id="text_348">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="595.515101" transform="rotate(-0 79.370079 595.515101)">DSP-001</text>
+   </g>
+   <g id="text_349">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 595.845681)">Internal display behind the face lens: carries the gold-white eyes and the warm</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 599.806583)">moderate smile (the expression moves, the glass does not). Size and type not yet chosen</text>
+   </g>
+   <g id="text_350">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="595.515101" transform="rotate(-0 561.259843 595.515101)">1</text>
+   </g>
+   <g id="text_351">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="595.515358" transform="rotate(-0 589.606299 595.515358)">display module (type TBD)</text>
+   </g>
+   <g id="text_352">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="595.515358" transform="rotate(-0 827.716535 595.515358)">purchase</text>
+   </g>
+   <g id="text_353">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="595.515101" transform="rotate(-0 924.094488 595.515101)">-</text>
+   </g>
+   <g id="text_354">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="595.515358" transform="rotate(-0 997.795276 595.515358)">OPEN: lens + display mount design; H2 two-eye camera must still see out (eye windows)</text>
+   </g>
+   <g id="text_355">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="609.26339" transform="rotate(-0 42.519685 609.26339)">S1b</text>
+   </g>
+   <g id="text_356">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="609.263132" transform="rotate(-0 79.370079 609.263132)">MNT-001</text>
+   </g>
+   <g id="text_357">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 609.593712)">Lens + display mount to the H2 head, standard bolt-on mounts. The old 3M Dual Lock</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 613.554614)">head-skin attach (B3) was for the silicone skin and is not assumed for the glass lens</text>
+   </g>
+   <g id="text_358">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="609.263132" transform="rotate(-0 561.259843 609.263132)">1</text>
+   </g>
+   <g id="text_359">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="609.26339" transform="rotate(-0 589.606299 609.26339)">TBD (design open)</text>
+   </g>
+   <g id="text_360">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="609.263132" transform="rotate(-0 827.716535 609.263132)">TBD</text>
+   </g>
+   <g id="text_361">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="609.263132" transform="rotate(-0 924.094488 609.263132)">-</text>
+   </g>
+   <g id="text_362">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="609.26339" transform="rotate(-0 997.795276 609.26339)">OPEN: lens + display mount design</text>
+   </g>
+   <g id="text_363">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="623.011164" transform="rotate(-0 42.519685 623.011164)">S2a</text>
+   </g>
+   <g id="text_364">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="623.011421" transform="rotate(-0 79.370079 623.011421)">SKN-002 (re-specified)</text>
+   </g>
+   <g id="text_365">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 623.341744)">Neck joint cover, flexible clear skin over the neck joint. Rough size: neck envelope</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 627.302646)">ENV_002 110 x 100 x 70 mm (provisional)</text>
+   </g>
+   <g id="text_366">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="623.011164" transform="rotate(-0 561.259843 623.011164)">1</text>
+   </g>
+   <g id="text_367">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="623.011421" transform="rotate(-0 589.606299 623.011421)">clear flexible TPU</text>
+   </g>
+   <g id="text_368">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(827.716535 623.341744)">TBD (print / cast,</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(827.716535 627.302646)">tooling TBD)</text>
+   </g>
+   <g id="text_369">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="623.011164" transform="rotate(-0 924.094488 623.011164)">-</text>
+   </g>
+   <g id="text_370">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="623.011421" transform="rotate(-0 997.795276 623.011421)">OPEN: design not done. Replaces the withdrawn cast silicone neck skin (Sorta-Clear 37)</text>
+   </g>
+   <g id="text_371">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="636.759453" transform="rotate(-0 42.519685 636.759453)">S2b</text>
+   </g>
+   <g id="text_372">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="636.759195" transform="rotate(-0 79.370079 636.759195)">HND-001-L/R</text>
+   </g>
+   <g id="text_373">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 637.089775)">Hand shells L/R, faceted, clear. Rough size each: 107 x 69 x 183 mm (hand skin cavity</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 641.050677)">SKN-006 envelope)</text>
+   </g>
+   <g id="text_374">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="636.759195" transform="rotate(-0 561.259843 636.759195)">2</text>
+   </g>
+   <g id="text_375">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="636.759453" transform="rotate(-0 589.606299 636.759453)">clear polycarbonate (faceted)</text>
+   </g>
+   <g id="text_376">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(827.716535 637.089775)">TBD (thermoform /</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(827.716535 641.050677)">machine / print, TBD)</text>
+   </g>
+   <g id="text_377">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="636.759195" transform="rotate(-0 924.094488 636.759195)">-</text>
+   </g>
+   <g id="text_378">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="636.759453" transform="rotate(-0 997.795276 636.759453)">OPEN: design not done. Replaces the withdrawn Dragon Skin 20 hand skins</text>
+   </g>
+   <g id="text_379">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="650.507227" transform="rotate(-0 42.519685 650.507227)">S2c</text>
+   </g>
+   <g id="text_380">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="650.507227" transform="rotate(-0 79.370079 650.507227)">FNG-001</text>
+   </g>
+   <g id="text_381">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 650.837807)">Finger segment shells (5 fingers per hand, 2 hands), faceted, clear. Segment count and</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 654.798709)">size not designed</text>
+   </g>
+   <g id="text_382">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="650.507227" transform="rotate(-0 561.259843 650.507227)">TBD</text>
+   </g>
+   <g id="text_383">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="650.507484" transform="rotate(-0 589.606299 650.507484)">clear polycarbonate (faceted)</text>
+   </g>
+   <g id="text_384">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="650.507227" transform="rotate(-0 827.716535 650.507227)">TBD</text>
+   </g>
+   <g id="text_385">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="650.507227" transform="rotate(-0 924.094488 650.507227)">-</text>
+   </g>
+   <g id="text_386">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="650.507484" transform="rotate(-0 997.795276 650.507484)">OPEN: segment split and sizes not designed</text>
+   </g>
+   <g id="text_387">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="664.255516" transform="rotate(-0 42.519685 664.255516)">S2d</text>
+   </g>
+   <g id="text_388">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="664.255258" transform="rotate(-0 79.370079 664.255258)">ARM-001-L/R</text>
+   </g>
+   <g id="text_389">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 664.585838)">Forearm shells L/R, faceted, clear. Size: the whole-arm envelope ENV_004 is 171 x 103 x</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 668.54674)">654 mm; the forearm is not yet cut from it</text>
+   </g>
+   <g id="text_390">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="664.255258" transform="rotate(-0 561.259843 664.255258)">2</text>
+   </g>
+   <g id="text_391">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="664.255516" transform="rotate(-0 589.606299 664.255516)">clear polycarbonate (faceted)</text>
+   </g>
+   <g id="text_392">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="664.255258" transform="rotate(-0 827.716535 664.255258)">TBD</text>
+   </g>
+   <g id="text_393">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="664.255258" transform="rotate(-0 924.094488 664.255258)">-</text>
+   </g>
+   <g id="text_394">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="664.255516" transform="rotate(-0 997.795276 664.255516)">OPEN: design not done</text>
+   </g>
+   <g id="text_395">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="678.00329" transform="rotate(-0 42.519685 678.00329)">S2e</text>
+   </g>
+   <g id="text_396">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="678.00329" transform="rotate(-0 79.370079 678.00329)">JNT-001</text>
+   </g>
+   <g id="text_397">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 678.33387)">Joint covers (neck, elbow, wrist and any other flexing joint), flexible clear skin over</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 682.294772)">the joints. Joint list and qty not defined; settle with the clamp bands (B6)</text>
+   </g>
+   <g id="text_398">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="678.00329" transform="rotate(-0 561.259843 678.00329)">TBD</text>
+   </g>
+   <g id="text_399">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="678.003547" transform="rotate(-0 589.606299 678.003547)">clear flexible TPU</text>
+   </g>
+   <g id="text_400">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="678.00329" transform="rotate(-0 827.716535 678.00329)">TBD</text>
+   </g>
+   <g id="text_401">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="678.00329" transform="rotate(-0 924.094488 678.00329)">-</text>
+   </g>
+   <g id="text_402">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="678.003547" transform="rotate(-0 997.795276 678.003547)">OPEN: joint list, sizes and tooling not designed</text>
+   </g>
+   <g id="text_403">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="691.751321" transform="rotate(-0 42.519685 691.751321)">S3</text>
+   </g>
+   <g id="text_404">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="691.751321" transform="rotate(-0 79.370079 691.751321)">WIN-001</text>
+   </g>
+   <g id="text_405">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(232.440945 692.081901)">Chest-core window, rigid glass. DEFERRED with CORE-001 (A2a): never seen behind the</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(232.440945 696.042803)">closed coat, so not built in build 1. Spec recorded for any open-front variant</text>
+   </g>
+   <g id="text_406">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="691.751321" transform="rotate(-0 561.259843 691.751321)">0</text>
+   </g>
+   <g id="text_407">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 692.081901)">chemically strengthened, laminated aluminosilicate glass</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(589.606299 696.042803)">(grade TBD)</text>
+   </g>
+   <g id="text_408">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="691.751321" transform="rotate(-0 827.716535 691.751321)">-</text>
+   </g>
+   <g id="text_409">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 692.081643)">GRO-MS-104 A</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(924.094488 696.042546)">(space claim)</text>
+   </g>
+   <g id="text_410">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="997.795276" y="691.751579" transform="rotate(-0 997.795276 691.751579)">DEFERRED - not built in build 1 (A2a); qty 0</text>
+   </g>
+   <g id="text_411">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="705.499353" transform="rotate(-0 42.519685 705.499353)">T1</text>
+   </g>
+   <g id="text_412">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="705.499353" transform="rotate(-0 79.370079 705.499353)">GLD-*</text>
+   </g>
+   <g id="text_413">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="705.49961" transform="rotate(-0 232.440945 705.49961)">Gold cord piping 4 mm</text>
+   </g>
+   <g id="text_414">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="705.499353" transform="rotate(-0 561.259843 705.499353)">25</text>
+   </g>
+   <g id="text_415">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="705.499353" transform="rotate(-0 589.606299 705.499353)">metres</text>
+   </g>
+   <g id="text_416">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="705.49961" transform="rotate(-0 827.716535 705.49961)">purchase + bond</text>
+   </g>
+   <g id="text_417">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="705.499353" transform="rotate(-0 924.094488 705.499353)">-</text>
+   </g>
+   <g id="text_418">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="705.49961" transform="rotate(-0 997.795276 705.49961)">buy</text>
+   </g>
+   <g id="text_419">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="713.011164" transform="rotate(-0 42.519685 713.011164)">T2</text>
+   </g>
+   <g id="text_420">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="713.011421" transform="rotate(-0 79.370079 713.011421)">VARA buttons</text>
+   </g>
+   <g id="text_421">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="713.011421" transform="rotate(-0 232.440945 713.011421)">Gold naval buttons 20 mm: 10 (= model; 2x4 double-breasted + 2 upper) (A1a)</text>
+   </g>
+   <g id="text_422">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="713.011164" transform="rotate(-0 561.259843 713.011164)">10</text>
+   </g>
+   <g id="text_423">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="713.011421" transform="rotate(-0 589.606299 713.011421)">brass, gold</text>
+   </g>
+   <g id="text_424">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="713.011421" transform="rotate(-0 827.716535 713.011421)">purchase</text>
+   </g>
+   <g id="text_425">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="713.011164" transform="rotate(-0 924.094488 713.011164)">-</text>
+   </g>
+   <g id="text_426">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="713.011421" transform="rotate(-0 997.795276 713.011421)">buy 10 + 2 spare</text>
+   </g>
+   <g id="text_427">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="720.522975" transform="rotate(-0 42.519685 720.522975)">T3</text>
+   </g>
+   <g id="text_428">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="720.523232" transform="rotate(-0 79.370079 720.523232)">STR collar stars</text>
+   </g>
+   <g id="text_429">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="720.523232" transform="rotate(-0 232.440945 720.523232)">Collar stars (2)</text>
+   </g>
+   <g id="text_430">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="720.522975" transform="rotate(-0 561.259843 720.522975)">2</text>
+   </g>
+   <g id="text_431">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="720.523232" transform="rotate(-0 589.606299 720.523232)">SLA, gilded</text>
+   </g>
+   <g id="text_432">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="720.523232" transform="rotate(-0 827.716535 720.523232)">SLA print</text>
+   </g>
+   <g id="text_433">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="720.522975" transform="rotate(-0 924.094488 720.522975)">-</text>
+   </g>
+   <g id="text_434">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="720.522975" transform="rotate(-0 997.795276 720.522975)">PRINT-READY</text>
+   </g>
+   <g id="text_435">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="728.034786" transform="rotate(-0 42.519685 728.034786)">T4</text>
+   </g>
+   <g id="text_436">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="728.035043" transform="rotate(-0 79.370079 728.035043)">STR cuff stars</text>
+   </g>
+   <g id="text_437">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="728.035043" transform="rotate(-0 232.440945 728.035043)">Cuff stars L/R, clean 5-point star dia 36 x 1.5 at the DET6 positions (A5a)</text>
+   </g>
+   <g id="text_438">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="728.034786" transform="rotate(-0 561.259843 728.034786)">2</text>
+   </g>
+   <g id="text_439">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="728.035043" transform="rotate(-0 589.606299 728.035043)">SLA flexible 80A + flexible gold paint</text>
+   </g>
+   <g id="text_440">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="728.035043" transform="rotate(-0 827.716535 728.035043)">SLA print</text>
+   </g>
+   <g id="text_441">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="728.034786" transform="rotate(-0 924.094488 728.034786)">-</text>
+   </g>
+   <g id="text_442">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #005a00" x="997.795276" y="728.034786" transform="rotate(-0 997.795276 728.034786)">PRINT-READY</text>
+   </g>
+   <g id="text_443">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="735.546597" transform="rotate(-0 42.519685 735.546597)">T5</text>
+   </g>
+   <g id="text_444">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="735.546854" transform="rotate(-0 79.370079 735.546854)">LOG (rev06d: glass badge)</text>
+   </g>
+   <g id="text_445">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 735.877177)">Yin-yang emblem as a gold-rimmed glass badge inset in the coat's upper-left chest, same</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 739.838079)">spot as the old printed emblem. Rough size from CAD: rim 95 mm dia x 1.6; glass yin-</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'" transform="translate(232.440945 743.798981)">yang field about 76 x 63 mm. The crystal-body yin-yang stays under the coat</text>
+   </g>
+   <g id="text_446">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="735.546597" transform="rotate(-0 561.259843 735.546597)">1</text>
+   </g>
+   <g id="text_447">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="735.546854" transform="rotate(-0 589.606299 735.546854)">glass inset (grade TBD) + gold rim (material TBD)</text>
+   </g>
+   <g id="text_448">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="735.546597" transform="rotate(-0 827.716535 735.546597)">TBD</text>
+   </g>
+   <g id="text_449">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="735.546597" transform="rotate(-0 924.094488 735.546597)">-</text>
+   </g>
+   <g id="text_450">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 735.877177)">OPEN: badge design, coat cut-out and bolt-on mount. Replaces the SLA tough painted</text>
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; fill: #005a00" transform="translate(997.795276 739.838079)">emblem (was PRINT-READY, now withdrawn)</text>
+   </g>
+   <g id="text_451">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="755.530849" transform="rotate(-0 42.519685 755.530849)">T6</text>
+   </g>
+   <g id="text_452">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="755.530849" transform="rotate(-0 79.370079 755.530849)">EPA</text>
+   </g>
+   <g id="text_453">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="755.531106" transform="rotate(-0 232.440945 755.531106)">Epaulette boards + bullion fringe</text>
+   </g>
+   <g id="text_454">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="755.530849" transform="rotate(-0 561.259843 755.530849)">2</text>
+   </g>
+   <g id="text_455">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="755.531106" transform="rotate(-0 589.606299 755.531106)">ASA + purchased fringe</text>
+   </g>
+   <g id="text_456">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="755.531106" transform="rotate(-0 827.716535 755.531106)">print + buy</text>
+   </g>
+   <g id="text_457">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="755.530849" transform="rotate(-0 924.094488 755.530849)">-</text>
+   </g>
+   <g id="text_458">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="755.531106" transform="rotate(-0 997.795276 755.531106)">boards print-ready; fringe buy</text>
+   </g>
+   <g id="text_459">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="763.04266" transform="rotate(-0 42.519685 763.04266)">F1</text>
+   </g>
+   <g id="text_460">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="79.370079" y="763.042917" transform="rotate(-0 79.370079 763.042917)">Fabric gussets</text>
+   </g>
+   <g id="text_461">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="232.440945" y="763.042917" transform="rotate(-0 232.440945 763.042917)">Armscye, elbow, knee, waist</text>
+   </g>
+   <g id="text_462">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="561.259843" y="763.04266" transform="rotate(-0 561.259843 763.04266)">1</text>
+   </g>
+   <g id="text_463">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="589.606299" y="763.042917" transform="rotate(-0 589.606299 763.042917)">navy 4-way stretch</text>
+   </g>
+   <g id="text_464">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.716535" y="763.04266" transform="rotate(-0 827.716535 763.04266)">sew</text>
+   </g>
+   <g id="text_465">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="924.094488" y="763.04266" transform="rotate(-0 924.094488 763.04266)">-</text>
+   </g>
+   <g id="text_466">
+    <text style="font-size: 3.3px; font-family: 'DejaVu Sans'; text-anchor: start" x="997.795276" y="763.042917" transform="rotate(-0 997.795276 763.042917)">pattern at fit-up</text>
+   </g>
+   <g id="text_467">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="955.275591" y="940.397795" transform="rotate(-0 955.275591 940.397795)">ADMIRAL SIR GROBIE - MACHINE-SHOP DRAWING</text>
+   </g>
+   <g id="text_468">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="965.130309" transform="rotate(-0 955.275591 965.130309)">PART NO.</text>
+   </g>
+   <g id="text_469">
+    <text style="font-weight: 700; font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="965.234434" transform="rotate(-0 1060.15748 965.234434)">BOM-rev06d-package</text>
+   </g>
+   <g id="text_470">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="985.539758" transform="rotate(-0 955.275591 985.539758)">NAME</text>
+   </g>
+   <g id="text_471">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="985.643883" transform="rotate(-0 1060.15748 985.643883)">Bill of materials</text>
+   </g>
+   <g id="text_472">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="1005.949206" transform="rotate(-0 955.275591 1005.949206)">MATERIAL</text>
+   </g>
+   <g id="text_473">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="1006.053331" transform="rotate(-0 1060.15748 1006.053331)">see lines</text>
+   </g>
+   <g id="text_474">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="1026.358655" transform="rotate(-0 955.275591 1026.358655)">STOCK</text>
+   </g>
+   <g id="text_475">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="1026.462562" transform="rotate(-0 1060.15748 1026.462562)">-</text>
+   </g>
+   <g id="text_476">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="1046.768104" transform="rotate(-0 955.275591 1046.768104)">QTY / GROBIE</text>
+   </g>
+   <g id="text_477">
+    <text style="font-weight: 700; font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="1046.872229" transform="rotate(-0 1060.15748 1046.872229)">1 Grobie</text>
+   </g>
+   <g id="text_478">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="1067.177553" transform="rotate(-0 955.275591 1067.177553)">FINISH</text>
+   </g>
+   <g id="text_479">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="1067.281459" transform="rotate(-0 1060.15748 1067.281459)">-</text>
+   </g>
+   <g id="text_480">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="955.275591" y="1087.587205" transform="rotate(-0 955.275591 1087.587205)">MASS (calc.)</text>
+   </g>
+   <g id="text_481">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="1060.15748" y="1087.691127" transform="rotate(-0 1060.15748 1087.691127)">1.36 kg frame (unchanged)</text>
+   </g>
+   <g id="text_482">
+    <text style="font-size: 5.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="955.275591" y="1135.209252" transform="rotate(-0 955.275591 1135.209252)">DWG GRO-MS-BOM   REV F   SCALE n/a   SHEET 1 of 1   DATE Dec 7, 2026 (CST)   UNITS mm</text>
+   </g>
+   <g id="text_483">
+    <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="955.275591" y="1152.165165" transform="rotate(-0 955.275591 1152.165165)">STATUS: machined rows M1-M8 RELEASED and unchanged (Rev 06c). Rows P1, P6, P6a, P6b, P7b, P8, S3: Rev 06d option study, Proprietor's call pending.</text>
+   </g>
+   <g id="text_484">
+    <text style="font-size: 4.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="946.771654" y="911.338583" transform="rotate(-0 946.771654 911.338583)">SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (dual). Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4311e0c893">
+   <rect x="0" y="0" width="1683.779528" height="1190.551181"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,5 @@
+{"wall_mm": 3.0, "shell_volume_cm3": 3604.7, "shell_mass_ASA_kg": 3.86, "shell_mass_PA12_kg": 3.64, "badge": {"centre": [149.3, 99.0, 1424.0], "rim_dia": 95.0, "field": [76, 63], "note": "from DET_LOG_yinyang_ring (CAD), upper-left chest (C3)"}}
+P-A/F1 16 all fit: True {'horizontal_tier_seams_mm': 3488, 'side_seams_mm': 2071, 'front_seam_mm': 1023, 'back_seam_mm': 1026, 'coat_to_cowl_edge_mm': 892} 96 [] [('SHL-003-T4-FL', 31.5)]
+P-A/F2 16 all fit: True {'horizontal_tier_seams_mm': 3488, 'side_seams_mm': 2071, 'front_seam_mm': 1024, 'back_seam_mm': 1026, 'coat_to_cowl_edge_mm': 892} 96 [] [('SHL-003-T4-FL', 31.5)]
+P-B/F1 16 all fit: True {'horizontal_tier_seams_mm': 3459, 'side_seams_mm': 2071, 'front_seam_mm': 1023, 'back_seam_mm': 1026, 'coat_to_cowl_edge_mm': 892} 95 [] [('SHL-003-T4-FL', 16.5)]
+P-B/F2 16 all fit: True {'horizontal_tier_seams_mm': 3459, 'side_seams_mm': 2071, 'front_seam_mm': 1024, 'back_seam_mm': 1026, 'coat_to_cowl_edge_mm': 892} 95 [] [('SHL-003-T4-FL', 16.5)]
