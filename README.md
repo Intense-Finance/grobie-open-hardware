@@ -1,4 +1,12 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
+
+## Start here: public release links
+
+- [Physical Build Instructions for Admiral Sir Grobie](https://intensewebs.com/musings/physical-build-instructions-for-admiral-sir-grobie/): the published build plans page, "Physical Build Plans for Admiral Sir Grobie: First Draft". It is the Investor Prospectus for the physical build, matched to Admiral Sir Grobie Prospectus v1.05, and sets out the one full-function 6 ft 2 in autonomous build (one build only, all or nothing, no kill switch, no one owns Grobie), the selected Unitree H2 Plus Ultimate platform, and the investor terms: an interest in company profits, not ownership of Grobie.
+- [LETTER-SIZE-ALL.pdf (Google Drive)](https://drive.google.com/file/d/1zQRWsgBKOeQ5c7V9SolGs4Ybt1-m3JXD/view?usp=sharing): the 135-page US Letter investor print package, with the cover, the one-page investor summary, the print copy of the prospectus page, the build document and technical studies, the Rev 06c bill of materials, published stories and pages, and the three site homepages.
+- [LEDGER-SIZE-ALL.pdf (Google Drive)](https://drive.google.com/file/d/1xECN_0LWQzpkBKigFILEjOfvWYLKfWwd/view?usp=sharing): the 18-page 11 x 17 in ledger-size Rev 06c machine shop package for the coat-support frame, with the cover, master drawing list, shop sheets GRO-MS-000 to GRO-MS-007, bill of materials, release register, open items and sign-off sheet.
+- [BONUS-OFFER-48HR.pdf (Google Drive)](https://drive.google.com/file/d/1H7TQQvgCahMg7Xp5Knd5RnW9OC4gYhwZ/view?usp=sharing): the one-page 48-Hour Full-Funding Bonus letter, which offers a 10% interest in company profits instead of 7.5% for full funding of $331,998.00 or more received within 48 hours of the investor receiving the letter.
+
 # Admiral Sir Grobie: Open Hardware Drawings, CAD and Studies
 
 **Admiral Sir Grobie** is a 6 ft 2 in (188 cm) humanoid body built over a Unitree H2 walking humanoid. The Grobie body (coat, shells, collar, cowl, boots and the machined 6061-T6 coat-support frame) is carried on the H2, and walking, balance and joint control stay with Unitree's own software. This repository publishes the latest design package for that body and three written studies about the build.
