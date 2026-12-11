@@ -1,0 +1,70 @@
+{
+ "sheets": [
+  {
+   "n_text": 62,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-001 Rev D  FIT-BMP-002-L / -R  H2 BACK-MOUNT PLATE (p",
+    "Rev D (Dec 5, 2026 CST, paper only, RELEASED; geometry uncha",
+    "VIEW ON FRONT FACE A (toward the robot). L shown; R = mirror"
+   ]
+  },
+  {
+   "n_text": 58,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-002 Rev D  FIT-SPN-001  SPINE RAIL (qty 2, same part ",
+    "VIEW ON BACK FACE (toward coat) - bottom end at left",
+    "1x dia 6.6 THRU + csk 90 x dia 13.0 this face: bumper BPR-B "
+   ]
+  },
+  {
+   "n_text": 55,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-003/004 Rev D  FIT-SPC-002  RAIL SPACER BLOCK (qty 2)",
+    "FIT-SPC-002  FACE VIEW  2:1",
+    "2x dia 5.5 THRU (H13)"
+   ]
+  },
+  {
+   "n_text": 67,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-005 Rev E  FIT-TRS-002-F  LOWER-TORSO RING HALF (FRON",
+    "TOP VIEW (looking down -Z). Page up = model +X (forward), pa",
+    "H1"
+   ]
+  },
+  {
+   "n_text": 72,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-006 Rev E  FIT-TRS-002-B  LOWER-TORSO RING HALF (BACK",
+    "TOP VIEW (looking down -Z). Page up = model +X (forward), pa",
+    "H1"
+   ]
+  },
+  {
+   "n_text": 46,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-007 Rev D  FIT-SPL-001  RING SPLICE PLATE (qty 2)   S",
+    "4x dia 5.5 THRU (H13)",
+    "62.0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "criteria": {
+  "h2_min_mm": 2.0,
+  "coat_wall_margin_mm": 3.0,
+  "sweep_min_mm": 3.0
+ },
+ "FIT-BMP-002-L": {
+  "n_points": 24680,
+  "h2_nearest": [
+   [
+    "torso_link",
+    2.41
+   ],
+   [
+    "left_shoulder_pitch_link",
+    18.11
+   ],
+   [
+    "left_shoulder_roll_link",
+    46.35
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1430-1440": 44.26,
+   "1440-1450": 44.17,
+   "1450-1460": 45.44,
+   "1460-1470": 43.05,
+   "1470-1480": 40.38,
+   "1480-1490": 37.91,
+   "1490-1500": 34.12,
+   "1500-1510": 30.34,
+   "1510-1520": 27.8,
+   "1520-1530": 25.32,
+   "1530-1540": 17.37,
+   "1540-1550": 13.76
+  },
+  "coat_wall_margin_min_mm": 13.76,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -2.04,
+  "pass": true
+ },
+ "FIT-BMP-002-R": {
+  "n_points": 24669,
+  "h2_nearest": [
+   [
+    "torso_link",
+    2.42
+   ],
+   [
+    "right_shoulder_pitch_link",
+    18.11
+   ],
+   [
+    "right_shoulder_roll_link",
+    46.33
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1430-1440": 44.26,
+   "1440-1450": 44.17,
+   "1450-1460": 45.44,
+   "1460-1470": 43.05,
+   "1470-1480": 40.45,
+   "1480-1490": 37.91,
+   "1490-1500": 34.15,
+   "1500-1510": 30.44,
+   "1510-1520": 27.9,
+   "1520-1530": 25.51,
+   "1530-1540": 17.37,
+   "1540-1550": 13.76
+  },
+  "coat_wall_margin_min_mm": 13.76,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -2.03,
+  "pass": true
+ },
+ "FIT-SPN-001_L-position": {
+  "n_points": 32059,
+  "h2_nearest": [
+   [
+    "torso_link",
+    15.72
+   ],
+   [
+    "left_shoulder_pitch_link",
+    55.99
+   ],
+   [
+    "left_shoulder_roll_link",
+    65.57
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1190-1200": 6.14,
+   "1200-1210": 11.0,
+   "1210-1220": 9.19,
+   "1220-1230": 9.9,
+   "1230-1240": 11.32,
+   "1240-1250": 12.39,
+   "1250-1260": 13.48,
+   "1260-1270": 13.96,
+   "1270-1280": 15.3,
+   "1280-1290": 16.31,
+   "1290-1300": 18.4,
+   "1300-1310": 18.9,
+   "1310-1320": 20.04,
+   "1320-1330": 22.14,
+   "1330-1340": 23.05,
+   "1340-1350": 23.38,
+   "1350-1360": 25.27,
+   "1360-1370": 26.8,
+   "1370-1380": 27.29,
+   "1380-1390": 28.8,
+   "1390-1400": 27.56,
+   "1400-1410": 28.19,
+   "1410-1420": 27.41,
+   "1420-1430": 26.74,
+   "1430-1440": 26.61,
+   "1440-1450": 26.51,
+   "1450-1460": 26.53,
+   "1460-1470": 23.64,
+   "1470-1480": 21.76
+  },
+  "coat_wall_margin_min_mm": 6.14,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -20.16,
+  "pass": true
+ },
+ "FIT-SPN-001_R-position": {
+  "n_points": 32053,
+  "h2_nearest": [
+   [
+    "torso_link",
+    15.8
+   ],
+   [
+    "right_shoulder_pitch_link",
+    55.99
+   ],
+   [
+    "right_shoulder_roll_link",
+    65.57
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1190-1200": 6.14,
+   "1200-1210": 11.0,
+   "1210-1220": 9.22,
+   "1220-1230": 9.93,
+   "1230-1240": 11.32,
+   "1240-1250": 12.39,
+   "1250-1260": 13.48,
+   "1260-1270": 13.96,
+   "1270-1280": 15.3,
+   "1280-1290": 16.31,
+   "1290-1300": 18.4,
+   "1300-1310": 18.89,
+   "1310-1320": 20.04,
+   "1320-1330": 22.14,
+   "1330-1340": 23.08,
+   "1340-1350": 23.38,
+   "1350-1360": 25.28,
+   "1360-1370": 26.8,
+   "1370-1380": 27.29,
+   "1380-1390": 28.79,
+   "1390-1400": 27.59,
+   "1400-1410": 28.18,
+   "1410-1420": 27.39,
+   "1420-1430": 26.74,
+   "1430-1440": 26.61,
+   "1440-1450": 26.51,
+   "1450-1460": 26.57,
+   "1460-1470": 23.7,
+   "1470-1480": 21.8
+  },
+  "coat_wall_margin_min_mm": 6.14,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -20.12,
+  "pass": true
+ },
+ "FIT-SPC-002_L-position": {
+  "n_points": 7708,
+  "h2_nearest": [
+   [
+    "torso_link",
+    8.41
+   ],
+   [
+    "left_shoulder_pitch_link",
+    45.71
+   ],
+   [
+    "left_shoulder_yaw_link",
+    62.57
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1420-1430": 37.77,
+   "1430-1440": 38.5,
+   "1440-1450": 37.83,
+   "1450-1460": 38.05,
+   "1460-1470": 35.21,
+   "1470-1480": 32.77,
+   "1480-1490": 30.13
+  },
+  "coat_wall_margin_min_mm": 30.13,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -10.64,
+  "pass": true
+ },
+ "FIT-SPC-002_R-position": {
+  "n_points": 7708,
+  "h2_nearest": [
+   [
+    "torso_link",
+    8.44
+   ],
+   [
+    "right_shoulder_pitch_link",
+    45.71
+   ],
+   [
+    "right_shoulder_yaw_link",
+    62.57
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1420-1430": 37.77,
+   "1430-1440": 38.5,
+   "1440-1450": 37.83,
+   "1450-1460": 38.09,
+   "1460-1470": 35.38,
+   "1470-1480": 32.79,
+   "1480-1490": 30.3
+  },
+  "coat_wall_margin_min_mm": 30.3,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -10.9,
+  "pass": true
+ },
+ "FIT-TRS-002-F": {
+  "n_points": 39792,
+  "h2_nearest": [
+   [
+    "torso_link",
+    42.73
+   ],
+   [
+    "right_elbow_link",
+    57.17
+   ],
+   [
+    "left_elbow_link",
+    57.28
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1180-1190": 3.44,
+   "1190-1200": 3.31
+  },
+  "coat_wall_margin_min_mm": 3.31,
+  "points_outside_coat_env": 0,
+  "pass": true
+ },
+ "FIT-TRS-002-B": {
+  "n_points": 39492,
+  "h2_nearest": [
+   [
+    "torso_link",
+    43.26
+   ],
+   [
+    "waist_yaw_link",
+    49.02
+   ],
+   [
+    "pelvis",
+    50.01
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1180-1190": 3.5,
+   "1190-1200": 3.4
+  },
+  "coat_wall_margin_min_mm": 3.4,
+  "points_outside_coat_env": 0,
+  "pass": true
+ },
+ "FIT-SPL-001_L-position": {
+  "n_points": 15324,
+  "h2_nearest": [
+   [
+    "left_elbow_link",
+    58.59
+   ],
+   [
+    "waist_roll_link",
+    999.0
+   ],
+   [
+    "right_elbow_link",
+    999.0
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1190-1200": 3.7,
+   "1200-1210": 3.67
+  },
+  "coat_wall_margin_min_mm": 3.67,
+  "points_outside_coat_env": 0,
+  "pass": true
+ },
+ "FIT-SPL-001_R-position": {
+  "n_points": 15324,
+  "h2_nearest": [
+   [
+    "right_elbow_link",
+    58.6
+   ],
+   [
+    "waist_roll_link",
+    999.0
+   ],
+   [
+    "left_elbow_link",
+    999.0
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1190-1200": 3.68,
+   "1200-1210": 3.66
+  },
+  "coat_wall_margin_min_mm": 3.66,
+  "points_outside_coat_env": 0,
+  "pass": true
+ },
+ "FIT-SPC-001_at-LOWER-L": {
+  "n_points": 7560,
+  "h2_nearest": [
+   [
+    "torso_link",
+    0.84
+   ],
+   [
+    "left_shoulder_pitch_link",
+    41.15
+   ],
+   [
+    "left_shoulder_roll_link",
+    69.95
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1480-1490": 43.08,
+   "1490-1500": 39.73,
+   "1500-1510": 39.02
+  },
+  "coat_wall_margin_min_mm": 39.02,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -0.14,
+  "note": "bearing spacer: contact with the H2 boss is intended",
+  "pass": true
+ },
+ "FIT-SPC-001_at-LOWER-R": {
+  "n_points": 7560,
+  "h2_nearest": [
+   [
+    "torso_link",
+    0.94
+   ],
+   [
+    "right_shoulder_pitch_link",
+    41.15
+   ],
+   [
+    "right_shoulder_roll_link",
+    69.95
+   ]
+  ],
+  "coat_wall_margin_by_band_mm": {
+   "1480-1490": 43.11,
+   "1490-1500": 39.84,
+   "1500-1510": 39.03
+  },
+  "coat_wall_margin_min_mm": 39.03,
+  "points_outside_coat_env": 0,
+  "torso_back_intrusion_mm (neg = clear)": -0.32,
+  "note": "bearing spacer: contact with the H2 boss is intended",
+  "pass": true
+ },
+ "bumper_gaps_L (R = mirror)": {
+  "BPR-A (plate, v+36)": {
+   "gap_to_torso_mm_centre": 5.9,
+   "gap_range_over_dia12_pad": [
+    5.4,
+    6.6
+   ]
+  },
+  "BPR-B (rail, Z 1350)": {
+   "gap_to_torso_mm_centre": 30.0,
+   "gap_range_over_dia12_pad": [
+    25.4,
+    35.5
+   ]
+  }
+ },
+ "shoulder_sweep": {
+  "L": {
+   "poses_within_15mm": 130,
+   "min_dist_all_poses": 0.0,
+   "min_dist_poses_without_arm_torso_self_collision": 999,
+   "worst_real_poses [pitch, roll, mm, part, arm pts in torso]": [],
+   "worst_self_colliding_poses": [
+    [
+     20,
+     -30,
+     0.0,
+     "FIT-SPN-001_L-position",
+     3667
+    ],
+    [
+     55,
+     -30,
+     0.0,
+     "FIT-SPN-001_L-position",
+     1451
+    ],
+    [
+     30,
+     -30,
+     0.01,
+     "FIT-SPC-002_L-position",
+     2770
+    ],
+    [
+     35,
+     -30,
+     0.01,
+     "FIT-SPN-001_L-position",
+     2298
+    ]
+   ]
+  },
+  "R": {
+   "poses_within_15mm": 130,
+   "min_dist_all_poses": 0.0,
+   "min_dist_poses_without_arm_torso_self_collision": 999,
+   "worst_real_poses [pitch, roll, mm, part, arm pts in torso]": [],
+   "worst_self_colliding_poses": [
+    [
+     20,
+     30,
+     0.0,
+     "FIT-SPN-001_R-position",
+     3647
+    ],
+    [
+     55,
+     30,
+     0.0,
+     "FIT-SPN-001_R-position",
+     2338
+    ],
+    [
+     30,
+     30,
+     0.01,
+     "FIT-SPN-001_R-position",
+     2849
+    ],
+    [
+     35,
+     30,
+     0.01,
+     "FIT-SPN-001_R-position",
+     2483
+    ]
+   ]
+  }
+ },
+ "lug_gaps": {
+  "ring": [
+   {
+    "hole_xy": [
+     134.1,
+     -57.6
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 14.0,
+    "ring_edge_to_coat_inner_mm": 3.9
+   },
+   {
+    "hole_xy": [
+     139.0,
+     25.0
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 13.9,
+    "ring_edge_to_coat_inner_mm": 3.9
+   },
+   {
+    "hole_xy": [
+     119.2,
+     105.3
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 14.2,
+    "ring_edge_to_coat_inner_mm": 4.2
+   },
+   {
+    "hole_xy": [
+     70.1,
+     171.1
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 13.7,
+    "ring_edge_to_coat_inner_mm": 3.7
+   },
+   {
+    "hole_xy": [
+     -45.2,
+     164.7
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 15.7,
+    "ring_edge_to_coat_inner_mm": 5.7
+   },
+   {
+    "hole_xy": [
+     -70.2,
+     134.4
+    ],
+    "hole_to_ring_edge_mm": 10.1,
+    "hole_to_coat_inner_radial_mm": 17.1,
+    "ring_edge_to_coat_inner_mm": 7.1
+   },
+   {
+    "hole_xy": [
+     -100.1,
+     57.4
+    ],
+    "hole_to_ring_edge_mm": 10.1,
+    "hole_to_coat_inner_radial_mm": 17.0,
+    "ring_edge_to_coat_inner_mm": 6.9
+   },
+   {
+    "hole_xy": [
+     -105.0,
+     -25.2
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 16.3,
+    "ring_edge_to_coat_inner_mm": 6.3
+   },
+   {
+    "hole_xy": [
+     -74.5,
+     -127.1
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 17.7,
+    "ring_edge_to_coat_inner_mm": 7.7
+   },
+   {
+    "hole_xy": [
+     -45.0,
+     -164.9
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 15.7,
+    "ring_edge_to_coat_inner_mm": 5.7
+   },
+   {
+    "hole_xy": [
+     45.1,
+     -185.3
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 13.2,
+    "ring_edge_to_coat_inner_mm": 3.3
+   },
+   {
+    "hole_xy": [
+     103.9,
+     -134.1
+    ],
+    "hole_to_ring_edge_mm": 10.0,
+    "hole_to_coat_inner_radial_mm": 14.4,
+    "ring_edge_to_coat_inner_mm": 4.3
+   }
+  ],
+  "rail_L": [
+   {
+    "z": 1300.0,
+    "rail_back_to_coat_inner_mm": 19.6
+   },
+   {
+    "z": 1400.0,
+    "rail_back_to_coat_inner_mm": 29.6
+   }
+  ]
+ },
+ "ALL_PASS": true
+}

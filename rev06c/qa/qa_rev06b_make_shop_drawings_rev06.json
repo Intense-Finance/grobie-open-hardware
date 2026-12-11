@@ -1,0 +1,26 @@
+{
+ "sheets": [
+  {
+   "n_text": 67,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-005 Rev D  FIT-TRS-002-F  LOWER-TORSO RING HALF (FRON",
+    "TOP VIEW (looking down -Z). Page up = model +X (forward), pa",
+    "H1"
+   ]
+  },
+  {
+   "n_text": 72,
+   "overlaps": [],
+   "off_sheet": [],
+   "hidden_under_image": [],
+   "first_text": [
+    "GRO-MS-006 Rev D  FIT-TRS-002-B  LOWER-TORSO RING HALF (BACK",
+    "TOP VIEW (looking down -Z). Page up = model +X (forward), pa",
+    "H1"
+   ]
+  }
+ ]
+}

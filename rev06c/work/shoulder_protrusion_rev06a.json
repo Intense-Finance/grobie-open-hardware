@@ -1,0 +1,31 @@
+{
+ "left": {
+  "vertices": 1538,
+  "outside_pct": 40.9,
+  "max_protrusion_mm": 37.3,
+  "at_xyz": [
+   23.2,
+   172.4,
+   1599.0
+  ],
+  "z_range_outside": [
+   1551.0,
+   1615.0
+  ]
+ },
+ "right": {
+  "vertices": 1535,
+  "outside_pct": 40.9,
+  "max_protrusion_mm": 37.3,
+  "at_xyz": [
+   23.2,
+   -172.4,
+   1598.9
+  ],
+  "z_range_outside": [
+   1551.0,
+   1615.0
+  ]
+ },
+ "note": "Rev 04 figure 71.4 mm (L) / 71.3 mm (R) vs provisional shells; recomputed here vs current envelopes. Keep-out relief = protrusion + 8 mm packing + 3 mm wall (Rev 04 method)."
+}

@@ -1,0 +1,9 @@
+Admiral Sir Grobie - build plans (CAD, CNC drafts, Blender files)
+SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later
+
+These files are open source and released under BOTH licenses; the recipient may use either:
+  - CC0 1.0 Universal public domain dedication  (full text: LICENSE-CC0-1.0.txt)
+  - GNU General Public License, version 3 or (at your option) any later version  (full text: LICENSE-GPL-3.0.txt)
+Licensor: Intense Finance. Standing term set by the Proprietor on Nov 30, 2026.
+Formats are open: FreeCAD .FCStd (open zip/XML), STEP AP214 (ISO 10303), STL, OBJ/MTL, glTF 2.0 (.glb), Blender .blend, DXF R12, SVG, PDF, PNG, CSV.
+Status: NOT FOR MANUFACTURE. Not machine-shop CAD. Not published.

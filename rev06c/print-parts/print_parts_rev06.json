@@ -1,0 +1,162 @@
+{
+ "SHL_010_BOOT_L-rev02-trimmed-Z104": {
+  "valid": true,
+  "volume_mm3": 175061,
+  "bbox_z": [
+   0.0,
+   104.0
+  ],
+  "material": "ASA, 3.0 wall, gloss black",
+  "status": "PRINT-READY",
+  "stl": "SHL_010_BOOT_L-rev02-trimmed-Z104.stl",
+  "triangles": 5204,
+  "nonmanifold_edges": 0
+ },
+ "SHL_011_BOOT_R-rev02-trimmed-Z104": {
+  "valid": true,
+  "volume_mm3": 175061,
+  "bbox_z": [
+   0.0,
+   104.0
+  ],
+  "material": "ASA, 3.0 wall, gloss black",
+  "status": "PRINT-READY",
+  "stl": "SHL_011_BOOT_R-rev02-trimmed-Z104.stl",
+  "triangles": 5198,
+  "nonmanifold_edges": 0
+ },
+ "SHL-003-LUG-revB": {
+  "valid": true,
+  "volume_mm3": 4017,
+  "qty": 12,
+  "material": "ASA",
+  "status": "PRINT-READY",
+  "note": "foot 27x20x4, slot 5.5 x 11.5 (hole centre 12.5-18.5 from wall face; measured ring 13.2-17.7, rail see verify); wall 4x20x30 bonded to coat inner at fit-up (Plexus MA300); qty 12 = ring only (rails use SHL-003-LUG-RAIL standoffs)",
+  "stl": "SHL-003-LUG-revB.stl",
+  "triangles": 668,
+  "nonmanifold_edges": 0
+ },
+ "STR-collar-stars-x2": {
+  "qty": 2,
+  "material": "SLA flexible 80A resin + flexible metallic gold paint",
+  "status": "PRINT-READY",
+  "stl": "STR-collar-stars-x2.stl",
+  "triangles": 312,
+  "nonmanifold_edges": 0
+ },
+ "STR-cuff-star": {
+  "qty": 2,
+  "valid": true,
+  "size_mm": "dia 36 tip-to-tip x 1.5",
+  "material": "SLA flexible 80A resin + flexible metallic gold paint (conforms to the sleeve)",
+  "status": "PRINT-READY (released Dec 5, 2026 ~7:00 AM CST after the freeze was lifted; decision A5a)",
+  "placement": "outer cuff, L and R, centred as cad/current-figure DET6_STR_cuff_star_side_L (R = mirror, decided)",
+  "stl": "STR-cuff-star.stl",
+  "triangles": 36,
+  "nonmanifold_edges": 0
+ },
+ "LOG-yinyang_ring": {
+  "qty": 1,
+  "material": "SLA tough resin, painted (gold ring, dark/light halves)",
+  "status": "PRINT-READY",
+  "stl": "LOG-yinyang_ring.stl",
+  "triangles": 376,
+  "nonmanifold_edges": 0
+ },
+ "LOG-yinyang_dark": {
+  "qty": 1,
+  "material": "SLA tough resin, painted (gold ring, dark/light halves)",
+  "status": "PRINT-READY",
+  "stl": "LOG-yinyang_dark.stl",
+  "triangles": 320,
+  "nonmanifold_edges": 0
+ },
+ "LOG-yinyang_light": {
+  "qty": 1,
+  "material": "SLA tough resin, painted (gold ring, dark/light halves)",
+  "status": "PRINT-READY",
+  "stl": "LOG-yinyang_light.stl",
+  "triangles": 320,
+  "nonmanifold_edges": 0
+ },
+ "SHL-003-LUG-RAIL-Z1300": {
+  "stl": "SHL-003-LUG-RAIL-Z1300.stl",
+  "qty": 2,
+  "thickness_mm": 19.1,
+  "screw": "ISO 4762 M5x20 (7.9 engaged under washer = 1.6 d) A2-70 + ISO 7089, 2.0 N.m",
+  "material": "ASA",
+  "valid": true,
+  "status": "PRINT-READY (fit part)"
+ },
+ "SHL-003-LUG-RAIL-Z1400": {
+  "stl": "SHL-003-LUG-RAIL-Z1400.stl",
+  "qty": 2,
+  "thickness_mm": 29.1,
+  "screw": "ISO 4762 M5x30 (7.9 engaged under washer = 1.6 d) A2-70 + ISO 7089, 2.0 N.m",
+  "material": "ASA",
+  "valid": true,
+  "status": "PRINT-READY (fit part)"
+ },
+ "COL-001-revB-trimmed-Z1640": {
+  "stl": "COL-001-revB-trimmed-Z1640.stl",
+  "step": "COL-001-revB-trimmed-Z1640.step",
+  "qty": 1,
+  "material": "ASA, navy paint + gold piping",
+  "status": "PRINT-READY with H2 head-pitch soft limit 0..+48 deg",
+  "check": "work/collar_revB_check.json, work/collar_revB_head_pitch_clearance.json"
+ },
+ "SHL-014-BPR-B-L-rail-bumper-pad-rev06a": {
+  "qty": 1,
+  "material": "ASA, M6 brass heat-set insert (\u00d88 x 12) in the rail face, 2 mm neoprene contact pad + shim at fit-up",
+  "height_range_mm": [
+   18.5,
+   36.7
+  ],
+  "footprint": "24 x 24 on the rail front face at Z 1350",
+  "status": "PRINT-READY (fit-up shim)",
+  "note": "insert hole drilled after print: \u00d88.0 x 12 at the footprint centre; Rev 06a: winding repaired (as-issued STL had negative signed volume), see superseded-do-not-print/",
+  "stl": "SHL-014-BPR-B-L-rail-bumper-pad-rev06a.stl",
+  "triangles": 672,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 16039.9,
+  "winding_conflicts": 0
+ },
+ "SHL-014-BPR-B-R-rail-bumper-pad-rev06a": {
+  "qty": 1,
+  "material": "ASA, M6 brass heat-set insert (\u00d88 x 12) in the rail face, 2 mm neoprene contact pad + shim at fit-up",
+  "height_range_mm": [
+   18.5,
+   36.7
+  ],
+  "footprint": "24 x 24 on the rail front face at Z 1350",
+  "status": "PRINT-READY (fit-up shim)",
+  "note": "mirror of L; Rev 06a: winding repaired (as-issued STL had negative signed volume), see superseded-do-not-print/",
+  "stl": "SHL-014-BPR-B-R-rail-bumper-pad-rev06a.stl",
+  "triangles": 672,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 16039.9,
+  "winding_conflicts": 0
+ },
+ "SHL-003-LUG-RAIL-Z1300-rev06a": {
+  "stl": "SHL-003-LUG-RAIL-Z1300-rev06a.stl",
+  "step": "SHL-003-LUG-RAIL-Z1300-rev06a.step",
+  "qty": 2,
+  "thickness_mm": 19.1,
+  "screw": "ISO 4762 M5x20 (7.9 engaged under washer = 1.6 d) A2-70 + ISO 7089, 2.0 N.m",
+  "material": "ASA",
+  "valid": true,
+  "signed_volume_mm3": 10490.7,
+  "status": "FIT PART - HOLD UNTIL COAT IS CUT (gap varies about +-2 mm over the foot); install order in SHL-003-LUG-RAIL-INSTALL.md"
+ },
+ "SHL-003-LUG-RAIL-Z1400-rev06a": {
+  "stl": "SHL-003-LUG-RAIL-Z1400-rev06a.stl",
+  "step": "SHL-003-LUG-RAIL-Z1400-rev06a.step",
+  "qty": 2,
+  "thickness_mm": 29.1,
+  "screw": "ISO 4762 M5x30 (7.9 engaged under washer = 1.6 d) A2-70 + ISO 7089, 2.0 N.m",
+  "material": "ASA",
+  "valid": true,
+  "signed_volume_mm3": 16253.2,
+  "status": "FIT PART - HOLD UNTIL COAT IS CUT (gap varies about +-2 mm over the foot); install order in SHL-003-LUG-RAIL-INSTALL.md"
+ }
+}

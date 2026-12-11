@@ -1,0 +1,32 @@
+{
+ "L": {
+  "rail_samples_to_torso": 15.719,
+  "torso_verts_to_rail": 14.171,
+  "torso_mid_verts_to_rail": 14.157,
+  "at_rail_pt": [
+   -90.82,
+   82.37,
+   1394.76
+  ],
+  "at_torso_vert": [
+   -84.5,
+   67.98,
+   1407.74
+  ]
+ },
+ "R": {
+  "rail_samples_to_torso": 15.799,
+  "torso_verts_to_rail": 14.171,
+  "torso_mid_verts_to_rail": 14.175,
+  "at_rail_pt": [
+   -90.82,
+   -82.37,
+   1394.76
+  ],
+  "at_torso_vert": [
+   -84.5,
+   -67.98,
+   1407.74
+  ]
+ }
+}

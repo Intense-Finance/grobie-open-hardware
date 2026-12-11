@@ -1,0 +1,22 @@
+{
+ "torso_min_mm": 12.81,
+ "torso_pts_inside": 0,
+ "head_swept_min_mm [yaw, pitch]": [
+  0.0,
+  [
+   100,
+   -30
+  ]
+ ],
+ "valid": true,
+ "solids": 1,
+ "volume_mm3": 36083,
+ "bbox": [
+  -77.0,
+  -81.0,
+  1640.0,
+  19.6,
+  81.1,
+  1691.4
+ ]
+}

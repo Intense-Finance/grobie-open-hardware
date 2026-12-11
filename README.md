@@ -9,7 +9,7 @@
 
 # Admiral Sir Grobie: Open Hardware Drawings, CAD and Studies
 
-**Admiral Sir Grobie** is a 6 ft 2 in (188 cm) humanoid body built over a Unitree H2 walking humanoid. The Grobie body (coat, shells, collar, cowl, boots and the machined 6061-T6 coat-support frame) is carried on the H2, and walking, balance and joint control stay with Unitree's own software. This repository publishes the latest design package for that body and three written studies about the build.
+**Admiral Sir Grobie** is a 6 ft 2 in (188 cm) humanoid body built over a Unitree H2 walking humanoid. The Grobie body (coat, shells, collar, cowl, boots and the machined 6061-T6 coat-support frame) is carried on the H2, and walking, balance and joint control stay with Unitree's own software. This repository publishes the current released design package for that body, **Rev 06c**, the Rev 06d package (work in progress), and three written studies about the build.
 
 Released by **INTENSE FINANCE, LLC** on December 8, 2026.
 
@@ -21,9 +21,11 @@ The Markdown study files in `studies/` are the current text. They include the ha
 
 ## Status
 
-- **Design revision: Rev 06d (December 7, 2026). Not yet machined.**
+- **Current released revision: Rev 06c (December 5, 2026), in [`rev06c/`](rev06c/).** The Proprietor set Rev 06c as the revision (December 11, 2026). Not yet machined.
+- Rev 06c is the released machine-shop package for the coat-support frame: seven machined part numbers (6061-T6) on sheets GRO-MS-000 to GRO-MS-007, the bill of materials GRO-MS-BOM Rev E, the shop-release register GRO-MS-REG Rev D, STEP, DXF and print-part files, and the master drawing list. Its package readme is [`rev06c/README.md`](rev06c/README.md).
+- **Rev 06d, in [`rev06d/`](rev06d/), is WORK IN PROGRESS.** It is not the current revision.
 - Rev 06d is an **option study**. It draws the options for four open design items and lists the questions the owner has to decide. It does not choose between the options, and everything new in it is marked **OPTION STUDY - NOT FOR MANUFACTURE**.
-- The seven machined frame parts shown on pages 1-7 of the package (GRO-MS-000 to GRO-MS-007) are the released frame design from the earlier Rev 06c package. Those pages were copied into the Rev 06d package unchanged.
+- The seven machined frame parts shown on pages 1-7 of the Rev 06d package (GRO-MS-000 to GRO-MS-007) are the released frame design from the Rev 06c package. Those pages were copied into the Rev 06d package unchanged.
 - Nothing in this repository has been built, machined or bought yet.
 - The open questions are listed in [`rev06d/QUESTIONS-rev06d.md`](rev06d/QUESTIONS-rev06d.md) and printed on sheets GRO-MS-101 to GRO-MS-104. In short:
   - **SHL-012 yoke cowl (Q-C1 to Q-C5):** one piece, left/right split or front/back split; butt or lap lower edge; collar seat; fixed or moving shoulder cap; where the epaulettes mount.
@@ -42,7 +44,20 @@ The Markdown study files in `studies/` are the current text. They include the ha
 │   ├── GPL-3.0.txt                        GNU General Public License v3
 │   ├── CC0-1.0.txt                        Creative Commons CC0 1.0 Universal
 │   └── LICENSE_unitree_ros_BSD3.txt       BSD 3-Clause notice for Unitree H2 mesh geometry
-├── rev06d/                                Rev 06d machine-shop package (option study)
+├── rev06c/                                Rev 06c machine-shop package (CURRENT RELEASED REVISION)
+│   ├── README.md                          Package readme as written for Rev 06c
+│   ├── MASTER-DRAWING-LIST.md/.csv/.pdf   Master drawing list for Rev 06c (latest rev of each sheet)
+│   ├── MANIFEST-SHA256.txt                SHA-256 of every file in rev06c/ as published here
+│   ├── BOM-rev06c.csv                     Bill of materials for Rev 06c
+│   ├── drawings/                          9-page package PDF, plus each sheet as PDF, PNG and SVG
+│   ├── parts/                             STEP models of the machined frame parts and the assembly STEP
+│   ├── dxf/                               DXF profiles for the machine shop
+│   ├── print-parts/                       STL and STEP files for the printed parts (collar, lugs, pads, boots, stars)
+│   ├── calc/                              Frame hand calculation
+│   ├── qa/                                Sheet and STL QA results and scripts
+│   ├── work/                              Measured values (JSON), check scripts and logs
+│   └── *.py                               Python scripts that build the frame, sheets, BOM and register
+├── rev06d/                                Rev 06d machine-shop package (WORK IN PROGRESS, not the current revision)
 │   ├── README-rev06d.md                   Package readme as written on Dec 7, 2026
 │   ├── CHANGELOG-rev06d.md                Sheet-by-sheet changes against Rev 06c
 │   ├── QUESTIONS-rev06d.md                Open questions for the owner
@@ -57,7 +72,29 @@ The Markdown study files in `studies/` are the current text. They include the ha
     └── startup-power-compute/             Startup, power and compute study, rev00 (PDF + Markdown)
 ```
 
-### The Rev 06d package PDF
+### The Rev 06c package (current released revision)
+
+`rev06c/drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06c.pdf` has 9 pages:
+
+| Page | Sheet | Content |
+|---|---|---|
+| 1 | GRO-MS-000 Rev E | Coat-support frame assembly and fit-up procedure |
+| 2 | GRO-MS-001 Rev D | H2 back-mount plate (pair) |
+| 3 | GRO-MS-002 Rev D | Spine rail |
+| 4 | GRO-MS-003/004 Rev D | Rail spacer block and fit-up spacer |
+| 5 | GRO-MS-005 Rev E | Lower-torso ring half, front |
+| 6 | GRO-MS-006 Rev E | Lower-torso ring half, back |
+| 7 | GRO-MS-007 Rev D | Ring splice plate |
+| 8 | GRO-MS-BOM Rev E | Bill of materials |
+| 9 | GRO-MS-REG Rev D | Shop-release register |
+
+The Rev 06c files are the December 6, 2026 shop package with its master drawing list, with three changes for this public release:
+
+- The machine-shop company name was removed from the BOM sheet GRO-MS-BOM Rev E and the register sheet GRO-MS-REG Rev D (SVG, PDF and PNG), from pages 8 and 9 of the 9-page package PDF, and from the two scripts that write those sheets, `make_bom_rev06.py` and `make_register_gro_ms_reg.py`. This matches the December 8, 2026 scrub of the Rev 06d sheets. Nothing else on those sheets changed.
+- The `drawings-superseded/` folder (earlier Rev 06, 06a and 06b sheets, kept for history) is not included here.
+- `MANIFEST-SHA256.txt` was rebuilt to match the files as published here.
+
+### The Rev 06d package PDF (work in progress)
 
 `rev06d/drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06d.pdf` has 13 A3 pages:
 
@@ -96,13 +133,13 @@ Different kinds of files carry different licenses, as decided by the owner on De
 
 | What | Where | License | Full text |
 |---|---|---|---|
-| Hardware design files: drawing PDFs, sheet PNG and SVG, STL models, measured CAD data | `rev06d/drawings/`, `rev06d/cad/`, `rev06d/work/` | **CERN-OHL-W-2.0** | [`LICENSES/CERN-OHL-W-2.0.txt`](LICENSES/CERN-OHL-W-2.0.txt) |
-| Code and CAD scripts | `rev06d/scripts/*.py` | **GPL-3.0-only** | [`LICENSES/GPL-3.0.txt`](LICENSES/GPL-3.0.txt) |
-| Written studies and documentation prose: this README, the Rev 06d README, changelog, questions, BOM and register CSVs | `README.md`, `rev06d/*.md`, `rev06d/*.csv`, `studies/` | **CC0-1.0** | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
+| Hardware design files: drawing PDFs, sheet PNG and SVG, STEP and STL models, DXF profiles, measured CAD data | `rev06c/drawings/`, `rev06c/*.step`, `rev06c/parts/`, `rev06c/dxf/`, `rev06c/print-parts/` (STL, STEP), `rev06c/qa/*.json`, `rev06c/work/*.json`, `rev06c/work/meshes-rev06/`, `rev06d/drawings/`, `rev06d/cad/`, `rev06d/work/` | **CERN-OHL-W-2.0** | [`LICENSES/CERN-OHL-W-2.0.txt`](LICENSES/CERN-OHL-W-2.0.txt) |
+| Code and CAD scripts | `rev06c/*.py`, `rev06c/calc/*.py`, `rev06c/print-parts/*.py`, `rev06c/qa/*.py`, `rev06c/work/*.py`, `rev06d/scripts/*.py` | **GPL-3.0-only** | [`LICENSES/GPL-3.0.txt`](LICENSES/GPL-3.0.txt) |
+| Written studies and documentation prose: this README, the Rev 06c and Rev 06d READMEs, changelog, questions, master drawing list, BOM and register CSVs, the SHA-256 manifest and license notes | `README.md`, `rev06c/*.md`, `rev06c/*.csv`, `rev06c/MASTER-DRAWING-LIST.pdf`, `rev06c/MANIFEST-SHA256.txt`, `rev06c/**/*.md`, `rev06c/**/*.csv`, `rev06c/**/LICENSE*.txt`, `rev06c/**/*.license`, `rev06d/*.md`, `rev06d/*.csv`, `studies/` | **CC0-1.0** | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
 
 Notes:
 
-- **Older license notes inside the files.** Many files carry an earlier note, `SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later`, from the standing term of November 30, 2026, and `rev06d/LICENSE.txt` is that earlier note. Those notes were left unchanged. Where an older note and the table above differ, the table above is the license for this repository.
+- **Older license notes inside the files.** Many files carry an earlier note, `SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later`, from the standing term of November 30, 2026, and `rev06c/**/LICENSE.txt` and `rev06d/LICENSE.txt` are that earlier note. Those notes were left unchanged. Where an older note and the table above differ, the table above is the license for this repository.
 - **Unitree geometry.** Some option-study geometry (for example the clamp bands, which follow the cross-section of the H2 links, and the cowl, which is built around the H2 torso) and the grey H2 outlines on the sheets are derived from Unitree's public H2 URDF meshes. Unitree releases those meshes under the BSD 3-Clause License, and its notice is kept in [`LICENSES/LICENSE_unitree_ros_BSD3.txt`](LICENSES/LICENSE_unitree_ros_BSD3.txt). No Unitree source mesh is included in this repository.
 - **Not for manufacture.** The option-study files are design options, not released manufacturing data.
 
