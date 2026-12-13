@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06 - coat-support frame HAND CALCULATION ONLY (no FEA).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06 - coat-support frame HAND CALCULATION ONLY (no FEA).
 # Writes frame_hand_calc_rev06.md. Conservative assumptions stated inline; all stresses at 2 g dynamic.
 import json
 F = json.load(open("/workspace/grobie/cad/rev06-shop/work/frame_rev06.json")); fr = F["frame"]

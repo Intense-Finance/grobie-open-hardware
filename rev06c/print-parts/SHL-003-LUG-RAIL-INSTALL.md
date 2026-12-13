@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # SHL-003-LUG-RAIL (Z 1300 and Z 1400): FIT PART, install order. Shop Rev 06a, Dec 5, 2026 (CST)
 
 **Status: FIT PART. HOLD until the coat panel is cut and the coat inner face can be measured.** Do not treat the 19.1 / 29.1 mm thickness as final.

@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Exports true 2D profiles (outer polyline + hole circles) of the flat Rev 06 parts for DXF/sheets.
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Exports true 2D profiles (outer polyline + hole circles) of the flat Rev 06 parts for DXF/sheets.
 import FreeCAD as App, Part, json
 D = "/workspace/grobie/cad/rev06-shop/"; out = {}
 for k in ["FIT-TRS-002-F", "FIT-TRS-002-B", "FIT-SPL-001_L-position"]:

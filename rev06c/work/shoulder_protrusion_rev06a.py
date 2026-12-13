@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). H2 shoulder_pitch_link protrusion beyond the outer envelope (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). H2 shoulder_pitch_link protrusion beyond the outer envelope (Shop Rev 06a).
 # The decision-log figure B5 "71.4 mm" came from Rev 04 (rev04-shop/architecture_protrusion_rev04.py): max distance of shoulder_pitch_link zero-pose vertices OUTSIDE the PROVISIONAL Rev 01
 # shells. It is a keep-out/relief figure at ZERO pose, not a sweep result. Here it is recomputed against the CURRENT envelopes ENV_003 (coat torso) + ENV_004/005 (arms) + ENV_002 (neck),
 # exact point-to-triangle distance, vertices thinned 2 mm. run: python3 shoulder_protrusion_rev06a.py -> shoulder_protrusion_rev06a.json

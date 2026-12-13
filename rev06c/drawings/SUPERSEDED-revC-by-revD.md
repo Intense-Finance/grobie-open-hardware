@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Rev C sheets superseded in part by Rev D (Dec 5, 2026, CST, Shop Rev 06b)
 
 Paper-only, after Audi's 10:21 AM re-check of Rev 06a (no FAILs; seven machined part numbers released). Geometry of every machined part is unchanged. Rev C files are kept.

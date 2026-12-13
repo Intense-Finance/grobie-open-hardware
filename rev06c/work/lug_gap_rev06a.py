@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Rail coat-lug standoff gap over the full 20 x 30 mm foot (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Rail coat-lug standoff gap over the full 20 x 30 mm foot (Shop Rev 06a).
 # Gap = distance from the rail back face to the coat INNER face (ENV_003 offset in by the 3.0 mm wall), ray along +n, on a 5 x 7 grid over the lug foot at Z 1300 / Z 1400.
 # The Rev 06 B check measured the centre point only (19.6 / 29.6); Audi measured the spread. run: python3 lug_gap_rev06a.py -> lug_gap_rev06a.json
 import sys, json, numpy as np

@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). FIT-SPN-001 bidirectional clearance to H2 torso (Shop Rev 06b).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). FIT-SPN-001 bidirectional clearance to H2 torso (Shop Rev 06b).
 # The 15.7 mm register figure was rail samples -> torso triangles only. Torso vertices/midpoints -> rail triangles give 14.16 L / 14.18 R (Audi 14.1). Adopted 14.2 mm.
 import sys, json, glob, os, numpy as np
 sys.path.insert(0, "/workspace/grobie/cad/current-figure/sections")

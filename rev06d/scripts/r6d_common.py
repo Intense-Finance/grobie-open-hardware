@@ -1,13 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06d - shared helpers (mesh IO, booleans, STL with SPDX header).
+# Admiral Sir Grobie Shop Rev 06d - shared helpers (mesh IO, booleans, STL with SPDX header).
 import json, struct, numpy as np, trimesh, manifold3d as mf
 CAD = "/workspace/grobie/cad/"; S6 = CAD + "rev06-shop/"; R = S6 + "rev06d/"
 INT = CAD + "rev00-internals/parts/INT_"; FIG = CAD + "current-figure/stl/Admiral-Sir-Grobie-Current-Figure-rev00-"
 J = json.load(open(CAD + "rev00-internals/work/Admiral-Sir-Grobie-Internals-rev00-report.json"))["joints"]
-LIC = b"SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later Intense Finance Grobie Rev06d"
+LIC = b"SPDX-License-Identifier: CERN-OHL-W-2.0 Intense Finance Grobie Rev06d"
 def load(p): return trimesh.load(p, force="mesh")
 def to_mf(m): return mf.Manifold(mf.Mesh(vert_properties=np.asarray(m.vertices, np.float32), tri_verts=np.asarray(m.faces, np.uint32)))
 def from_mf(M, min_vol=500.0, simplify=0.02):

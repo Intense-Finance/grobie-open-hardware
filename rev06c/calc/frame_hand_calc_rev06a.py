@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06a - coat-support frame HAND CALCULATION ONLY (no FEA). Supersedes frame_hand_calc_rev06.py.
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06a - coat-support frame HAND CALCULATION ONLY (no FEA). Supersedes frame_hand_calc_rev06.py.
 # Writes frame_hand_calc_rev06a.md. Conservative assumptions stated inline; all stresses at 2 g dynamic.
 import json, sys, numpy as np
 sys.path.insert(0, "/workspace/grobie/cad/current-figure/sections"); from stl_io import read_stl
@@ -7,7 +8,7 @@ m_coat = 6.0; g = 9.81; DYN = 2.0; Wt = m_coat * g * DYN              # N, coat 
 e = 75.0                                                              # mm, coat CG forward of the lower H2 bolt line (bolts X -70.8; CG taken at X +4, conservative)
 Sy, E = 240.0, 69000.0                                                # 6061-T6 yield MPa, modulus MPa
 L = []; A = lambda s: L.append(s)
-A("<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->")
+A("<!-- SPDX-License-Identifier: CC0-1.0 -->")
 A("# Coat-support frame - HAND CALC ONLY (no FEA), Shop Rev 06a, Dec 5, 2026 (CST)\n")
 A("Supersedes `frame_hand_calc_rev06.md` (kept). Changes in 06a: input basis (section 0), engagement figures (6, 7), BPR-A strip check (9), load sensitivity (10).\n")
 env = read_stl("/workspace/grobie/cad/current-figure/stl/Admiral-Sir-Grobie-Current-Figure-rev00-ENV_003_COAT_TORSO.stl"); aa = np.linalg.norm(np.cross(env[:, 1] - env[:, 0], env[:, 2] - env[:, 0]), axis=1) / 2

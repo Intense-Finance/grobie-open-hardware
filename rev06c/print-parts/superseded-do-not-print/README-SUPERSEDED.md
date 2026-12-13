@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # SUPERSEDED - DO NOT PRINT (Dec 5, 2026, CST)
 
 The two SHL-014-BPR-B STLs here (as issued in Shop Rev 06 B) have inconsistent triangle winding (96 same-direction edge conflicts) and a negative signed volume, so slicers can read them as inside-out.

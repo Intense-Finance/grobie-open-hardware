@@ -1,8 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Builds the Rev 06d package PDF.
+# Builds the Rev 06d package PDF.
 # Pages 1-7 are copied byte-for-byte content from the Rev 06c package (read only); 8 = BOM Rev F, 9 = REG Rev E, 10-13 = GRO-MS-101..104 Rev A (option study).
 from pypdf import PdfReader, PdfWriter, Transformation, PageObject
 S = "/workspace/grobie/cad/rev06-shop/"; R = S + "rev06d/drawings/"; A3 = (1190.55, 841.89)
@@ -14,5 +13,5 @@ for f in ["GRO-MS-BOM-revF-bill-of-materials", "GRO-MS-REG-revE-shop-release-reg
     q = w.add_page(p)
     if abs(s - 1) > 1e-3: q.scale_by(s)       # prepends a cm operator and scales the boxes
 w.add_metadata({"/Title": "Admiral Sir Grobie - Machine-Shop Package Rev 06d (option study pages 10-13; release = Rev 06c pages 1-7 unchanged)", "/Author": "Intense Finance",
-                "/Subject": "SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later"})
+                "/Subject": "SPDX-License-Identifier: CERN-OHL-W-2.0"})
 out = R + "Admiral-Sir-Grobie-Machine-Shop-Package-rev06d.pdf"; w.write(out); print("ok", len(PdfReader(out).pages))

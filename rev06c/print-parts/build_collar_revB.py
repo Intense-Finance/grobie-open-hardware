@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). COL-001 Rev B: standing collar trimmed to Z >= 1640 so it clears the H2 torso_link
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). COL-001 Rev B: standing collar trimmed to Z >= 1640 so it clears the H2 torso_link
 # (Rev A intersected it: 1285 sample points inside). Below Z 1640 the yoke cowl SHL-012 covers the torso top. FreeCAD 1.1 headless.
 import FreeCAD as App, Part, Mesh, json
 V = App.Vector; O = "/workspace/grobie/cad/rev06-shop/print-parts/"; ZC = 1640.0

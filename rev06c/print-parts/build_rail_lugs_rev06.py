@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Shop Rev 06 FIT FIX: rail coat-lug standoffs (rail back face -> coat inner gap 19.6 / 29.6 mm,
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Shop Rev 06 FIT FIX: rail coat-lug standoffs (rail back face -> coat inner gap 19.6 / 29.6 mm,
 # verify_rev06.json). Printed ASA block 20 x 30, thickness = gap - 0.5 (shim at fit-up); dia 5.5 thru + cbore dia 10 x 8 from the coat face; bonded to the coat inner.
 import FreeCAD as App, Part, json
 V = App.Vector; O = "/workspace/grobie/cad/rev06-shop/print-parts/"; R = json.load(open(O + "print_parts_rev06.json"))

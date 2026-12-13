@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie - shoulder / arm sweep vs the coat-support frame (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie - shoulder / arm sweep vs the coat-support frame (Shop Rev 06a).
 # Replaces the Rev 06 B sweep inside verify_rev06.py, which DROPPED every pose where an arm point was inside torso_link (and that was all of them, because the shoulder-pitch
 # housing overlaps the torso mesh at every pose). Here NOTHING is dropped:
 #   (1) ALL poses are evaluated and the unfiltered minimum arm->frame distance is reported (that is the headline number);

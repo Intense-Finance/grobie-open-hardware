@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie - Shop Rev 06 coat-support frame (machined parts), FreeCAD 1.1 headless.
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie - Shop Rev 06 coat-support frame (machined parts), FreeCAD 1.1 headless.
 # Rev 06 (Dec 5, 2026 CST, Audi 6:25 AM check): FIT-BMP-002 replaces FIT-BMP-001 (lower H2 hole only, top Z 1546, >= 3 mm margin to the coat wall);
 # anti-rotation by 2 adjustable bumpers (BPR-A on plate, BPR-B on rail); M5 joints >= 1.5 d engagement (csk M5 into tapped rail; ring holes thru + nyloc nut).
 # Engineering calls: cad/ENGINEERING-DECISIONS-rev00.md. Coat hangs from a frame bolted to the official Unitree H2 rear installation holes (4x M6, holes FINAL DRILL AT FIT-UP).

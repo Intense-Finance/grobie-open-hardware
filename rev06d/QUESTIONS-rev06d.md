@@ -1,6 +1,5 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
-<!-- Copyright 2026 INTENSE FINANCE, LLC. Dedicated to the public domain under CC0 1.0 (LICENSES/CC0-1.0.txt). The older note below is kept unchanged. -->
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->
+<!-- Copyright 2026 INTENSE FINANCE, LLC. Dedicated to the public domain under CC0 1.0 (LICENSES/CC0-1.0.txt). -->
 # Admiral Sir Grobie - Shop Rev 06d - questions for the Proprietor
 
 Dec 7, 2026 (CST). Rev 06d draws options only. No engineering call has been made; each item below needs the Proprietor's choice before it can become a released part.

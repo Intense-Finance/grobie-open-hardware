@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06c - drawings GRO-MS-001..007 (001-004,007 Rev D; 005-006 Rev E) (+ shop DXF; fit-up holes only in *-REFERENCE-DO-NOT-CUT.dxf).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06c - drawings GRO-MS-001..007 (001-004,007 Rev D; 005-006 Rev E) (+ shop DXF; fit-up holes only in *-REFERENCE-DO-NOT-CUT.dxf).
 import math, json, numpy as np, sys
 sys.path.insert(0, "/workspace/grobie/cad/rev06-shop"); from ms_common6 import *
 D = "/workspace/grobie/cad/rev06-shop/"; O = D + "drawings/"; X = D + "dxf/"

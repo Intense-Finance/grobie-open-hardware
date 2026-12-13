@@ -1,10 +1,11 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Helpers for Admiral Sir Grobie machine-shop sheets (Shop Rev 06a, sheets Rev C).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Helpers for Admiral Sir Grobie machine-shop sheets (Shop Rev 06a, sheets Rev C).
 import sys; sys.path.insert(0, "/workspace/grobie/drawings")
 from cnc_common import sheet, T, dim_h, dim_v, IN
 import numpy as np
 from matplotlib.patches import Rectangle, Circle, Polygon, FancyBboxPatch
 STATUS = "STATUS: 7 machined part numbers RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026; Rev 06b confirm pass). Register GRO-MS-REG Rev D (Shop Rev 06c). ISO 2768-mK u.o.s."
-LIC = "SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (dual). Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+LIC = "SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
 GEN = ["GENERAL NOTES (unless otherwise specified)",
        "1. Dimensions in mm. Third-angle projection. Model CSYS: +X forward, +Y wearer's LEFT, +Z up; L = wearer's left = +Y.",
        "2. General tolerances ISO 2768-mK. Tapped holes ISO 6H. Clearance holes dia 5.5 / 6.6 = ISO 273 medium, +0.2/0. Engagement >= 1.5 d on every structural joint (BPR-A adjustable bumper exempt, see calc 9).",

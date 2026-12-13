@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie - STL print QA (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie - STL print QA (Shop Rev 06a).
 # Checks per STL: weld, edge manifold (every undirected edge in exactly 2 faces), WINDING (every directed edge appears once and its reverse once),
 # SIGNED VOLUME > 0 (outward normals), degenerate triangles, stored-normal agreement. The old nonmanifold-edge check alone missed inverted/mixed winding.
 # usage: python3 stl_qa.py [--repair OUT_DIR] file.stl ...        (repair: BFS re-orient, flip all if volume < 0, rewrite with the same 80-byte header)

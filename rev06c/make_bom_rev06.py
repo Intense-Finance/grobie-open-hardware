@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06c BOM (CSV + A3 sheet GRO-MS-BOM Rev E).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06c BOM (CSV + A3 sheet GRO-MS-BOM Rev E).
 # Body decisions: cad/ENGINEERING-DECISIONS-rev00.md incl. Amendment A (Dec 5, 2026 ~7:00 AM CST, freeze lifted 6:52 AM).
 import csv, json, sys, textwrap
 sys.path.insert(0, "/workspace/grobie/cad/rev06-shop"); from ms_common6 import *
@@ -51,7 +52,7 @@ B = [
  ("T6", "EPA", "Epaulette boards + bullion fringe", 2, "ASA + purchased fringe", "print + buy", "-", "cad/current-figure DET_EPA_*", "boards print-ready; fringe buy"),
  ("F1", "Fabric gussets", "Armscye, elbow, knee, waist", 1, "navy 4-way stretch", "sew", "-", "-", "pattern at fit-up"),
 ]
-open(D + "BOM-rev06c.csv.license", "w").write("SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06c).\n")   # REUSE sidecar: a comment line inside the CSV would break parsers
+open(D + "BOM-rev06c.csv.license", "w").write("SPDX-License-Identifier: CC0-1.0\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06c).\n")   # REUSE sidecar: a comment line inside the CSV would break parsers
 with open(D + "BOM-rev06c.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["item", "part_no", "description", "qty", "material_spec", "process", "drawing", "files", "release_status"]); [w.writerow(r) for r in B]
 fm = sum(m(k) * q for k, q in (("FIT-BMP-002-L", 2), ("FIT-SPN-001_L-position", 2), ("FIT-SPC-002_L-position", 2), ("FIT-SPC-001_stock", 2), ("FIT-TRS-002-F", 1), ("FIT-TRS-002-B", 1), ("FIT-SPL-001_L-position", 2)))

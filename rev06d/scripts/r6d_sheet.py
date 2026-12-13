@@ -1,14 +1,13 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06d - sheet helpers for the option-study sheets GRO-MS-101..104.
+# Admiral Sir Grobie Shop Rev 06d - sheet helpers for the option-study sheets GRO-MS-101..104.
 import sys, numpy as np
 sys.path.insert(0, "/workspace/grobie/drawings"); from cnc_common import sheet, T, dim_h, dim_v
 from matplotlib.collections import PolyCollection
 from matplotlib.patches import Rectangle, Circle, Polygon
 import matplotlib.pyplot as plt
-LIC = "SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (dual). Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+LIC = "SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
 STATUS = "OPTION STUDY - NOT FOR MANUFACTURE. Choice is the Proprietor's (see QUESTIONS). Machine-shop release = Rev 06c, unchanged."
 def title06d(ax, W, pn, name, mat, qty, dwg, rev="A", scale="as shown", date="Dec 7, 2026 (CST)", extra=None):
     x, y, w, h = W - 10 - 250, 10, 250, 64

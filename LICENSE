@@ -18,9 +18,13 @@ This repository uses three licenses. Which one applies depends on the kind of fi
       Creative Commons CC0 1.0 Universal (CC0-1.0)
       Full text: LICENSES/CC0-1.0.txt
 
-Some files carry an older note, "SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later",
-from the standing term of November 30, 2026 (see rev06d/LICENSE.txt). Those notes were
-left unchanged. Where an older note and this summary differ, this summary applies.
+On December 13, 2026 the per-file license notes in the text files, scripts, .license
+sidecars and the folder notes (rev06c/**/LICENSE.txt and rev06d/LICENSE.txt) were brought
+into line with this summary. The drawing and CAD files (drawing SVG and PDF sheets, STEP
+and STL models, DXF profiles) were left byte-for-byte unchanged, so their embedded headers,
+and the license line printed on the sheets, still show the earlier note from the standing
+term of November 30, 2026 (CC0 1.0 or GPLv3 or later). Where a note inside a file and this
+summary differ, this summary applies.
 
 Unitree H2 mesh geometry that some option-study shapes and drawing outlines are derived
 from is Unitree Robotics' under the BSD 3-Clause License:

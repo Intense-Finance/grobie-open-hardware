@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Admiral Sir Grobie: Machine-Shop Package Rev 06c (sheets Rev D and Rev E), Dec 5, 2026, CST
 
 **Status (Rev 06c, Dec 5, 2026, CST):** RELEASED. Audi passed Rev 06a at 10:21 AM CST (no FAILs; seven machined part numbers can go) and confirmed Rev 06b (all six paper fixes PASS; seven parts unchanged). Collar soft limits remain a software setting; re-run the shoulder claim once the coat has a real armhole. Geometry of every machined part is unchanged. Checks: `work/verify_rev06a.json`.

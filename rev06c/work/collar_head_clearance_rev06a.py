@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie - COL-001 collar vs moving head, pitch x yaw clearance (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie - COL-001 collar vs moving head, pitch x yaw clearance (Shop Rev 06a).
 # Run:  blender -b --python collar_head_clearance_rev06a.py -- <collar.stl> <out.json> [pitch_step] [yaw_step] [pitch_csv] [yaw_csv]
 # MODEL: moving set = smooth head skin HEAD5ALT_SKN_001 (chosen head; the mesh IS the outer surface, no extra skin offset) + HEAD5_EAR_rims (unsigned). Collar fixed to the torso (model frame).
 # KINEMATICS (H2 URDF, rev00-internals report, scale 1.026): head_pitch axis +Y through (-0.12, y, 1624.88); head_yaw axis +Z through (-0.12, 0, 1761.85) is a CHILD of pitch,
