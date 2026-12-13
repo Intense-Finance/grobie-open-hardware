@@ -611,7 +611,7 @@ L 1162.204724 771.023622
     <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="462.047244" y="803.503748" transform="rotate(-0 462.047244 803.503748)">STATUS: 7 machined part numbers RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026; Rev 06b confirm pass). Register GRO-MS-REG Rev D (Shop Rev 06c). ISO 2768-mK u.o.s.</text>
    </g>
    <g id="text_67">
-    <text style="font-size: 4.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="453.543307" y="562.677165" transform="rotate(-0 453.543307 562.677165)">SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (dual). Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
+    <text style="font-size: 4.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="453.543307" y="562.677165" transform="rotate(-0 453.543307 562.677165)">SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
    </g>
   </g>
  </g>
