@@ -20,10 +20,11 @@ This repository uses three licenses. Which one applies depends on the kind of fi
 
 On December 13, 2026 the per-file license notes in the text files, scripts, .license
 sidecars and the folder notes (rev06c/**/LICENSE.txt and rev06d/LICENSE.txt) were brought
-into line with this summary. The drawing and CAD files (drawing SVG and PDF sheets, STEP
-and STL models, DXF profiles) were left byte-for-byte unchanged, so their embedded headers,
-and the license line printed on the sheets, still show the earlier note from the standing
-term of November 30, 2026 (CC0 1.0 or GPLv3 or later). Where a note inside a file and this
+into line with this summary. The drawing and CAD files were brought into line the same day: the notes inside the drawing
+SVG and PDF sheets (and PNG renderings), the STEP and DXF headers and the STL headers now read
+CERN-OHL-W-2.0, the license this summary gives hardware design files. Only the note text
+changed; geometry and drawing content are unchanged.
+Where a note inside a file and this
 summary differ, this summary applies.
 
 Unitree H2 mesh geometry that some option-study shapes and drawing outlines are derived

@@ -1939,7 +1939,7 @@ L 1655.433071 1119.685039
     <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8a5a00" x="955.275591" y="1152.165165" transform="rotate(-0 955.275591 1152.165165)">STATUS: machined rows M1-M8 RELEASED and unchanged (Rev 06c). Rows P1, P6, P6a, P6b, P7b, P8, S3: Rev 06d option study, Proprietor's call pending.</text>
    </g>
    <g id="text_484">
-    <text style="font-size: 4.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="946.771654" y="911.338583" transform="rotate(-0 946.771654 911.338583)">SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (dual). Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
+    <text style="font-size: 4.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="946.771654" y="911.338583" transform="rotate(-0 946.771654 911.338583)">SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
    </g>
   </g>
  </g>

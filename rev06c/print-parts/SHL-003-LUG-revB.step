@@ -1,5 +1,5 @@
 ISO-10303-21;
-/* SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06). */
+/* SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06). */
 HEADER;
 FILE_DESCRIPTION(('FreeCAD Model'),'2;1');
 FILE_NAME('Open CASCADE Shape Model','2026-12-05T06:43:41',('FreeCAD'),(
