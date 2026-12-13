@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). GRO-MS-REG Rev D - shop-release register (replaces CNC Draft 09 Rev 09 numbering).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). GRO-MS-REG Rev D - shop-release register (replaces CNC Draft 09 Rev 09 numbering).
 # Dec 5, 2026 (CST). Shop Rev 06. CNC Draft 09 Rev 00-09 are kept unchanged on disk.
 import csv, sys, textwrap, json
 sys.path.insert(0, "/workspace/grobie/drawings"); from cnc_common import *
@@ -31,7 +32,7 @@ Dn = ["NUMBER CLASHES - RESOLUTION",
       "Old CNC Draft 05/06 vs Bard Drawing 05/06, and CNC Draft 09/10/11 vs Bard Drawing 09/10/11: all old sheets stay as they are (no overwrite).",
       "They are always cited with their series prefix ('CNC Draft nn' = mine, 'Bard Drawing nn' = The Bard's). Shop sheets use only GRO-MS-xxx;",
       "this register is GRO-MS-REG (was CNC Draft 09). Nothing in the GRO-MS series reuses an old number."]
-open(D + "drawings/" + STEM + ".csv.license", "w").write("SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06a).\n")
+open(D + "drawings/" + STEM + ".csv.license", "w").write("SPDX-License-Identifier: CC0-1.0\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06a).\n")
 with open(D + "drawings/" + STEM + ".csv", "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["section", "part", "description", "drawing_or_route", "check", "status"])
     for s, rr in (("A machine shop", A), ("B hold/cancelled", Bx), ("C print/cast/buy", C)):
@@ -59,7 +60,7 @@ ax.add_patch(Rectangle((18, yb - 24), 560, 22, fc="#fff8e6", ec="#8a5a00", lw=0.
 T(ax, 24, yb - 9, "RELEASED. Audi pass, Dec 5, 2026, CST: Rev 06a at 10:21 AM (no FAILs; seven machined part numbers can go); Rev 06b confirm pass (all six paper fixes PASS; seven parts unchanged).", fontsize=8, fontweight="bold", color="#8a5a00", va="center")
 T(ax, 24, yb - 18, "H2 holes: FINAL DRILL AT FIT-UP FROM TEMPLATE. Section C: 5 of 11 print-ready, 1 FIT PART on hold, 4 OPEN, 1 DEFERRED.", fontsize=5.6, va="center")
 title_block(ax, W - 10 - 220, 10, 220, "ADMIRAL SIR GROBIE - SHOP-RELEASE REGISTER", "GRO-MS-REG (formerly CNC Draft 09). Dec 5, 2026 CST.",
-            "GRO-MS-REG", "D", "n/a", "1 of 1", ["SECTION A: 7 PARTS + ASSY RELEASED.", "Audi Rev 06a 10:21 AM + Rev 06b confirm.", "SPDX: CC0-1.0 OR GPL-3.0-or-later"])
+            "GRO-MS-REG", "D", "n/a", "1 of 1", ["SECTION A: 7 PARTS + ASSY RELEASED.", "Audi Rev 06a 10:21 AM + Rev 06b confirm.", "SPDX: CERN-OHL-W-2.0"])
 for t_ in ax.texts:
     if "Dec 4, 2026" in t_.get_text(): t_.set_text(t_.get_text().replace("Dec 4, 2026", "Dec 5, 2026"))
 for e in ("png", "svg", "pdf"): fig.savefig(D + "drawings/" + STEM + "." + e, dpi=200 if e == "png" else None)

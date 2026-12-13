@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie - coat gate for the shoulder sweep (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie - coat gate for the shoulder sweep (Shop Rev 06a).
 # WHY: shoulder_sweep_rev06a.py (unfiltered) finds poses where the H2 arm reaches the coat-support frame (elbow flexed 60-120 deg, forearm swinging in front of / behind the waist ring and rails).
 # The earlier "torso penetration" excuse is not usable (the shoulder housing overlaps the H2 torso mesh by 2.7 mm at home). Better gate: the frame sits INSIDE the coat shell (wall margin >= 3 mm
 # beyond the 3.0 mm wall), so an arm point touching the frame must itself be deeper inside the coat torso envelope ENV_003 than the wall. This script re-poses every < 3 mm pose from the sweep json,

@@ -1,8 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06d - SHL-003 coat panel split, OPTION STUDY (not a release).
+# Admiral Sir Grobie Shop Rev 06d - SHL-003 coat panel split, OPTION STUDY (not a release).
 # Shell = coat envelope ENV_003 (provisional surface, A1 closed front) minus the same surface offset 3.0 mm inward (D2/E1 wall), open at the hem,
 # trimmed at Z 1560 (above it = cowl SHL-012, decision log H3). No armhole, no neck cut, no badge cut-out are made in the solid: they are drawn as options.
 # Two tier options x two front-seam options. Every panel is checked against a 350 x 350 x 350 bed (E2), axis-aligned (conservative).

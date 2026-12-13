@@ -1,8 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06d - CORE-001 core panel, DEFERRED (A2a): space-claim ENVELOPE only.
+# Admiral Sir Grobie Shop Rev 06d - CORE-001 core panel, DEFERRED (A2a): space-claim ENVELOPE only.
 # Envelope = the free volume at the centre chest between the H2 torso_link front (+3.0 clearance) and the coat inner wall (ENV_003 offset 3.0 wall + 3.0 clearance),
 # Z 1250..1440, Y -80..+80. It is where a core panel + glass window WIN-001 could sit in an open-front variant. Not built in build 1 (BOM qty 0). No mount is chosen.
 import sys, json, numpy as np, trimesh, manifold3d as mf

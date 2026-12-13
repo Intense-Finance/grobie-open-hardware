@@ -1,4 +1,5 @@
-# Rev 05-shop variant: checks EVERY figure a script saves (original checks only the first). SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later. QA: runs a sheet script with savefig DISABLED (nothing written to cnc-drafts) and lists overlapping text boxes,
+# SPDX-License-Identifier: GPL-3.0-only
+# Rev 05-shop variant: checks EVERY figure a script saves (original checks only the first). QA: runs a sheet script with savefig DISABLED (nothing written to cnc-drafts) and lists overlapping text boxes,
 # text running off the sheet, and text hidden under images. Usage: python3 text_overlap_check.py script.py out.json
 import sys, json, runpy, itertools, matplotlib
 matplotlib.use("Agg")

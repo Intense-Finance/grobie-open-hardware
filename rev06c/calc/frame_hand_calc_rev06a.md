@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Coat-support frame - HAND CALC ONLY (no FEA), Shop Rev 06a, Dec 5, 2026 (CST)
 
 Supersedes `frame_hand_calc_rev06.md` (kept). Changes in 06a: input basis (section 0), engagement figures (6, 7), BPR-A strip check (9), load sensitivity (10).

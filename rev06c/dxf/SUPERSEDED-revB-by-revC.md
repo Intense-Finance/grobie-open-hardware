@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Rev B sheets are superseded by Rev C (Dec 5, 2026, CST, Shop Rev 06a)
 
 `GRO-MS-*-revB-*`, `GRO-MS-BOM-revB-*` and `GRO-MS-REG-revA-*` are kept unchanged. Use Rev C (BOM Rev C, register Rev B). Geometry of every part is unchanged; the DXF files in `../dxf/` Rev C are identical to Rev B apart from the revision text.

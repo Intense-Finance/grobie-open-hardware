@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06 - verification of the coat-support frame.
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06 - verification of the coat-support frame.
 # 1 H2 clearance (all 34 links, URDF zero pose x1.0260, exact point-to-triangle). 2 Heightfield intrusion into the torso back. 3 BANDED coat check:
 #   signed distance to coat envelope ENV_003 (outside = negative) minus the 3.0 mm ASA wall, min per 10 mm Z band; pass = >= 3.0 mm margin everywhere.
 # 4 Bumper gaps (ray along -n to torso_link). 5 Shoulder sweep: L+R pitch (5 deg) x roll (7 steps) over URDF limits, pitch+roll+yaw+elbow links vs every

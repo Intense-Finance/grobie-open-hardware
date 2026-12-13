@@ -1,9 +1,23 @@
-Admiral Sir Grobie - build plans (CAD, CNC drafts, Blender files)
-SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later
+SPDX-License-Identifier: CC0-1.0
 
-These files are open source and released under BOTH licenses; the recipient may use either:
-  - CC0 1.0 Universal public domain dedication  (full text: LICENSE-CC0-1.0.txt)
-  - GNU General Public License, version 3 or (at your option) any later version  (full text: LICENSE-GPL-3.0.txt)
-Licensor: Intense Finance. Standing term set by the Proprietor on Nov 30, 2026.
-Formats are open: FreeCAD .FCStd (open zip/XML), STEP AP214 (ISO 10303), STL, OBJ/MTL, glTF 2.0 (.glb), Blender .blend, DXF R12, SVG, PDF, PNG, CSV.
-Status: NOT FOR MANUFACTURE. Not machine-shop CAD. Not published.
+Admiral Sir Grobie open hardware - license note for this folder
+Copyright 2026 INTENSE FINANCE, LLC
+
+This note is documentation and is dedicated to the public domain under CC0 1.0
+(full text: LICENSES/CC0-1.0.txt at the repository root).
+
+The license of each file is given by the license map in the repository README
+(../README.md, section "License map"), as decided by the Proprietor on December 8, 2026:
+
+  - Hardware design files (drawing PDFs, sheet PNG and SVG, STEP and STL models,
+    DXF profiles, measured CAD data, qa/work JSON, meshes): CERN-OHL-W-2.0
+  - Code and CAD scripts (*.py): GPL-3.0-only
+  - Written studies and documentation (README files, *.md, *.csv, manifests,
+    license notes, studies/): CC0-1.0
+
+This note replaces the earlier note of November 30, 2026, which offered every file
+under CC0 1.0 or GPLv3 or later. The license map decides; it was aligned with the
+map on December 13, 2026.
+
+Unitree H2 mesh geometry that some shapes and drawing outlines are derived from is
+Unitree Robotics' under the BSD 3-Clause License (LICENSES/LICENSE_unitree_ros_BSD3.txt).

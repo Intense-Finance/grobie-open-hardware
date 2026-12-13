@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 > **SUPERSEDED by `frame_hand_calc_rev06a.md` (Dec 5, 2026, Rev 06a):** the engagement figures in item 6/7 and the unreferenced inputs are corrected there. Text below unchanged.
 
 # Coat-support frame - HAND CALC ONLY (no FEA), Shop Rev 06, Dec 5, 2026 (CST)

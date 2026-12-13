@@ -1,6 +1,5 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
-<!-- Copyright 2026 INTENSE FINANCE, LLC. Dedicated to the public domain under CC0 1.0 (LICENSES/CC0-1.0.txt). The older note below is kept unchanged. -->
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance) -->
+<!-- Copyright 2026 INTENSE FINANCE, LLC. Dedicated to the public domain under CC0 1.0 (LICENSES/CC0-1.0.txt). -->
 # CHANGELOG - Admiral Sir Grobie Machine-Shop Package, Rev 06d against Rev 06c
 
 Dec 7, 2026 (CST). Go-ahead from the Proprietor at 8:10 AM CST: 06c is out for review, the drawings are not frozen, carry on refining.

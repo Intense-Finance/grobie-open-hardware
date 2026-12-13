@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06a - EXTENDED verification (collar, pads, lugs, STL integrity, blanks, paper consistency).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). Admiral Sir Grobie Shop Rev 06a - EXTENDED verification (collar, pads, lugs, STL integrity, blanks, paper consistency).
 # Reuses the Rev 06 frame result (work/verify_rev06.json: unchanged geometry, ALL_PASS) and adds: 1 shoulder sweep (UNFILTERED, work/shoulder_sweep_rev06a.json),
 # 2 collar COL-001 B vs torso (exact) and vs the moving head over the soft-limit envelope (work/collar_*_rev06a.json), 3 SHL-014 pads (STL signed volume + winding, clearance to H2 torso, coat margin),
 # 4 lugs (ring lug slot covers the measured hole-to-coat range; rail lug gap spread vs standoff = FIT PART), 5 STL QA of every print part (qa/stl_qa.py), 6 blank allowances >= 1.0 mm per face,

@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Audi Rev 06 re-check: fix progress (resume file)
 One line per item, appended after each step. Times CST, Dec 5, 2026.
 Method: delete nothing; supersede + annotate. Scratch in /var/tmp.

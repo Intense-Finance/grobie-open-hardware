@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Shop Rev 06c paper update (Dec 5, 2026, CST)
 
 After Audi's confirm pass of Rev 06b: all six paper fixes PASS; the seven machined parts are unchanged and released. Geometry is unchanged. Earlier files are kept.

@@ -1,8 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
 # This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
-# (The older dual-licence note below is kept unchanged; for this repository the code is GPL-3.0-only.)
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). Admiral Sir Grobie Shop Rev 06d - sleeve / trouser CLAMP BANDS (B6), OPTION STUDY (not a release).
+# Admiral Sir Grobie Shop Rev 06d - sleeve / trouser CLAMP BANDS (B6), OPTION STUDY (not a release).
 # For each band station: section of the H2 link mesh (URDF zero pose x1.0260, Internals Rev 00) perpendicular to the link axis, its convex hull,
 # then the TPU liner (t_liner) and the printed band (t_band) as outward offsets of that hull. Band width w. Nothing is drilled in the robot (B6: no robot holes).
 # Options drawn on sheet GRO-MS-103: liner 2.0 or 3.0 mm TPU; band style C1 two-half clamshell (2x ISO 4762 M4 + ISO 10511 nyloc, ears outboard) or C2 hinge + 1 screw (MJF PA12 only).

@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # Collar clearance: Rev 06 B files superseded (Dec 5, 2026, Rev 06a)
 
 `collar_revB_check.json` and `collar_revB_head_pitch_clearance.json` came from an inline script that was NOT saved, and they used the H2 head link plus a 4 mm skin offset (the "1.9 mm" figure). Audi could not reproduce them (7:50 AM re-check). **Do not use them.**

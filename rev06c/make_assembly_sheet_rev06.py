@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: CC0-1.0 OR GPL-3.0-or-later (Intense Finance). GRO-MS-000 Rev E coat-support frame assembly + fit-up procedure + fastener schedule (Shop Rev 06a).
+# SPDX-License-Identifier: GPL-3.0-only
+# (Intense Finance). GRO-MS-000 Rev E coat-support frame assembly + fit-up procedure + fastener schedule (Shop Rev 06a).
 import json, glob, numpy as np, sys
 sys.path.insert(0, "/workspace/grobie/cad/rev06-shop"); sys.path.insert(0, "/workspace/grobie/cad/current-figure/sections")
 from ms_common6 import *; from stl_io import read_stl, slice_z
