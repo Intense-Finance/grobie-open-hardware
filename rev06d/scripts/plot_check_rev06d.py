@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Rev 06d scratch check plots (not a deliverable).
 import sys, numpy as np, trimesh, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 sys.path.insert(0, "/workspace/grobie/cad/rev06-shop/rev06d/scripts"); from r6d_common import *

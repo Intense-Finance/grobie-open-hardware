@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Admiral Sir Grobie Shop Rev 06d - SHL-012 yoke cowl, OPTION STUDY (not a release).
 # Method (same rules as the unfinished Rev 05b envelope study, cad/rev05-shop/cowl/, updated to Rev 06c parts):
 #   outer = convex hull of [ H2 torso_link above Z 1540 grown 6.0 (3.0 clearance + 3.0 ASA wall, D2/E1) , FIT-BMP-002-L/R grown 6.0 ,

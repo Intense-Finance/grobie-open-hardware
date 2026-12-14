@@ -1,0 +1,69 @@
+version = 1
+SPDX-PackageName = "grobie-open-hardware"
+SPDX-PackageSupplier = "INTENSE FINANCE, LLC"
+SPDX-PackageDownloadLocation = "https://github.com/Intense-Finance/grobie-open-hardware"
+
+# License map decided by the owner on December 8, 2026 (see README.md, "License map").
+# Hardware design files = CERN-OHL-W-2.0, code = GPL-3.0-only, documentation and data prose = CC0-1.0.
+# Later annotations take precedence over earlier ones, so the broad hardware rule comes first.
+# "aggregate" keeps the license notes written inside the files and adds these.
+
+[[annotations]]
+path = [
+  "rev06c/drawings/**",
+  "rev06c/*.step",
+  "rev06c/parts/**",
+  "rev06c/dxf/**",
+  "rev06c/print-parts/**",
+  "rev06c/qa/**",
+  "rev06c/work/**",
+  "rev06d/drawings/**",
+  "rev06d/cad/**",
+  "rev06d/work/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 INTENSE FINANCE, LLC"
+SPDX-License-Identifier = "CERN-OHL-W-2.0"
+
+[[annotations]]
+path = [
+  "rev06c/*.py",
+  "rev06c/calc/*.py",
+  "rev06c/print-parts/*.py",
+  "rev06c/qa/*.py",
+  "rev06c/work/*.py",
+  "rev06d/scripts/*.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 INTENSE FINANCE, LLC"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = [
+  "README.md",
+  "LICENSE",
+  "REUSE.toml",
+  "rev06c/*.md",
+  "rev06c/*.csv",
+  "rev06c/MASTER-DRAWING-LIST.pdf",
+  "rev06c/MANIFEST-SHA256.txt",
+  "rev06c/**/*.md",
+  "rev06c/**/*.csv",
+  "rev06c/**/LICENSE*.txt",
+  "rev06c/LICENSE*.txt",
+  "rev06d/*.md",
+  "rev06d/*.csv",
+  "rev06d/LICENSE.txt",
+  "rev06d/**/*.csv",
+  "studies/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 INTENSE FINANCE, LLC"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Unitree's BSD 3-Clause notice for the H2 mesh geometry that some option studies and sheet outlines derive from.
+[[annotations]]
+path = "NOTICE-UNITREE-BSD-3-CLAUSE.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (Unitree Robotics)"
+SPDX-License-Identifier = "BSD-3-Clause"

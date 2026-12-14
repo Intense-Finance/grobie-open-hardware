@@ -39,11 +39,13 @@ The Markdown study files in `studies/` are the current text. They include the ha
 ```
 .
 ├── README.md                              This file
-├── LICENSES/                              Full license texts
+├── REUSE.toml                             REUSE licensing map (license and copyright for every file, by path)
+├── NOTICE-UNITREE-BSD-3-CLAUSE.txt        Unitree's BSD 3-Clause notice for the H2 mesh geometry
+├── LICENSES/                              Full license texts (named by SPDX id, as REUSE requires)
 │   ├── CERN-OHL-W-2.0.txt                 CERN Open Hardware Licence v2, Weakly Reciprocal
-│   ├── GPL-3.0.txt                        GNU General Public License v3
+│   ├── GPL-3.0-only.txt                   GNU General Public License v3.0 only
 │   ├── CC0-1.0.txt                        Creative Commons CC0 1.0 Universal
-│   └── LICENSE_unitree_ros_BSD3.txt       BSD 3-Clause notice for Unitree H2 mesh geometry
+│   └── BSD-3-Clause.txt                   BSD 3-Clause text (Unitree's notice, for the H2 mesh geometry)
 ├── rev06c/                                Rev 06c machine-shop package (CURRENT RELEASED REVISION)
 │   ├── README.md                          Package readme as written for Rev 06c
 │   ├── MASTER-DRAWING-LIST.md/.csv/.pdf   Master drawing list for Rev 06c (latest rev of each sheet)
@@ -134,13 +136,16 @@ Different kinds of files carry different licenses, as decided by the owner on De
 | What | Where | License | Full text |
 |---|---|---|---|
 | Hardware design files: drawing PDFs, sheet PNG and SVG, STEP and STL models, DXF profiles, measured CAD data | `rev06c/drawings/`, `rev06c/*.step`, `rev06c/parts/`, `rev06c/dxf/`, `rev06c/print-parts/` (STL, STEP), `rev06c/qa/*.json`, `rev06c/work/*.json`, `rev06c/work/meshes-rev06/`, `rev06d/drawings/`, `rev06d/cad/`, `rev06d/work/` | **CERN-OHL-W-2.0** | [`LICENSES/CERN-OHL-W-2.0.txt`](LICENSES/CERN-OHL-W-2.0.txt) |
-| Code and CAD scripts | `rev06c/*.py`, `rev06c/calc/*.py`, `rev06c/print-parts/*.py`, `rev06c/qa/*.py`, `rev06c/work/*.py`, `rev06d/scripts/*.py` | **GPL-3.0-only** | [`LICENSES/GPL-3.0.txt`](LICENSES/GPL-3.0.txt) |
-| Written studies and documentation prose: this README, the Rev 06c and Rev 06d READMEs, changelog, questions, master drawing list, BOM and register CSVs, the SHA-256 manifest and license notes | `README.md`, `rev06c/*.md`, `rev06c/*.csv`, `rev06c/MASTER-DRAWING-LIST.pdf`, `rev06c/MANIFEST-SHA256.txt`, `rev06c/**/*.md`, `rev06c/**/*.csv`, `rev06c/**/LICENSE*.txt`, `rev06c/**/*.license`, `rev06d/*.md`, `rev06d/*.csv`, `studies/` | **CC0-1.0** | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
+| Code and CAD scripts | `rev06c/*.py`, `rev06c/calc/*.py`, `rev06c/print-parts/*.py`, `rev06c/qa/*.py`, `rev06c/work/*.py`, `rev06d/scripts/*.py` | **GPL-3.0-only** | [`LICENSES/GPL-3.0-only.txt`](LICENSES/GPL-3.0-only.txt) |
+| Written studies and documentation prose: this README, the Rev 06c and Rev 06d READMEs, changelog, questions, master drawing list, BOM and register CSVs, the SHA-256 manifest and license notes | `README.md`, `LICENSE`, `REUSE.toml`, `rev06c/*.md`, `rev06c/*.csv`, `rev06c/MASTER-DRAWING-LIST.pdf`, `rev06c/MANIFEST-SHA256.txt`, `rev06c/**/*.md`, `rev06c/**/*.csv`, `rev06c/**/LICENSE*.txt`, `rev06c/**/*.license`, `rev06d/*.md`, `rev06d/*.csv`, `studies/` | **CC0-1.0** | [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) |
 
 Notes:
 
 - **License notes inside the files.** On December 13, 2026 the per-file license notes in the text files, scripts, `.license` sidecars and the folder notes (`rev06c/**/LICENSE.txt` and `rev06d/LICENSE.txt`) were brought into line with the table above; the folder notes now point to this license map. The drawing and CAD files were brought into line the same day: the notes inside the drawing SVG and PDF sheets (and the PNG renderings, and the PDF metadata of the Rev 06d package), the STEP and DXF headers and the 80-byte STL headers now read CERN-OHL-W-2.0, the license the table above gives hardware design files. Only the note text changed; the geometry and drawing content are unchanged. Where a note inside a file and the table above differ, the table above is the license for this repository.
-- **Unitree geometry.** Some option-study geometry (for example the clamp bands, which follow the cross-section of the H2 links, and the cowl, which is built around the H2 torso) and the grey H2 outlines on the sheets are derived from Unitree's public H2 URDF meshes. Unitree releases those meshes under the BSD 3-Clause License, and its notice is kept in [`LICENSES/LICENSE_unitree_ros_BSD3.txt`](LICENSES/LICENSE_unitree_ros_BSD3.txt). No Unitree source mesh is included in this repository.
+<!-- REUSE-IgnoreStart -->
+- **Note format and REUSE.** Every note inside a file now puts the license id on a line of its own, exactly `SPDX-License-Identifier: CERN-OHL-W-2.0`, with the licensor text (`Licensor: Intense Finance ...`) on a separate line. This is the same in STL headers, STEP and DXF headers, SVG and PDF sheets, the PDF Subject of the Rev 06d package and the PNG sheets. The repository follows the [REUSE](https://reuse.software/) specification: `REUSE.toml` gives license and copyright ("2026 INTENSE FINANCE, LLC") for every file by path, following the license map above (binary files such as the STL, PNG and PDF files are covered by it), and `reuse lint` passes. This is a correction: the December 13 update of the PNG sheets missed the two release register PNGs, whose notes still showed the old text; they are fixed now.
+<!-- REUSE-IgnoreEnd -->
+- **Unitree geometry.** Some option-study geometry (for example the clamp bands, which follow the cross-section of the H2 links, and the cowl, which is built around the H2 torso) and the grey H2 outlines on the sheets are derived from Unitree's public H2 URDF meshes. Unitree releases those meshes under the BSD 3-Clause License, and its notice is kept in [`NOTICE-UNITREE-BSD-3-CLAUSE.txt`](NOTICE-UNITREE-BSD-3-CLAUSE.txt) (the license text is also in [`LICENSES/BSD-3-Clause.txt`](LICENSES/BSD-3-Clause.txt)). No Unitree source mesh is included in this repository.
 - **Not for manufacture.** The option-study files are design options, not released manufacturing data.
 
 ## Contributing

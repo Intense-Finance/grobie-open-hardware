@@ -11,10 +11,10 @@ This repository uses three licenses. Which one applies depends on the kind of fi
   Code and CAD scripts
       rev06d/scripts/*.py
       GNU General Public License v3.0 only (GPL-3.0-only)
-      Full text: LICENSES/GPL-3.0.txt
+      Full text: LICENSES/GPL-3.0-only.txt
 
   Written studies and documentation prose
-      README.md, rev06d/*.md, rev06d/*.csv, studies/
+      README.md, LICENSE, REUSE.toml, rev06d/*.md, rev06d/*.csv, studies/
       Creative Commons CC0 1.0 Universal (CC0-1.0)
       Full text: LICENSES/CC0-1.0.txt
 
@@ -29,6 +29,12 @@ summary differ, this summary applies.
 
 Unitree H2 mesh geometry that some option-study shapes and drawing outlines are derived
 from is Unitree Robotics' under the BSD 3-Clause License:
-      LICENSES/LICENSE_unitree_ros_BSD3.txt
+      NOTICE-UNITREE-BSD-3-CLAUSE.txt
+
+REUSE-IgnoreStart
+Each note inside a file has the license id alone on its own line, for example
+"SPDX-License-Identifier: CERN-OHL-W-2.0", and the licensor text on a separate line.
+REUSE.toml gives the license and copyright of every file by path.
+REUSE-IgnoreEnd
 
 See README.md for the full license map.

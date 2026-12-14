@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Admiral Sir Grobie Shop Rev 06d - option-study sheets GRO-MS-101 (SHL-012 cowl), 102 (coat panel split),
 # 103 (clamp bands), 104 (CORE-001, deferred). Reads the JSON written by the build_* scripts in this folder. Writes rev06d/drawings/*.pdf/.png/.svg. Touches no Rev 06c file.
 import sys, os, json, numpy as np

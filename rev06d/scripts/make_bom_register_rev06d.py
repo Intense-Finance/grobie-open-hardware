@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Admiral Sir Grobie Shop Rev 06d - BOM sheet Rev F + register Rev E (paper only).
 # BOM: reads ../BOM-rev06d.csv (Dec 6, Amendment C rows; kept unchanged) and writes rev06d/BOM-rev06d-package.csv with the four Rev 06d drawing items updated
 # (P1, P6, P7b, P8, S3 status/drawing refs; P6a/P6b added as OPTION rows, qty TBD). Machined rows M1..M8 and hardware rows are copied unchanged.
@@ -27,7 +27,7 @@ new = [["P6a", "CB-UA/FA/TH/SH-L/R", "Clamp bands on the H2 links (upper arm, fo
         "ASA FDM or MJF PA12, 4.0 wall (proposal, Q-B1)", "print", "GRO-MS-103 A (options)", "rev06d/cad/CB-*-L-rev06d-OPTION-band-liner2.stl", OPT + ": style C1 clamshell 2x M4 + nyloc or C2 hinge (Q-B2); joint sweep not run", "TO BE PRICED BY THE PURSER (no price entered)"],
        ["P6b", "CB-*-TPU", "TPU liner inside each clamp band, 2.0 or 3.0 mm (Q-B1)", "TBD (8)", "TPU", "print", "GRO-MS-103 A (options)", "rev06d/cad/CB-*-L-rev06d-OPTION-TPU-liner2.stl", OPT, "TO BE PRICED BY THE PURSER (no price entered)"]]
 pos = ix["P6"] + 1; body = body[:pos] + new + body[pos:]
-open(R + "BOM-rev06d-package.csv.license", "w").write("SPDX-License-Identifier: CC0-1.0\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06d package BOM).\n")
+open(R + "BOM-rev06d-package.csv.license", "w").write("SPDX-FileCopyrightText: 2026 INTENSE FINANCE, LLC. Admiral Sir Grobie open-source build plans (Shop Rev 06d package BOM).\nSPDX-License-Identifier: CC0-1.0\n")
 with open(R + "BOM-rev06d-package.csv", "w", newline="") as f: w = csv.writer(f); w.writerow(hdr); [w.writerow(r) for r in body]
 # ---- BOM sheet Rev F (same layout as GRO-MS-BOM Rev E) ----
 ms_common6.STATUS = "STATUS: machined rows M1-M8 RELEASED and unchanged (Rev 06c). Rows P1, P6, P6a, P6b, P7b, P8, S3: Rev 06d option study, Proprietor's call pending."

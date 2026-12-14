@@ -6,7 +6,9 @@
 import FreeCAD as App, Part, json, Mesh, sys, numpy as np
 sys.path.insert(0, "/workspace/grobie/cad/rev06-shop/qa"); import stl_qa
 V = App.Vector; O = "/workspace/grobie/cad/rev06-shop/print-parts/"; R = json.load(open(O + "print_parts_rev06.json"))
-HDR = b"SPDX-License-Identifier: CERN-OHL-W-2.0  Admiral Sir Grobie (Intense)"[:80].ljust(80, b" ")
+# REUSE-IgnoreStart
+HDR = b"SPDX-License-Identifier: CERN-OHL-W-2.0\nLicensor: Intense Finance (Sir Grobie)"[:80].ljust(80, b" ")   # id on its own line
+# REUSE-IgnoreEnd
 for z, gap, scr in ((1300, 19.6, "ISO 4762 M5x20 (7.9 engaged under washer = 1.6 d)"), (1400, 29.6, "ISO 4762 M5x30 (7.9 engaged under washer = 1.6 d)")):
     t = round(gap - 0.5, 1); b = Part.makeBox(20, 30, t).cut(Part.makeCylinder(2.75, t + 2, V(10, 15, -1))).cut(Part.makeCylinder(5.3, 9, V(10, 15, t - 8)))
     nm = "SHL-003-LUG-RAIL-Z%d-rev06a" % z; b.exportStep(O + nm + ".step")

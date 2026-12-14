@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Re-runs ../verify_rev06a.py UNCHANGED except its output path,
 # so the Rev 06c file work/verify_rev06a.json is not rewritten. Output: rev06d/work/verify_rev06a-rerun-rev06d.json
 import os

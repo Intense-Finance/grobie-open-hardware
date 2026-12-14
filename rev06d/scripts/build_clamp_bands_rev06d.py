@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Admiral Sir Grobie Shop Rev 06d - sleeve / trouser CLAMP BANDS (B6), OPTION STUDY (not a release).
 # For each band station: section of the H2 link mesh (URDF zero pose x1.0260, Internals Rev 00) perpendicular to the link axis, its convex hull,
 # then the TPU liner (t_liner) and the printed band (t_band) as outward offsets of that hull. Band width w. Nothing is drilled in the robot (B6: no robot holes).

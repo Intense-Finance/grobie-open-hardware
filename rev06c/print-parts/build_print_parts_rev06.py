@@ -5,7 +5,9 @@
 import FreeCAD as App, Part, Mesh, MeshPart, json, math, struct, numpy as np, sys
 sys.path.insert(0, "/workspace/grobie/cad/current-figure/sections"); from stl_io import read_stl
 V = App.Vector; O = "/workspace/grobie/cad/rev06-shop/print-parts/"; R = {}
-HDR = b"SPDX-License-Identifier: CERN-OHL-W-2.0  Admiral Sir Grobie (Intense)"[:80].ljust(80, b" ")
+# REUSE-IgnoreStart
+HDR = b"SPDX-License-Identifier: CERN-OHL-W-2.0\nLicensor: Intense Finance (Sir Grobie)"[:80].ljust(80, b" ")   # id on its own line
+# REUSE-IgnoreEnd
 def stl_write(path, tri):
     tri = np.asarray(tri, float).reshape(-1, 3, 3); n = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]); n /= (np.linalg.norm(n, axis=1)[:, None] + 1e-12)
     with open(path, "wb") as f:
