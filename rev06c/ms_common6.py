@@ -5,7 +5,11 @@ from cnc_common import sheet, T, dim_h, dim_v, IN
 import numpy as np
 from matplotlib.patches import Rectangle, Circle, Polygon, FancyBboxPatch
 STATUS = "STATUS: 7 machined part numbers RELEASED (Audi: Rev 06a 10:21 AM CST Dec 5, 2026; Rev 06b confirm pass). Register GRO-MS-REG Rev D (Shop Rev 06c). ISO 2768-mK u.o.s."
-LIC = "SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+# REUSE-IgnoreStart
+LIC_ID = "SPDX-License-Identifier: CERN-OHL-W-2.0"          # the SPDX id is printed / written on its own line (REUSE parses one id per line)
+# REUSE-IgnoreEnd
+LIC_NOTE = "Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+def lic_note(ax, x, y): T(ax, x, y + 2.0, LIC_ID, fontsize=4.3, color="#444"); T(ax, x, y, LIC_NOTE, fontsize=4.3, color="#444")
 GEN = ["GENERAL NOTES (unless otherwise specified)",
        "1. Dimensions in mm. Third-angle projection. Model CSYS: +X forward, +Y wearer's LEFT, +Z up; L = wearer's left = +Y.",
        "2. General tolerances ISO 2768-mK. Tapped holes ISO 6H. Clearance holes dia 5.5 / 6.6 = ISO 273 medium, +0.2/0. Engagement >= 1.5 d on every structural joint (BPR-A adjustable bumper exempt, see calc 9).",
@@ -27,7 +31,7 @@ def title(ax, W, pn, name, mat, stock, qty, finish, mass, dwg, rev="C", scale="1
     ax.plot([x, x + w], [y + 15, y + 15], color="k", lw=0.4, zorder=16)
     T(ax, x + 3, y + 10, "DWG %s   REV %s   SCALE %s   SHEET %s   DATE Dec 5, 2026 (CST)   UNITS mm" % (dwg, rev, scale, sheetno), fontsize=5.2, va="center")
     T(ax, x + 3, y + 4, STATUS, fontsize=5.0, va="center", fontweight="bold", color="#8a5a00")
-    T(ax, x, y + h + 2.5, LIC, fontsize=4.3, color="#444")
+    lic_note(ax, x, y + h + 2.5)
     return x
 def notes(ax, x, y, lines, fs=5.2, step=None):
     step = step or fs * 1.28
@@ -41,7 +45,7 @@ def leader(ax, x, y, tx, ty, s, fs=5.2, color="k"):
     ax.annotate("", xy=(x, y), xytext=(tx, ty), arrowprops=dict(arrowstyle="-|>", lw=0.3, color=color, mutation_scale=5, shrinkA=0, shrinkB=0), zorder=9)
     T(ax, tx + (1 if tx >= x else -1), ty, s, fontsize=fs, va="center", ha="left" if tx >= x else "right", color=color)
 def write_dxf(path, polylines, circles, layers=None, texts=()):
-    L = ["999", LIC, "999", "Admiral Sir Grobie Shop Rev 06 shop DXF: every entity is to be cut. Units mm.", "0", "SECTION", "2", "HEADER", "9", "$INSUNITS", "70", "4", "0", "ENDSEC", "0", "SECTION", "2", "ENTITIES"]
+    L = ["999", LIC_ID, "999", LIC_NOTE, "999", "Admiral Sir Grobie Shop Rev 06 shop DXF: every entity is to be cut. Units mm.", "0", "SECTION", "2", "HEADER", "9", "$INSUNITS", "70", "4", "0", "ENDSEC", "0", "SECTION", "2", "ENTITIES"]
     for i, pl in enumerate(polylines):
         lay = layers[i] if layers else "PROFILE"
         L += ["0", "POLYLINE", "8", lay, "66", "1", "70", "1"]

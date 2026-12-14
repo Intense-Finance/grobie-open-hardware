@@ -672,10 +672,15 @@ L 2156.031496 1530.708661
    <g id="text_145">
     <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(1740.472441 1628.053366)">SECTION A: 7 PARTS + ASSY RELEASED.</text>
     <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(1740.472441 1634.054734)">Audi Rev 06a 10:21 AM + Rev 06b confirm.</text>
-    <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(1740.472441 1640.056101)">SPDX: CERN-OHL-W-2.0</text>
+    <text style="font-weight: 700; font-size: 5px; font-family: 'DejaVu Sans'; fill: #a00000" transform="translate(1740.472441 1640.056101)">
+SPDX-License-Identifier: CERN-OHL-W-2.0
+</text>
    </g>
    <g id="text_146">
-    <text style="font-size: 4.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="1731.968504" y="1449.92126" transform="rotate(-0 1731.968504 1449.92126)">SPDX: CERN-OHL-W-2.0. Admiral Sir Grobie build plans are open source. Licensor: Intense Finance.</text>
+    <text style="font-size: 4.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="1731.968504" y="1444.251969" transform="rotate(-0 1731.968504 1444.251969)">
+SPDX-License-Identifier: CERN-OHL-W-2.0
+</text>
+   <text style="font-size: 4.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="1731.968504" y="1449.92126" transform="rotate(-0 1731.968504 1449.92126)">Licensor: Intense Finance. Admiral Sir Grobie open-source build plans.</text>
    </g>
   </g>
  </g>

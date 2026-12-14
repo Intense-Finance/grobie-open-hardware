@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: CC0-1.0 -->
 # MASTER DRAWING LIST - Admiral Sir Grobie Machine Shop Package Rev 06c
 
 Issued Dec 6, 2026 (CST). The combined package is drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06c.pdf (9 pages). Only the LATEST REV column is for manufacture. Everything in drawings-superseded/ is for reference only - DO NOT MAKE from it.

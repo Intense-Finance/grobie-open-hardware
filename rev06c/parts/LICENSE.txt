@@ -20,4 +20,4 @@ under CC0 1.0 or GPLv3 or later. The license map decides; it was aligned with th
 map on December 13, 2026.
 
 Unitree H2 mesh geometry that some shapes and drawing outlines are derived from is
-Unitree Robotics' under the BSD 3-Clause License (LICENSES/LICENSE_unitree_ros_BSD3.txt).
+Unitree Robotics' under the BSD 3-Clause License (NOTICE-UNITREE-BSD-3-CLAUSE.txt).

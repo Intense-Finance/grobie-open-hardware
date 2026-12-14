@@ -1,13 +1,17 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 INTENSE FINANCE, LLC.
-# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0.txt).
+# This program is free software under the GNU General Public License v3.0 (LICENSES/GPL-3.0-only.txt).
 # Admiral Sir Grobie Shop Rev 06d - sheet helpers for the option-study sheets GRO-MS-101..104.
 import sys, numpy as np
 sys.path.insert(0, "/workspace/grobie/drawings"); from cnc_common import sheet, T, dim_h, dim_v
 from matplotlib.collections import PolyCollection
 from matplotlib.patches import Rectangle, Circle, Polygon
 import matplotlib.pyplot as plt
-LIC = "SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+# REUSE-IgnoreStart
+LIC_ID = "SPDX-License-Identifier: CERN-OHL-W-2.0"          # the SPDX id is printed on its own line (REUSE parses one id per line)
+# REUSE-IgnoreEnd
+LIC_NOTE = "Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+def lic_note(ax, x, y): T(ax, x, y + 2.0, LIC_ID, fontsize=4.3, color="#444"); T(ax, x, y, LIC_NOTE, fontsize=4.3, color="#444")
 STATUS = "OPTION STUDY - NOT FOR MANUFACTURE. Choice is the Proprietor's (see QUESTIONS). Machine-shop release = Rev 06c, unchanged."
 def title06d(ax, W, pn, name, mat, qty, dwg, rev="A", scale="as shown", date="Dec 7, 2026 (CST)", extra=None):
     x, y, w, h = W - 10 - 250, 10, 250, 64
@@ -18,7 +22,7 @@ def title06d(ax, W, pn, name, mat, qty, dwg, rev="A", scale="as shown", date="De
     ax.plot([x, x + w], [y + 15, y + 15], color="k", lw=0.4, zorder=16)
     T(ax, x + 3, y + 10, "DWG %s   REV %s   SCALE %s   SHEET 1 of 1   DATE %s   UNITS mm" % (dwg, rev, scale, date), fontsize=5.0, va="center")
     T(ax, x + 3, y + 4, STATUS, fontsize=4.6, va="center", fontweight="bold", color="#a00000")
-    T(ax, x, y + h + 2.5, LIC, fontsize=4.3, color="#444")
+    lic_note(ax, x, y + h + 2.5)
     return x
 def notes(ax, x, y, lines, fs=5.0, step=None, color="k"):
     step = step or fs * 1.3

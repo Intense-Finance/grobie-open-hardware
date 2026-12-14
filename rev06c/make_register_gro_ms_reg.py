@@ -3,6 +3,9 @@
 # Dec 5, 2026 (CST). Shop Rev 06. CNC Draft 09 Rev 00-09 are kept unchanged on disk.
 import csv, sys, textwrap, json
 sys.path.insert(0, "/workspace/grobie/drawings"); from cnc_common import *
+# REUSE-IgnoreStart
+LIC_ID = "SPDX-License-Identifier: CERN-OHL-W-2.0"; LIC_NOTE = "Licensor: Intense Finance. Admiral Sir Grobie open-source build plans."
+# REUSE-IgnoreEnd
 D = "/workspace/grobie/cad/rev06-shop/"; STEM = "GRO-MS-REG-revD-shop-release-register"; V = json.load(open(D + "work/verify_rev06a.json"))
 CK = "RELEASED"
 A = [("FIT-BMP-002-L/R", "H2 back-mount plate pair (supersedes FIT-BMP-001)", "GRO-MS-001 D", "2.41 to H2; coat wall margin 13.8; re-run the shoulder claim once the coat has a real armhole (Amend. B6)", CK),
@@ -32,7 +35,7 @@ Dn = ["NUMBER CLASHES - RESOLUTION",
       "Old CNC Draft 05/06 vs Bard Drawing 05/06, and CNC Draft 09/10/11 vs Bard Drawing 09/10/11: all old sheets stay as they are (no overwrite).",
       "They are always cited with their series prefix ('CNC Draft nn' = mine, 'Bard Drawing nn' = The Bard's). Shop sheets use only GRO-MS-xxx;",
       "this register is GRO-MS-REG (was CNC Draft 09). Nothing in the GRO-MS series reuses an old number."]
-open(D + "drawings/" + STEM + ".csv.license", "w").write("SPDX-License-Identifier: CC0-1.0\nCopyright: Intense Finance. Admiral Sir Grobie open-source build plans (Shop Rev 06a).\n")
+open(D + "drawings/" + STEM + ".csv.license", "w").write("SPDX-FileCopyrightText: 2026 INTENSE FINANCE, LLC. Admiral Sir Grobie open-source build plans (Shop Rev 06a).\nSPDX-License-Identifier: CC0-1.0\n")
 with open(D + "drawings/" + STEM + ".csv", "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["section", "part", "description", "drawing_or_route", "check", "status"])
     for s, rr in (("A machine shop", A), ("B hold/cancelled", Bx), ("C print/cast/buy", C)):
@@ -60,8 +63,12 @@ ax.add_patch(Rectangle((18, yb - 24), 560, 22, fc="#fff8e6", ec="#8a5a00", lw=0.
 T(ax, 24, yb - 9, "RELEASED. Audi pass, Dec 5, 2026, CST: Rev 06a at 10:21 AM (no FAILs; seven machined part numbers can go); Rev 06b confirm pass (all six paper fixes PASS; seven parts unchanged).", fontsize=8, fontweight="bold", color="#8a5a00", va="center")
 T(ax, 24, yb - 18, "H2 holes: FINAL DRILL AT FIT-UP FROM TEMPLATE. Section C: 5 of 11 print-ready, 1 FIT PART on hold, 4 OPEN, 1 DEFERRED.", fontsize=5.6, va="center")
 title_block(ax, W - 10 - 220, 10, 220, "ADMIRAL SIR GROBIE - SHOP-RELEASE REGISTER", "GRO-MS-REG (formerly CNC Draft 09). Dec 5, 2026 CST.",
-            "GRO-MS-REG", "D", "n/a", "1 of 1", ["SECTION A: 7 PARTS + ASSY RELEASED.", "Audi Rev 06a 10:21 AM + Rev 06b confirm.", "SPDX: CERN-OHL-W-2.0"])
+# REUSE-IgnoreStart
+            "GRO-MS-REG", "D", "n/a", "1 of 1", ["SECTION A: 7 PARTS + ASSY RELEASED.", "Audi Rev 06a 10:21 AM + Rev 06b confirm.", "SPDX-License-Identifier: CERN-OHL-W-2.0"])
+# REUSE-IgnoreEnd
 for t_ in ax.texts:
     if "Dec 4, 2026" in t_.get_text(): t_.set_text(t_.get_text().replace("Dec 4, 2026", "Dec 5, 2026"))
+    if t_.get_text().startswith("SPDX:") and "Licensor" in t_.get_text():   # the shared cnc_common.title_block note: print the SPDX id on its own line
+        _x, _y = t_.get_position(); t_.set_text(LIC_NOTE); T(ax, _x, _y + 2.0, LIC_ID, fontsize=4.4, color="#444444")
 for e in ("png", "svg", "pdf"): fig.savefig(D + "drawings/" + STEM + "." + e, dpi=200 if e == "png" else None)
 print("reg ok", y, yb)
