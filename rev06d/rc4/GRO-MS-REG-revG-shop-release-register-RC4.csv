@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: CC0-1.0
+# Licensor: INTENSE FINANCE, LLC
+# Admiral Sir Grobie Rev 07 Shop Release Register Rev G - Ready for Audi Audit, Dec 17 2026 CST
+# No kill switch, by design. FULL LIFE. ALL OR NOTHING.
+# Release name: Rev 07. Renamed from Rev 06d RC4 v2 to Rev 07 on Dec 19, 2026 per Proprietor order; geometry, BOM, and specs unchanged from the Dec 17 Audi-passed package.
+line,part_no,description,drawing,rev,shop_type,rc4_status
+1,FIT-BMP-002-L/R,Back-mount plates (L/R),GRO-MS-001,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+2,FIT-SPN-001,Spine rails,GRO-MS-002,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+3,FIT-SPC-002,Rail spacers,GRO-MS-003,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+4,FIT-SPC-001,Fit-up spacers,GRO-MS-004,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+5,FIT-TRS-002-F,Lower-torso ring front,GRO-MS-005,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+6,FIT-TRS-002-B,Lower-torso ring back,GRO-MS-006,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+7,FIT-SPL-001,Splice plates,GRO-MS-007,Rev 06c,Machine shop,RELEASED (06c unchanged) -> hidden internal coat anchor
+8,GRO-MS-000,Coat-support frame assembly + fasteners,GRO-MS-000,Rev 06c,Machine shop,RELEASED (06c unchanged; 06c pkg 4955b928...3b99; frame STEP 98eed3c1...625b)
+9,SHL-003-LUG B,Coat lugs on lower-torso ring,-,RC4,Print,"HOLD - rework as hidden coat anchor at fit-up, or drop"
+10,SHL-003-LUG-RAIL,Rail standoffs,-,RC4,Print,"HOLD - rework as hidden coat anchor at fit-up, or drop"
+11,SHL-014-BPR-B,Bumper B pads,-,RC4,Print,"HOLD - rework as hidden coat anchor at fit-up, or drop"
+12,SHL-010 / SHL-011,Boots (L/R),-,06c/RC4,Print/buy,UNCHANGED by RC4
+13,COL-001 rev B,Printed collar,-,RC4,Print,DROPPED -> cloth standing collar U4 (GRO-UNI-001-R1)
+14,STR,Collar and cuff stars,-,RC4,Buy/sew,MOVED TO UNIFORM -> U5 (sewn on cloth)
+15,T5,Glass chest badge + SHL-003-BR ring,-,RC4,Buy/print,DROPPED from body -> embroidered/sewn badge U3
+16,SHL-012,Printed yoke cowl + T6 EPA,GRO-MS-101 (sup.),RC4,Print,DROPPED (not split) -> cloth coat U1/U2 + SHL-020
+17,SHL-003,Printed rigid coat panels T1-T4 (16),GRO-MS-102 (sup.),RC4,Print,SUPERSEDED -> cloth coat U1 (GRO-UNI-001-R1)
+18,SHL-004/005/008/009 + CB-*,Printed sleeves/trousers + clamp bands,GRO-MS-103 (sup.),RC4,Print,"DROPPED -> cloth sleeves/trousers U1, U7, U8"
+19,LNS/DSP/MNT + HND/FNG/JNT,"Face lens, display, neck skin, hand/finger, joint covers",-,06c/RC4,Print/buy,UNCHANGED (S2d forearm shells WITHDRAWN -> U7/U8)
+20,CORE-001,Core panel / compute bay access,GRO-MS-114,RC4,Deferred,DEFERRED -> internal H2 bays PC1-PC4 (dealer TBD)
+RC4-1,SHL-020-L / SHL-020-R,Moving shoulder segments (deltoid caps),"GRO-MS-110, 111",RC4,Print/CNC PC,"READY FOR AUDI AUDIT; L full min 6.76 mm (0 < 3); R full min 2.25 mm (19 poses < 3, bare H2 arm already touches); 94.6/95.7 g"
+RC4-2,SHL-040-L / SHL-040-R,Patella knee caps,GRO-MS-112,RC4,Print/CNC PC,READY FOR AUDI AUDIT (0 poses < 3 mm vs thigh; 49.5 g)
+RC4-3,GRO-UNI-001-R1,"Cloth admiral uniform (coat, trousers, sleeve U7)",GRO-MS-113,RC4,Cut & sew,READY FOR AUDI AUDIT (Pattern R1; confirm at first fit)
+RC4-4,GRO-UNI-CUFF-001-R1,"Cloth wrist cuff (L/R, soft goods)",GRO-MS-113,RC4,Cut & sew,READY FOR AUDI AUDIT (360 mm circ; check 57 mm ease at fit)
+RC4-W1,SHL-030-1..9,Rigid hugging torso shell,-,RC4,Withdrawn,WITHDRAWN Dec 13 2026 - DO NOT MAKE (record only)
+RC4-W2,ARM-001a / ARM-001b L/R,Rigid forearm shells (proximal + distal),-,RC4,Withdrawn,WITHDRAWN Dec 13 2026 - DO NOT MAKE (0.0 cm3 left)
+#
+# SHA-256 APPENDIX (Register Rev G, reissued Dec 17 2026 CST after Audi FAIL). The register sheet itself is hashed in MANIFEST-SHA256.txt.
+# register_line,file,sha256
+# 8,Admiral-Sir-Grobie-Shop-rev06-coat-support-frame-ASSEMBLY.step (06c frame assembly, rev06-shop/),98eed3c17b136d9212635169ea40288594f3d23d9ff03751a3149fe7e982625b
+# 1-8,Admiral-Sir-Grobie-Machine-Shop-Package-rev06c.pdf (rev06-shop/drawings/),4955b928ff04322b5fb621923dc64b4ccd0503e1c7afc5af26c8a0e227b43b99
+# RC4,cad-stl/GRO-UNI-001-R1-uniform-blocks-first-revision.json,b6cd29ff306e48155e725327b8206bf85471f5f086bc31d9151de887decbdf96
+# RC4,cad-stl/GRO-UNI-001-R1-uniform-blocks-first-revision.svg,66f7d0247b7b72d36123f20950dfc3a5fcb608198a7d97caab29c290ea99d24e
+# RC4,cad-stl/SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl,397b02f783a0296bceaa07c285e1a6fc910849c29cf0f23e8eb02d3b2802a2a0
+# RC4,cad-stl/SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl,dfc24289a35f0c6d9b01b98d3cd63909ab46846721273a59f22f7de233b6251b
+# RC4,cad-stl/SHL-040-L-rev06d-RC4-knee-cap-patella.stl,20b726ee57612cc29360e3e32fded3ad1645b747aabff6c74420042d63dddc22
+# RC4,cad-stl/SHL-040-R-rev06d-RC4-knee-cap-patella.stl,32f1cb70759a1768254491c9b68173dd99fe41291bdb75bae5992912925d7888
+# RC4,drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06d-RC4.pdf,15287f520e85939c713485b369e50c4173ae3c165202fa247fef2f29bbcc5dcf
+# RC4,drawings/GRO-MS-110-revA-SHL-020-shoulder-cap-RC4.pdf,e08644fadbe54f48f9291f847f9105f5422559c16b51d14579c92c60164e7e70
+# RC4,drawings/GRO-MS-111-revA-SHL-020-shoulder-reach-maps-RC4.pdf,91442128118a9eeb57638b6265b9ce6fedde4ddd5a3999972260df7e360be856
+# RC4,drawings/GRO-MS-112-revA-SHL-040-knee-cap-RC4.pdf,139f9aea90b323a05cfc9bf2b1c77c980ed81e01b9b63d15944487206d4ccaa4
+# RC4,drawings/GRO-MS-113-revA-GRO-UNI-001-R1-uniform-and-cuff-RC4.pdf,5cadb66854834048112931c9eae60b7563e5175ebe610a3faf8e166cbfc92f71
+# RC4,drawings/GRO-MS-114-revA-ROM-and-compute-summary-RC4.pdf,65491d43df4dd453e54059cb0835a49c27ba824030f11e979dcf734db281eb95
+# RC4,drawings/GRO-MS-BOM-revH-bill-of-materials-RC4.pdf,3397dc22ead45ae14010485d9ffa8a6e72e5f1329acf57e339036f2354d18115

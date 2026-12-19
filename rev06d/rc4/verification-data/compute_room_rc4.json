@@ -1,0 +1,186 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "H2_torso_convex_hull_cm3_Z1215_1640": 14303.4,
+ "note": "free = outside the H2 torso CONVEX HULL and the H2 torso + 06c frame by >= 5 mm and within OUT mm of it, Z 1215-1640, never within 7 mm of any moving part over the FULL H2 range (arms incl. hands, shoulder caps, legs, waist, head)",
+ "within_40_mm": {
+  "band_cm3": 14026.4,
+  "free_cm3": 319.4,
+  "free_back_cm3": 139.6,
+  "free_front_cm3": 179.8,
+  "largest_blocks": [
+   {
+    "cm3": 163.8,
+    "bbox_min": [
+     71.0,
+     -72.0,
+     1401.0
+    ],
+    "bbox_max": [
+     140.0,
+     71.0,
+     1601.0
+    ]
+   },
+   {
+    "cm3": 77.3,
+    "bbox_min": [
+     -132.0,
+     -66.0,
+     1419.0
+    ],
+    "bbox_max": [
+     -84.0,
+     66.0,
+     1574.0
+    ]
+   },
+   {
+    "cm3": 20.3,
+    "bbox_min": [
+     -65.0,
+     65.0,
+     1614.0
+    ],
+    "bbox_max": [
+     9.0,
+     108.0,
+     1640.0
+    ]
+   },
+   {
+    "cm3": 20.1,
+    "bbox_min": [
+     -36.0,
+     112.0,
+     1534.0
+    ],
+    "bbox_max": [
+     28.0,
+     155.0,
+     1594.0
+    ]
+   }
+  ]
+ },
+ "within_80_mm": {
+  "band_cm3": 33466.0,
+  "free_cm3": 325.3,
+  "free_back_cm3": 139.6,
+  "free_front_cm3": 185.7,
+  "largest_blocks": [
+   {
+    "cm3": 168.9,
+    "bbox_min": [
+     71.0,
+     -72.0,
+     1401.0
+    ],
+    "bbox_max": [
+     150.0,
+     71.0,
+     1601.0
+    ]
+   },
+   {
+    "cm3": 77.3,
+    "bbox_min": [
+     -132.0,
+     -66.0,
+     1419.0
+    ],
+    "bbox_max": [
+     -84.0,
+     66.0,
+     1574.0
+    ]
+   },
+   {
+    "cm3": 20.3,
+    "bbox_min": [
+     -36.0,
+     112.0,
+     1534.0
+    ],
+    "bbox_max": [
+     28.0,
+     166.0,
+     1594.0
+    ]
+   },
+   {
+    "cm3": 20.3,
+    "bbox_min": [
+     -65.0,
+     65.0,
+     1614.0
+    ],
+    "bbox_max": [
+     9.0,
+     108.0,
+     1640.0
+    ]
+   }
+  ]
+ },
+ "within_120_mm": {
+  "band_cm3": 49070.1,
+  "free_cm3": 325.3,
+  "free_back_cm3": 139.6,
+  "free_front_cm3": 185.7,
+  "largest_blocks": [
+   {
+    "cm3": 168.9,
+    "bbox_min": [
+     71.0,
+     -72.0,
+     1401.0
+    ],
+    "bbox_max": [
+     150.0,
+     71.0,
+     1601.0
+    ]
+   },
+   {
+    "cm3": 77.3,
+    "bbox_min": [
+     -132.0,
+     -66.0,
+     1419.0
+    ],
+    "bbox_max": [
+     -84.0,
+     66.0,
+     1574.0
+    ]
+   },
+   {
+    "cm3": 20.3,
+    "bbox_min": [
+     -36.0,
+     112.0,
+     1534.0
+    ],
+    "bbox_max": [
+     28.0,
+     166.0,
+     1594.0
+    ]
+   },
+   {
+    "cm3": 20.3,
+    "bbox_min": [
+     -65.0,
+     65.0,
+     1614.0
+    ],
+    "bbox_max": [
+     9.0,
+     108.0,
+     1640.0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "L_yaw+0": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 46,
+  "seg_vs_H2_torso_head_min_mm": 6.54,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 6.59,
+  "WITHDRAWN_SHL030_under3": 0,
+  "WITHDRAWN_SHL030_under7": 3,
+  "worst_shell_pose_deg": [
+   24.99964923475048,
+   -19.621918008263563,
+   0.0
+  ]
+ },
+ "L_yaw+90": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 29,
+  "seg_vs_H2_torso_head_min_mm": 6.54,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 6.23,
+  "WITHDRAWN_SHL030_under3": 0,
+  "WITHDRAWN_SHL030_under7": 6,
+  "worst_shell_pose_deg": [
+   -5.000350765249522,
+   -19.621918008263563,
+   90.0
+  ]
+ },
+ "L_yaw-90": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 172,
+  "seg_vs_H2_torso_head_min_mm": 6.66,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 6.47,
+  "WITHDRAWN_SHL030_under3": 0,
+  "WITHDRAWN_SHL030_under7": 12,
+  "worst_shell_pose_deg": [
+   -70.00035076524952,
+   -24.621918008263563,
+   -90.0
+  ]
+ },
+ "R_yaw+0": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 36,
+  "seg_vs_H2_torso_head_min_mm": 6.51,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 7.16,
+  "WITHDRAWN_SHL030_under3": 0,
+  "WITHDRAWN_SHL030_under7": 0,
+  "worst_shell_pose_deg": [
+   104.99964923475048,
+   27.104325894372664,
+   0.0
+  ]
+ },
+ "R_yaw+90": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 154,
+  "seg_vs_H2_torso_head_min_mm": 6.7,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 0.9,
+  "WITHDRAWN_SHL030_under3": 1,
+  "WITHDRAWN_SHL030_under7": 8,
+  "worst_shell_pose_deg": [
+   -75.00035076524952,
+   27.104325894372664,
+   90.0
+  ]
+ },
+ "R_yaw-90": {
+  "poses": 1820,
+  "blocked_by_H2_itself": 20,
+  "seg_vs_H2_torso_head_min_mm": 6.51,
+  "seg_vs_H2_under3": 0,
+  "WITHDRAWN_SHL030_seg_and_upperarm_vs_torso_shell_min_mm": 7.16,
+  "WITHDRAWN_SHL030_under3": 0,
+  "WITHDRAWN_SHL030_under7": 0,
+  "worst_shell_pose_deg": [
+   104.99964923475048,
+   27.104325894372664,
+   -90.0
+  ]
+ }
+}

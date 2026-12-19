@@ -1,0 +1,61 @@
+# SPDX-License-Identifier: CC0-1.0
+# Licensor: INTENSE FINANCE, LLC
+# SHA-256 manifest for the Rev 07 drawing set and audit package (formerly Rev 06d RC4) as staged in this repository (rev06d/rc4/).
+# Paths are relative to the repository root. 50 entries: every file in rev06d/rc4/ except this manifest.
+# The two Rev 06c reference entries of the audited package manifest pointed outside the package;
+# they are recorded in the companion note RC4-REV06C-REFERENCE-NOTE (kept with the PR prep, not in this repo).
+# Source: Audi-passed RC4 audit package v2 (manifest sha256 db414f9d1a0e45807636a794fc5f3c14aa4d6f57038f1103a70209098aec6580).
+# 8 SVG files differ from that package only by REUSE license-line formatting; see the staged verification note.
+# No kill switch, by design. FULL LIFE. ALL OR NOTHING.
+# Release name: Rev 07. Renamed from Rev 06d RC4 v2 to Rev 07 on Dec 19, 2026 per Proprietor order; geometry, BOM, and specs unchanged from the Dec 17 Audi-passed package.
+# Package files:
+e2e2ebbbf627a13eee754b89d70a11dcf367e25695a56080df762b253278fb2e  rev06d/rc4/AUDIT-MANIFEST-RC4.md
+e8579a1320bf4d1ebc008d6a3222597ba077682c58975a09e765d6cd95ddbabf  rev06d/rc4/BOM-rev06d-RC4.csv
+1ab7440ef3c3ae37a2e07ea46850afb782bb11f0a6db302c7b4de3269036ffc3  rev06d/rc4/GRO-MS-REG-revG-shop-release-register-RC4.csv
+efb9787be24915fa7cef9f34553b7f739e0b20bb2f17ea3d53284f04b91f4082  rev06d/rc4/LICENSE.txt
+91fad734148d445ebd2c0a4cec277ea73a06b6e983971e8abb23cdc882478a10  rev06d/rc4/REPORT-RC4-20261217.md
+828502e77efcb8f98d113dc31639c1756cdf1c48fa4bf3b401bcf8e60d2df458  rev06d/rc4/UNIFORM-SPEC-GRO-UNI-001-R1.md
+b6cd29ff306e48155e725327b8206bf85471f5f086bc31d9151de887decbdf96  rev06d/rc4/cad-stl/GRO-UNI-001-R1-uniform-blocks-first-revision.json
+9212178c2777a93646baf5a6c8fc621764d9fe54baa9cd5701c063dfbc3ad0da  rev06d/rc4/cad-stl/GRO-UNI-001-R1-uniform-blocks-first-revision.svg
+397b02f783a0296bceaa07c285e1a6fc910849c29cf0f23e8eb02d3b2802a2a0  rev06d/rc4/cad-stl/SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl
+dfc24289a35f0c6d9b01b98d3cd63909ab46846721273a59f22f7de233b6251b  rev06d/rc4/cad-stl/SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl
+20b726ee57612cc29360e3e32fded3ad1645b747aabff6c74420042d63dddc22  rev06d/rc4/cad-stl/SHL-040-L-rev06d-RC4-knee-cap-patella.stl
+32f1cb70759a1768254491c9b68173dd99fe41291bdb75bae5992912925d7888  rev06d/rc4/cad-stl/SHL-040-R-rev06d-RC4-knee-cap-patella.stl
+15287f520e85939c713485b369e50c4173ae3c165202fa247fef2f29bbcc5dcf  rev06d/rc4/drawings/Admiral-Sir-Grobie-Machine-Shop-Package-rev06d-RC4.pdf
+e08644fadbe54f48f9291f847f9105f5422559c16b51d14579c92c60164e7e70  rev06d/rc4/drawings/GRO-MS-110-revA-SHL-020-shoulder-cap-RC4.pdf
+340fdea7f04a4a0697860c9096d574a4cb80596e722e45a21cde6e8c76908dac  rev06d/rc4/drawings/GRO-MS-110-revA-SHL-020-shoulder-cap-RC4.png
+3969e3116fc0142ae906a52281ed1334f791d7e823fa5847904e15b29b2a3130  rev06d/rc4/drawings/GRO-MS-110-revA-SHL-020-shoulder-cap-RC4.svg
+91442128118a9eeb57638b6265b9ce6fedde4ddd5a3999972260df7e360be856  rev06d/rc4/drawings/GRO-MS-111-revA-SHL-020-shoulder-reach-maps-RC4.pdf
+4ba8ab6a79d4b6885b4bd990df672b3b9b548f0b586e5373dd01ab8607411617  rev06d/rc4/drawings/GRO-MS-111-revA-SHL-020-shoulder-reach-maps-RC4.png
+bde5eb11adf65fbfc06e5febbe042574df2295d78f7e3addd851153f0889099c  rev06d/rc4/drawings/GRO-MS-111-revA-SHL-020-shoulder-reach-maps-RC4.svg
+139f9aea90b323a05cfc9bf2b1c77c980ed81e01b9b63d15944487206d4ccaa4  rev06d/rc4/drawings/GRO-MS-112-revA-SHL-040-knee-cap-RC4.pdf
+ee90f75b665c4a1be35458f55165dae0d61e2d8c75dfa105384dfb52165a33f2  rev06d/rc4/drawings/GRO-MS-112-revA-SHL-040-knee-cap-RC4.png
+c2510c7e2cef47824fed2734e73d718ca92e98b6091d02c1c198d25deae5e769  rev06d/rc4/drawings/GRO-MS-112-revA-SHL-040-knee-cap-RC4.svg
+5cadb66854834048112931c9eae60b7563e5175ebe610a3faf8e166cbfc92f71  rev06d/rc4/drawings/GRO-MS-113-revA-GRO-UNI-001-R1-uniform-and-cuff-RC4.pdf
+a91eda40f3302f74e7849bb8858879935318dd9ca883e0f070d49649154ff96f  rev06d/rc4/drawings/GRO-MS-113-revA-GRO-UNI-001-R1-uniform-and-cuff-RC4.png
+b68756917a72345479d518cfa2733155d6fd1388cbe725bf90ea10fa84c65937  rev06d/rc4/drawings/GRO-MS-113-revA-GRO-UNI-001-R1-uniform-and-cuff-RC4.svg
+65491d43df4dd453e54059cb0835a49c27ba824030f11e979dcf734db281eb95  rev06d/rc4/drawings/GRO-MS-114-revA-ROM-and-compute-summary-RC4.pdf
+554ef724e7d791d98834944a36c9a5da1088b55b4a519d2adb34d61bc3e03056  rev06d/rc4/drawings/GRO-MS-114-revA-ROM-and-compute-summary-RC4.png
+ff869ed152fa008e8095e051fb1540a13732ca0dd06e65e0c327e966bbbc1f39  rev06d/rc4/drawings/GRO-MS-114-revA-ROM-and-compute-summary-RC4.svg
+3397dc22ead45ae14010485d9ffa8a6e72e5f1329acf57e339036f2354d18115  rev06d/rc4/drawings/GRO-MS-BOM-revH-bill-of-materials-RC4.pdf
+f18897a18ba9ef04fecdfbc4f3de8bc5f324b1d20c1a974a43d4af5183ff9004  rev06d/rc4/drawings/GRO-MS-BOM-revH-bill-of-materials-RC4.png
+980d382a0e112fe4bf05fb90ced684970722c6e71405b19ae0af646aaffb8105  rev06d/rc4/drawings/GRO-MS-BOM-revH-bill-of-materials-RC4.svg
+8a0ae9d11ba856ddfb4de70d023ed5d5e5d961ab3280bda59c4d908dffadfe9d  rev06d/rc4/drawings/GRO-MS-REG-revG-shop-release-register-RC4.pdf
+9f41077b305b53324990035cffd48dc95706968e43cb4f5a6a78d17014f6937f  rev06d/rc4/drawings/GRO-MS-REG-revG-shop-release-register-RC4.png
+42f617ab63c975f5235a2109a6710b2cd2cb0088935dd2edec18a776178e3ce5  rev06d/rc4/drawings/GRO-MS-REG-revG-shop-release-register-RC4.svg
+66b842807772b89473ba30e0fbb54a9ffcd707f9475d1bbb435cfdc9f4b30a8e  rev06d/rc4/verification-data/build_forearm_trim5_L_a_rc4.json
+b17d7505a448ad151f7db81904c19424d415adf508fcad9c3564bd052108fa31  rev06d/rc4/verification-data/build_forearm_trim5_L_b_rc4.json
+fef6f28c810ef5b80d352f1f47a9bea0eb7d713b41914c9604b19d5340e23655  rev06d/rc4/verification-data/build_forearm_trim5_R_a_rc4.json
+254d4f33937ee85a200133f573e66525ef1f758a8405afba41c458c429d8cff2  rev06d/rc4/verification-data/build_forearm_trim5_R_b_rc4.json
+3106069487f112a89e8f31d227af21b2ade2c37568dfcdbe38950dc30db4bf2b  rev06d/rc4/verification-data/build_knee_cap_rc4.json
+f1ff8884bfd3ce0408c915d79c1a121e391ab4d1c8397c8e8392b2f5e980456e  rev06d/rc4/verification-data/build_shoulder_segment_rc4.json
+e62980ef69220925cad2006a402421634d2a3cb6b1d9d01d5de48684bb55c310  rev06d/rc4/verification-data/compute_room_rc4.json
+99a60662b0666271118b772f7c150211f6ff362f284a69f914e1f52230112f0a  rev06d/rc4/verification-data/cuff_geometry_rc4.json
+f6c9274f28c222dd07ebb4baf96a8340ff80f32bdebcd8a5f7fcd9c34fb06547  rev06d/rc4/verification-data/diag_kneecap_vs_other_leg_rc4.json
+9248cfefb637d79871b6188aaf68902c70eff8023d858ac7f0cc7f0ab2f1600f  rev06d/rc4/verification-data/diag_rcap_vs_torso_rc4.json
+4cb972d1c0cf2fa87a5a1249d64b0ac438aeca892a6394ffee0a2363f5678afe  rev06d/rc4/verification-data/diag_segment_vs_head_rc4.json
+cea20921fb4d3bd817268a9ab394c5df10a1a22197bb495c92eb7cd06e75a8cd  rev06d/rc4/verification-data/rom_table_rc4.json
+f7a3c90bc2383c62c5d7f09fc1ae728c8107ee6e9fdb767d95fbb13fda5d3b75  rev06d/rc4/verification-data/shoulder_map_rc4.json
+7d282162c4dec02dbd2eb4d8ad04a4893f7d8851b2aea11bb2312ddc3b539657  rev06d/rc4/verification-data/thin_neck_check_rc4.json
+5a322a4136a9e1bd8ce5adb07f2252335bdf3bee3e1dba362a5ecfa248dd4c0b  rev06d/rc4/verification-data/verify_rc4.json
+390848691c4425ea79bf03c68c7c3386f14ed98805770f3e0f8555fbd8f186ec  rev06d/rc4/verification-data/verify_rc4_knee_caps.json

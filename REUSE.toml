@@ -20,6 +20,9 @@ path = [
   "rev06d/drawings/**",
   "rev06d/cad/**",
   "rev06d/work/**",
+  "rev06d/rc4/drawings/**",
+  "rev06d/rc4/cad-stl/**",
+  "rev06d/rc4/verification-data/**",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 INTENSE FINANCE, LLC"
@@ -55,6 +58,9 @@ path = [
   "rev06d/*.csv",
   "rev06d/LICENSE.txt",
   "rev06d/**/*.csv",
+  "rev06d/rc4/*.md",
+  "rev06d/rc4/*.txt",
+  "rev06d/rc4/*.csv",
   "studies/**",
 ]
 precedence = "aggregate"

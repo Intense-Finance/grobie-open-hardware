@@ -1,0 +1,91 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "gap_mm": 5.0,
+ "wall_mm": 3.0,
+ "KO_mm": 7.0,
+ "L": {
+  "knee_range_deg": [
+   -5.0,
+   145.0
+  ],
+  "thigh_poses": 61,
+  "min_thigh_clear_in_cap_voxels_mm": 7.0,
+  "pieces_cm3": [
+   41.2,
+   24.2,
+   22.9,
+   22.2,
+   1.4,
+   1.0
+  ],
+  "part": {
+   "file": "cad-rc4/SHL-040-L-rev06d-RC4-knee-cap-patella.stl",
+   "volume_cm3": 41.23,
+   "mass_PC_g": 49.5,
+   "extents": [
+    84.0,
+    99.0,
+    96.7
+   ],
+   "fits_350": true,
+   "bodies": 1,
+   "watertight": true,
+   "stl_qa_pass": true,
+   "bounds": [
+    [
+     3.3,
+     69.5,
+     485.2
+    ],
+    [
+     87.4,
+     168.6,
+     581.9
+    ]
+   ]
+  }
+ },
+ "R": {
+  "knee_range_deg": [
+   -5.0,
+   145.0
+  ],
+  "thigh_poses": 61,
+  "min_thigh_clear_in_cap_voxels_mm": 7.0,
+  "pieces_cm3": [
+   41.2,
+   24.2,
+   22.9,
+   22.2,
+   1.4,
+   1.0
+  ],
+  "part": {
+   "file": "cad-rc4/SHL-040-R-rev06d-RC4-knee-cap-patella.stl",
+   "volume_cm3": 41.24,
+   "mass_PC_g": 49.5,
+   "extents": [
+    84.0,
+    98.8,
+    96.4
+   ],
+   "fits_350": true,
+   "bodies": 1,
+   "watertight": true,
+   "stl_qa_pass": true,
+   "bounds": [
+    [
+     3.3,
+     -168.3,
+     485.2
+    ],
+    [
+     87.4,
+     -69.5,
+     581.6
+    ]
+   ]
+  }
+ }
+}

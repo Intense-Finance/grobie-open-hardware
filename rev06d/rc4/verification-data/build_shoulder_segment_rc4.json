@@ -1,0 +1,73 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "KO_mm": 7.0,
+ "gap_mm": 5.0,
+ "wall_mm": 3.0,
+ "L": {
+  "file": "cad-rc4/SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl",
+  "volume_cm3": 78.83,
+  "mass_PC_g": 94.6,
+  "extents": [
+   104.4,
+   86.3,
+   150.0
+  ],
+  "fits_350": true,
+  "bodies": 1,
+  "watertight": true,
+  "stl_qa_pass": true,
+  "bounds": [
+   [
+    -53.4,
+    150.0,
+    1433.7
+   ],
+   [
+    51.0,
+    236.3,
+    1583.6
+   ]
+  ],
+  "poses_pitch_roll_used": 1798,
+  "poses_blocked": 22,
+  "uncut_shell_cm3": 144.35,
+  "kept_pct": 54.6,
+  "islands_dropped_cm3": 0.82,
+  "carrier": "left_shoulder_roll_link (internal mount)",
+  "keepout_volume_cm3": 20947.9
+ },
+ "R": {
+  "file": "cad-rc4/SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl",
+  "volume_cm3": 79.77,
+  "mass_PC_g": 95.7,
+  "extents": [
+   104.4,
+   86.3,
+   149.9
+  ],
+  "fits_350": true,
+  "bodies": 1,
+  "watertight": true,
+  "stl_qa_pass": true,
+  "bounds": [
+   [
+    -53.4,
+    -236.3,
+    1434.0
+   ],
+   [
+    51.0,
+    -150.0,
+    1583.9
+   ]
+  ],
+  "poses_pitch_roll_used": 1812,
+  "poses_blocked": 8,
+  "uncut_shell_cm3": 144.36,
+  "kept_pct": 55.3,
+  "islands_dropped_cm3": 0.81,
+  "carrier": "right_shoulder_roll_link (internal mount)",
+  "keepout_volume_cm3": 20979.1
+ }
+}

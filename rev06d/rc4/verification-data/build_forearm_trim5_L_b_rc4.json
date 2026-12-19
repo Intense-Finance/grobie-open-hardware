@@ -1,0 +1,48 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "side": "L",
+ "code": "b",
+ "gap_mm": 5.0,
+ "wall_mm": 4.0,
+ "KO_joint_mm": 7.0,
+ "body_cut_mm": 4.0,
+ "seal_mm": 8.0,
+ "min_feature_mm": 3.0,
+ "sealed_note": "band measured from the sealed link; no interior band",
+ "base_shell_cm3": 99.2,
+ "body_poses_used": 49257,
+ "body_poses_needing_trim": 298,
+ "after_body_trim_cm3": 1.2,
+ "pair_wrs": [
+  -150.0,
+  0.0,
+  150.0
+ ],
+ "pair_sweep_for_cut": {
+  "n": 1568388,
+  "cand": 1575318,
+  "flagged": 23493,
+  "m1": {
+   "under3": 1008030,
+   "both3": 996678,
+   "cb": 11352,
+   "minclr": 0.0,
+   "worst": [
+    1638,
+    150.0,
+    16,
+    90.0,
+    3.0
+   ]
+  },
+  "runtime_s": 1675
+ },
+ "after_pair_trim_cm3": 0.3,
+ "solid_before_open_cm3": 0.3,
+ "solid_after_open_cm3": 0.0,
+ "components_cm3": [],
+ "dropped_small_cm3": 0.0,
+ "parts": [],
+ "runtime_s": 1891
+}

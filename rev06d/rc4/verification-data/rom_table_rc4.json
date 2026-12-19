@@ -1,0 +1,362 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "rows": [
+  {
+   "joint": "Shoulder (glenohumeral + girdle)",
+   "axis": "Flexion (arm forward/up)",
+   "human_deg": 180,
+   "h2_deg": 150.0,
+   "achieved_with_shell_uniform_deg": 150.0,
+   "result": "FAIL",
+   "shortfall_deg": 30.0,
+   "note": "H2 pitch negative = forward"
+  },
+  {
+   "joint": "Shoulder",
+   "axis": "Extension (arm back)",
+   "human_deg": 60,
+   "h2_deg": 105.0,
+   "achieved_with_shell_uniform_deg": 105.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Shoulder",
+   "axis": "Abduction (arm out/up)",
+   "human_deg": 180,
+   "h2_deg": 142.9,
+   "achieved_with_shell_uniform_deg": 142.9,
+   "result": "FAIL",
+   "shortfall_deg": 37.1,
+   "note": "H2 roll L positive = out"
+  },
+  {
+   "joint": "Shoulder",
+   "axis": "Adduction (across body)",
+   "human_deg": 30,
+   "h2_deg": 29.6,
+   "achieved_with_shell_uniform_deg": 29.6,
+   "result": "FAIL",
+   "shortfall_deg": 0.4,
+   "note": ""
+  },
+  {
+   "joint": "Shoulder",
+   "axis": "Internal rotation",
+   "human_deg": 70,
+   "h2_deg": 150.0,
+   "achieved_with_shell_uniform_deg": 150.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 yaw +/-150"
+  },
+  {
+   "joint": "Shoulder",
+   "axis": "External rotation",
+   "human_deg": 90,
+   "h2_deg": 150.0,
+   "achieved_with_shell_uniform_deg": 150.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Shoulder girdle (scapula)",
+   "axis": "Elevation / depression, protraction / retraction",
+   "human_deg": 40,
+   "h2_deg": 0.0,
+   "achieved_with_shell_uniform_deg": 0.0,
+   "result": "FAIL",
+   "shortfall_deg": 40.0,
+   "note": "H2 has no scapula joint; the human 180 deg flexion/abduction includes about 60 deg of scapular motion"
+  },
+  {
+   "joint": "Elbow",
+   "axis": "Flexion",
+   "human_deg": 150,
+   "h2_deg": 146.5,
+   "achieved_with_shell_uniform_deg": 146.5,
+   "result": "FAIL",
+   "shortfall_deg": 3.5,
+   "note": "H2 elbow zero = 90 deg bent; negative bends more"
+  },
+  {
+   "joint": "Elbow",
+   "axis": "Extension to straight (0)",
+   "human_deg": 0,
+   "h2_deg": 86.0,
+   "achieved_with_shell_uniform_deg": 86.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 goes past straight (hyperextension); guard by soft limit, see failure modes"
+  },
+  {
+   "joint": "Forearm",
+   "axis": "Pronation",
+   "human_deg": 80,
+   "h2_deg": 150.0,
+   "achieved_with_shell_uniform_deg": 150.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 wrist roll"
+  },
+  {
+   "joint": "Forearm",
+   "axis": "Supination",
+   "human_deg": 80,
+   "h2_deg": 150.0,
+   "achieved_with_shell_uniform_deg": 150.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Wrist",
+   "axis": "Flexion",
+   "human_deg": 80,
+   "h2_deg": 33.0,
+   "achieved_with_shell_uniform_deg": 33.0,
+   "result": "FAIL",
+   "shortfall_deg": 47.0,
+   "note": "H2 wrist pitch +/-33"
+  },
+  {
+   "joint": "Wrist",
+   "axis": "Extension",
+   "human_deg": 70,
+   "h2_deg": 33.0,
+   "achieved_with_shell_uniform_deg": 33.0,
+   "result": "FAIL",
+   "shortfall_deg": 37.0,
+   "note": ""
+  },
+  {
+   "joint": "Wrist",
+   "axis": "Radial deviation",
+   "human_deg": 20,
+   "h2_deg": 69.9,
+   "achieved_with_shell_uniform_deg": 69.9,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 wrist yaw"
+  },
+  {
+   "joint": "Wrist",
+   "axis": "Ulnar deviation",
+   "human_deg": 30,
+   "h2_deg": 69.9,
+   "achieved_with_shell_uniform_deg": 69.9,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Hip",
+   "axis": "Flexion",
+   "human_deg": 120,
+   "h2_deg": 140.5,
+   "achieved_with_shell_uniform_deg": 140.5,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 hip pitch negative = forward"
+  },
+  {
+   "joint": "Hip",
+   "axis": "Extension",
+   "human_deg": 30,
+   "h2_deg": 159.0,
+   "achieved_with_shell_uniform_deg": 159.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Hip",
+   "axis": "Abduction",
+   "human_deg": 45,
+   "h2_deg": 124.3,
+   "achieved_with_shell_uniform_deg": 124.3,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Hip",
+   "axis": "Adduction",
+   "human_deg": 30,
+   "h2_deg": 26.8,
+   "achieved_with_shell_uniform_deg": 26.8,
+   "result": "FAIL",
+   "shortfall_deg": 3.2,
+   "note": ""
+  },
+  {
+   "joint": "Hip",
+   "axis": "Internal rotation",
+   "human_deg": 45,
+   "h2_deg": 162.0,
+   "achieved_with_shell_uniform_deg": 162.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Hip",
+   "axis": "External rotation",
+   "human_deg": 45,
+   "h2_deg": 162.0,
+   "achieved_with_shell_uniform_deg": 162.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Knee",
+   "axis": "Flexion",
+   "human_deg": 135,
+   "h2_deg": 145.0,
+   "achieved_with_shell_uniform_deg": 145.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Knee",
+   "axis": "Extension to straight (0)",
+   "human_deg": 0,
+   "h2_deg": 5.0,
+   "achieved_with_shell_uniform_deg": 5.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 -5 = 5 deg past straight"
+  },
+  {
+   "joint": "Ankle",
+   "axis": "Dorsiflexion (toes up)",
+   "human_deg": 20,
+   "h2_deg": 65.0,
+   "achieved_with_shell_uniform_deg": 65.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "H2 ankle pitch negative = toes up"
+  },
+  {
+   "joint": "Ankle",
+   "axis": "Plantarflexion (toes down)",
+   "human_deg": 50,
+   "h2_deg": 35.0,
+   "achieved_with_shell_uniform_deg": 35.0,
+   "result": "FAIL",
+   "shortfall_deg": 15.0,
+   "note": ""
+  },
+  {
+   "joint": "Ankle (subtalar)",
+   "axis": "Inversion",
+   "human_deg": 35,
+   "h2_deg": 20.0,
+   "achieved_with_shell_uniform_deg": 20.0,
+   "result": "FAIL",
+   "shortfall_deg": 15.0,
+   "note": "H2 ankle roll -20..+17; best case shown"
+  },
+  {
+   "joint": "Ankle (subtalar)",
+   "axis": "Eversion",
+   "human_deg": 15,
+   "h2_deg": 17.0,
+   "achieved_with_shell_uniform_deg": 17.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": "worst case shown"
+  },
+  {
+   "joint": "Trunk (waist)",
+   "axis": "Rotation",
+   "human_deg": 45,
+   "h2_deg": 100.0,
+   "achieved_with_shell_uniform_deg": 100.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Trunk (waist)",
+   "axis": "Side bend",
+   "human_deg": 35,
+   "h2_deg": 30.0,
+   "achieved_with_shell_uniform_deg": 30.0,
+   "result": "FAIL",
+   "shortfall_deg": 5.0,
+   "note": ""
+  },
+  {
+   "joint": "Trunk (waist)",
+   "axis": "Forward flexion",
+   "human_deg": 80,
+   "h2_deg": 30.0,
+   "achieved_with_shell_uniform_deg": 30.0,
+   "result": "FAIL",
+   "shortfall_deg": 50.0,
+   "note": "H2 waist pitch positive = forward"
+  },
+  {
+   "joint": "Trunk (waist)",
+   "axis": "Extension",
+   "human_deg": 25,
+   "h2_deg": 25.0,
+   "achieved_with_shell_uniform_deg": 25.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Neck",
+   "axis": "Flexion (chin down)",
+   "human_deg": 45,
+   "h2_deg": 48.0,
+   "achieved_with_shell_uniform_deg": 48.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Neck",
+   "axis": "Extension (look up)",
+   "human_deg": 55,
+   "h2_deg": 30.0,
+   "achieved_with_shell_uniform_deg": 30.0,
+   "result": "FAIL",
+   "shortfall_deg": 25.0,
+   "note": ""
+  },
+  {
+   "joint": "Neck",
+   "axis": "Rotation",
+   "human_deg": 80,
+   "h2_deg": 100.0,
+   "achieved_with_shell_uniform_deg": 100.0,
+   "result": "PASS",
+   "shortfall_deg": 0.0,
+   "note": ""
+  },
+  {
+   "joint": "Neck",
+   "axis": "Side bend",
+   "human_deg": 45,
+   "h2_deg": 0.0,
+   "achieved_with_shell_uniform_deg": 0.0,
+   "result": "FAIL",
+   "shortfall_deg": 45.0,
+   "note": "H2 has no head roll joint"
+  }
+ ],
+ "proofs": {
+  "arm": true,
+  "leg": true,
+  "waist": true,
+  "head": true
+ }
+}
