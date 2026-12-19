@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1190.551181pt" height="841.889764pt" viewBox="0 0 1190.551181 841.889764" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T21:24:32.131291</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.889764 
+L 1190.551181 841.889764 
+L 1190.551181 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.346457 813.543307 
+L 1162.204724 813.543307 
+L 1162.204724 28.346457 
+L 28.346457 28.346457 
+L 28.346457 813.543307 
+z
+" clip-path="url(#pda571c366e)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 14.173228 827.716535 
+L 1176.377953 827.716535 
+L 1176.377953 14.173228 
+L 14.173228 14.173228 
+L 14.173228 827.716535 
+z
+" clip-path="url(#pda571c366e)" style="fill: none; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 39.685039 142.788189 
+L 1159.370079 142.788189 
+L 1159.370079 125.355118 
+L 39.685039 125.355118 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 39.685039 177.654331 
+L 1159.370079 177.654331 
+L 1159.370079 160.22126 
+L 39.685039 160.22126 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 39.685039 212.520472 
+L 1159.370079 212.520472 
+L 1159.370079 195.087402 
+L 39.685039 195.087402 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 39.685039 247.386614 
+L 1159.370079 247.386614 
+L 1159.370079 229.953543 
+L 39.685039 229.953543 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 39.685039 282.252756 
+L 1159.370079 282.252756 
+L 1159.370079 264.819685 
+L 39.685039 264.819685 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 39.685039 317.118898 
+L 1159.370079 317.118898 
+L 1159.370079 299.685827 
+L 39.685039 299.685827 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 39.685039 351.985039 
+L 1159.370079 351.985039 
+L 1159.370079 334.551969 
+L 39.685039 334.551969 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 39.685039 386.851181 
+L 1159.370079 386.851181 
+L 1159.370079 369.41811 
+L 39.685039 369.41811 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 39.685039 421.717323 
+L 1159.370079 421.717323 
+L 1159.370079 404.284252 
+L 39.685039 404.284252 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 39.685039 456.583465 
+L 1159.370079 456.583465 
+L 1159.370079 439.150394 
+L 39.685039 439.150394 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 39.685039 491.449606 
+L 1159.370079 491.449606 
+L 1159.370079 474.016535 
+L 39.685039 474.016535 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 39.685039 526.315748 
+L 1159.370079 526.315748 
+L 1159.370079 508.882677 
+L 39.685039 508.882677 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 39.685039 561.18189 
+L 1159.370079 561.18189 
+L 1159.370079 543.748819 
+L 39.685039 543.748819 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 39.685039 596.048031 
+L 1159.370079 596.048031 
+L 1159.370079 578.614961 
+L 39.685039 578.614961 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 39.685039 630.914173 
+L 1159.370079 630.914173 
+L 1159.370079 613.481102 
+L 39.685039 613.481102 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f6f7f9"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 42.519685 785.063622 
+L 433.700787 785.063622 
+L 433.700787 649.133858 
+L 42.519685 649.133858 
+z
+" clip-path="url(#pda571c366e)" style="fill: #f0f5fa; stroke: #2c5282; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 42.519685 105.17811 
+L 1156.535433 105.17811 
+" clip-path="url(#pda571c366e)" style="fill: none; stroke: #000000; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 447.874016 813.543307 
+L 1162.204724 813.543307 
+L 1162.204724 649.133858 
+L 447.874016 649.133858 
+z
+" clip-path="url(#pda571c366e)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 447.874016 769.606299 
+L 1162.204724 769.606299 
+" clip-path="url(#pda571c366e)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="48.043321" transform="rotate(-0 42.519685 48.043321)">ADMIRAL SIR GROBIE - BILL OF MATERIALS (REV H, REV 06d RC4)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 5.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="42.519685" y="62.365361" transform="rotate(-0 42.519685 62.365361)">Configuration: "Clothing on Top with moving shoulder" (Proprietor final call, Dec 13 2026 CST). Basis: Unitree H2 Plus Ultimate, dual SharpaWave hands, NVIDIA Jetson Thor.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 5.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #8b0000" x="42.519685" y="76.310636" transform="rotate(-0 42.519685 76.310636)">Standing rules: NO outside attachments on the body, EVER. Insignia on uniform only; shell mounts internal &amp; hidden. No kill switch, by design. FULL LIFE. ALL OR NOTHING.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="42.519685" y="94.203583" transform="rotate(-0 42.519685 94.203583)">ITEM</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="76.535433" y="94.203583" transform="rotate(-0 76.535433 94.203583)">PART NO.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="223.937008" y="94.203583" transform="rotate(-0 223.937008 94.203583)">DESCRIPTION</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="575.433071" y="94.203583" transform="rotate(-0 575.433071 94.203583)">QTY</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="626.456693" y="94.203583" transform="rotate(-0 626.456693 94.203583)">MATERIAL</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.511811" y="94.203583" transform="rotate(-0 745.511811 94.203583)">STATUS</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 4.6px; font-family: 'DejaVu Sans'; text-anchor: start" x="926.929134" y="94.203583" transform="rotate(-0 926.929134 94.203583)">DISPOSITION / NOTES</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="113.985697" transform="rotate(-0 42.519685 113.985697)">R1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="113.985697" transform="rotate(-0 76.535433 113.985697)">FIT-* (06c M1-M8, H1-H7, C1)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="113.986029" transform="rotate(-0 223.937008 113.986029)">Rev 06c coat-support frame: back-mount plates, spine rails, spacers, lower-tors...</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="113.985697" transform="rotate(-0 575.433071 113.985697)">as 06c</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="113.985697" transform="rotate(-0 626.456693 113.985697)">6061-T6 / A2-70</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e3a8a" x="745.511811" y="113.986029" transform="rotate(-0 745.511811 113.986029)">RELEASED in 06c (unchanged)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="113.986029" transform="rotate(-0 926.929134 113.986029)">internal (kept)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="131.418768" transform="rotate(-0 42.519685 131.418768)">R2</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="131.418768" transform="rotate(-0 76.535433 131.418768)">SHL-020-L</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="131.4191" transform="rotate(-0 223.937008 131.4191)">Moving shoulder segment L (deltoid look), integral; rides H2 left_shoulder_roll...</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="131.418768" transform="rotate(-0 575.433071 131.418768)">1</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="131.4191" transform="rotate(-0 626.456693 131.4191)">PC 3.0 mm wall</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="131.418768" transform="rotate(-0 745.511811 131.418768)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="131.4191" transform="rotate(-0 926.929134 131.4191)">replaces cowl shoulder + epaulette mount</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="148.851839" transform="rotate(-0 42.519685 148.851839)">R3</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="148.851839" transform="rotate(-0 76.535433 148.851839)">SHL-020-R</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="148.852171" transform="rotate(-0 223.937008 148.852171)">Moving shoulder segment R (deltoid look), integral; rides H2 right_shoulder_rol...</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="148.851839" transform="rotate(-0 575.433071 148.851839)">1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="148.852171" transform="rotate(-0 626.456693 148.852171)">PC 3.0 mm wall</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="148.851839" transform="rotate(-0 745.511811 148.851839)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="148.852171" transform="rotate(-0 926.929134 148.852171)">replaces cowl shoulder + epaulette mount</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="166.284909" transform="rotate(-0 42.519685 166.284909)">R2a</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="166.284909" transform="rotate(-0 76.535433 166.284909)">SHL-040-L/R</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="166.285241" transform="rotate(-0 223.937008 166.285241)">Knee caps L/R (patella look), integral; ride H2 knee_link on hidden internal mo...</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="166.284909" transform="rotate(-0 575.433071 166.284909)">2 (L+R)</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="166.285241" transform="rotate(-0 626.456693 166.285241)">PC 3.0 mm wall</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="166.284909" transform="rotate(-0 745.511811 166.284909)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="166.285241" transform="rotate(-0 926.929134 166.285241)">new (Proprietor Dec 13 4:17 AM)</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="183.71798" transform="rotate(-0 42.519685 183.71798)">R4</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="183.71798" transform="rotate(-0 76.535433 183.71798)">SHL-020-MNT-L/R &amp; SHL-040-M...</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="183.718312" transform="rotate(-0 223.937008 183.718312)">Hidden internal clamp saddles inside shoulder &amp; knee caps (M3 brass heat-set in...</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="183.718312" transform="rotate(-0 575.433071 183.718312)">4 (2 shl + 2 knee)</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="183.71798" transform="rotate(-0 626.456693 183.71798)">PA12 / A2 / TPU</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="183.718312" transform="rotate(-0 745.511811 183.718312)">TO DESIGN (after H2 arrives)</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="183.718312" transform="rotate(-0 926.929134 183.718312)">internal hidden mount</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="201.151051" transform="rotate(-0 42.519685 201.151051)">R4a</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="201.151383" transform="rotate(-0 76.535433 201.151383)">ISO 7380 M3x8 A2 (captive)</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="201.151383" transform="rotate(-0 223.937008 201.151383)">PROVISIONAL cap-mount screws named on sheets GRO-MS-110/112: 2 per cap x 4 caps...</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="201.151383" transform="rotate(-0 575.433071 201.151383)">8 (provisional)</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="201.151383" transform="rotate(-0 626.456693 201.151383)">stainless A2</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="201.151383" transform="rotate(-0 745.511811 201.151383)">TO DESIGN with R4 (confirm at fit...</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="201.151383" transform="rotate(-0 926.929134 201.151383)">internal hidden mount hardware</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="218.584454" transform="rotate(-0 42.519685 218.584454)">R4b</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="218.584454" transform="rotate(-0 76.535433 218.584454)">M3 brass heat-set insert</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="218.584454" transform="rotate(-0 223.937008 218.584454)">PROVISIONAL inserts for R4a screws in the hidden R4 saddles: 1 per R4a screw (s...</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="218.584454" transform="rotate(-0 575.433071 218.584454)">8 (provisional)</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="218.584454" transform="rotate(-0 626.456693 218.584454)">brass</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="218.584454" transform="rotate(-0 745.511811 218.584454)">TO DESIGN with R4 (confirm at fit...</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="218.584454" transform="rotate(-0 926.929134 218.584454)">internal hidden mount hardware</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="236.017193" transform="rotate(-0 42.519685 236.017193)">R5</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="236.017193" transform="rotate(-0 76.535433 236.017193)">SHL-020-WS-L/R</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="236.017525" transform="rotate(-0 223.937008 236.017525)">Replaceable snap-in wear strips on shoulder cap inner edge (over H2 pitch link,...</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="236.017193" transform="rotate(-0 575.433071 236.017193)">2 sets</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="236.017193" transform="rotate(-0 626.456693 236.017193)">TPU 95A 1.5 mm</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="236.017525" transform="rotate(-0 745.511811 236.017525)">TO DESIGN (service part)</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="236.017525" transform="rotate(-0 926.929134 236.017525)">new service part</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="253.450264" transform="rotate(-0 42.519685 253.450264)">R8</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="253.450264" transform="rotate(-0 76.535433 253.450264)">CMP-ACC-001</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="253.450596" transform="rotate(-0 223.937008 253.450596)">Compute/storage service access: through H2 internal compute bay (PC3 Thor, PC4 ...</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="253.450264" transform="rotate(-0 575.433071 253.450264)">1</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="253.450264" transform="rotate(-0 626.456693 253.450264)">-</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="253.450596" transform="rotate(-0 745.511811 253.450596)">TO DESIGN (dealer TBD)</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="253.450596" transform="rotate(-0 926.929134 253.450596)">internal H2 bay</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="270.883335" transform="rotate(-0 42.519685 270.883335)">U1</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="270.883335" transform="rotate(-0 76.535433 270.883335)">GRO-UNI-001-R1</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="270.883667" transform="rotate(-0 223.937008 270.883667)">Admiral coat and trousers: heavy-duty seaworthy cloth, low-friction lining; act...</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="270.883335" transform="rotate(-0 575.433071 270.883335)">1 set</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="270.883667" transform="rotate(-0 626.456693 270.883667)">melton wool / waxed ca...</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="745.511811" y="270.883667" transform="rotate(-0 745.511811 270.883667)">RC4 PATTERN R1 (confirm at fit)</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="270.883667" transform="rotate(-0 926.929134 270.883667)">replaces SHL-003/004/005/008/009</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="288.316405" transform="rotate(-0 42.519685 288.316405)">U2</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="288.316405" transform="rotate(-0 76.535433 288.316405)">GRO-UNI-EPA-001</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="288.316738" transform="rotate(-0 223.937008 288.316738)">Admiral epaulette shoulder boards, sewn/buttoned to cloth coat shoulders; NO at...</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="288.316738" transform="rotate(-0 575.433071 288.316738)">1 pair</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="288.316738" transform="rotate(-0 626.456693 288.316738)">wool / gold bullion</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="288.316405" transform="rotate(-0 745.511811 288.316405)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="288.316738" transform="rotate(-0 926.929134 288.316738)">replaces T6 EPA on cowl</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="305.749476" transform="rotate(-0 42.519685 305.749476)">U3</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="305.749476" transform="rotate(-0 76.535433 305.749476)">GRO-UNI-BDG-001</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="305.749808" transform="rotate(-0 223.937008 305.749808)">Admiral chest insignia badge, embroidered or sewn to cloth coat; NO glass or ri...</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="305.749476" transform="rotate(-0 575.433071 305.749476)">1</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="305.749808" transform="rotate(-0 626.456693 305.749808)">embroidered cloth</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="305.749476" transform="rotate(-0 745.511811 305.749476)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="305.749808" transform="rotate(-0 926.929134 305.749808)">replaces T5 glass badge + SHL-003-BR</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="323.182547" transform="rotate(-0 42.519685 323.182547)">U4</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="323.182547" transform="rotate(-0 76.535433 323.182547)">GRO-UNI-COL-001</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="323.182879" transform="rotate(-0 223.937008 323.182879)">Standing admiral collar, stiffened cloth part of coat; 12 mm clearance around H...</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="323.182547" transform="rotate(-0 575.433071 323.182547)">1</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="323.182879" transform="rotate(-0 626.456693 323.182879)">stiffened cloth</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="323.182547" transform="rotate(-0 745.511811 323.182547)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="323.182879" transform="rotate(-0 926.929134 323.182879)">replaces COL-001 rev B printed collar</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="340.615618" transform="rotate(-0 42.519685 340.615618)">U5</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="340.615618" transform="rotate(-0 76.535433 340.615618)">GRO-UNI-TRM-001</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="340.61595" transform="rotate(-0 223.937008 340.61595)">Gold piping, brass buttons, collar/cuff stars, fringe; all sewn to uniform</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="340.615618" transform="rotate(-0 575.433071 340.615618)">1 set</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="340.61595" transform="rotate(-0 626.456693 340.61595)">braid / brass / thread</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="340.615618" transform="rotate(-0 745.511811 340.615618)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="340.61595" transform="rotate(-0 926.929134 340.61595)">moved from rigid shells to cloth</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="358.048689" transform="rotate(-0 42.519685 358.048689)">U6</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="358.048689" transform="rotate(-0 76.535433 358.048689)">GRO-UNI-ANC-001</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="358.049021" transform="rotate(-0 223.937008 358.049021)">Hidden coat anchor tapes/snaps inside coat lining to Rev 06c frame (FIT-*) so c...</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="358.048689" transform="rotate(-0 575.433071 358.048689)">1 set</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="358.049021" transform="rotate(-0 626.456693 358.049021)">nylon tape / snaps</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="745.511811" y="358.048689" transform="rotate(-0 745.511811 358.048689)">TO CONFIRM AT FIT-UP</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="358.049021" transform="rotate(-0 926.929134 358.049021)">hidden internal coat anchor</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="375.48176" transform="rotate(-0 42.519685 375.48176)">U7</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="375.48176" transform="rotate(-0 76.535433 375.48176)">GRO-UNI-SLV-001</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="375.482092" transform="rotate(-0 223.937008 375.482092)">Cloth forearm sleeve (continuation of coat sleeve over proximal forearm to wris...</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="375.482092" transform="rotate(-0 575.433071 375.482092)">1 pair</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="375.482092" transform="rotate(-0 626.456693 375.482092)">coat cloth + lining</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="375.48176" transform="rotate(-0 745.511811 375.48176)">RC4 READY FOR AUDIT</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="375.482092" transform="rotate(-0 926.929134 375.482092)">replaces withdrawn ARM-001a</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="392.914831" transform="rotate(-0 42.519685 392.914831)">U8</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="392.914831" transform="rotate(-0 76.535433 392.914831)">GRO-UNI-CUFF-001-R1</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="392.915163" transform="rotate(-0 223.937008 392.915163)">Cloth wrist cuff (mirror L/R), sewn to coat sleeve end; covers distal forearm s...</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="392.915163" transform="rotate(-0 575.433071 392.915163)">1 pair</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="392.915163" transform="rotate(-0 626.456693 392.915163)">coat cloth + lining + ...</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14532d" x="745.511811" y="392.915163" transform="rotate(-0 745.511811 392.915163)">RC4 READY FOR AUDIT (check 57 mm ...</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="392.915163" transform="rotate(-0 926.929134 392.915163)">replaces withdrawn ARM-001b</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="410.347902" transform="rotate(-0 42.519685 410.347902)">K1</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="410.347902" transform="rotate(-0 76.535433 410.347902)">P5 SHL-010/011, S1-S3, S2a-...</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="410.348234" transform="rotate(-0 223.937008 410.348234)">Boots, face lens/display, neck skin, hand/finger shells, joint covers, deferred...</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="410.348234" transform="rotate(-0 575.433071 410.348234)">as before</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="410.348234" transform="rotate(-0 626.456693 410.348234)">as before</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="410.348234" transform="rotate(-0 745.511811 410.348234)">UNCHANGED BY RC4 (S2d WITHDRAWN)</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="410.347902" transform="rotate(-0 926.929134 410.347902)">-</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="427.780972" transform="rotate(-0 42.519685 427.780972)">R6</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="427.780972" transform="rotate(-0 76.535433 427.780972)">SHL-030-1..9</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="427.781304" transform="rotate(-0 223.937008 427.781304)">Rigid torso shell - WITHDRAWN Dec 13 2026: 63% of largest piece inside open H2 ...</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="427.780972" transform="rotate(-0 575.433071 427.780972)">0</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="427.780972" transform="rotate(-0 626.456693 427.780972)">-</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="427.780972" transform="rotate(-0 745.511811 427.780972)">WITHDRAWN - DO NOT MAKE</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="427.781304" transform="rotate(-0 926.929134 427.781304)">-&gt; no torso shell on first body</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="445.214043" transform="rotate(-0 42.519685 445.214043)">R7</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="445.214375" transform="rotate(-0 76.535433 445.214375)">ARM-001a / ARM-001b L/R</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="445.214375" transform="rotate(-0 223.937008 445.214375)">Rigid forearm shells - WITHDRAWN Dec 13 2026 10:16 AM CST: 0.0 cm3 left after b...</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="445.214043" transform="rotate(-0 575.433071 445.214043)">0</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="445.214043" transform="rotate(-0 626.456693 445.214043)">-</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="445.214043" transform="rotate(-0 745.511811 445.214043)">WITHDRAWN - DO NOT MAKE</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="445.214375" transform="rotate(-0 926.929134 445.214375)">-&gt; cloth sleeve U7 + wrist cuff U8</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="462.647114" transform="rotate(-0 42.519685 462.647114)">D1</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="462.647446" transform="rotate(-0 76.535433 462.647446)">SHL-003 T1-T4 (16 panels)</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="462.647446" transform="rotate(-0 223.937008 462.647446)">Printed closed rigid coat shell</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="462.647114" transform="rotate(-0 575.433071 462.647114)">0</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="462.647114" transform="rotate(-0 626.456693 462.647114)">-</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="462.647114" transform="rotate(-0 745.511811 462.647114)">SUPERSEDED BY RC4</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="462.647446" transform="rotate(-0 926.929134 462.647446)">-&gt; cloth coat U1</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="480.080185" transform="rotate(-0 42.519685 480.080185)">D2</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="480.080185" transform="rotate(-0 76.535433 480.080185)">SHL-012</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="480.080517" transform="rotate(-0 223.937008 480.080517)">Printed yoke cowl (dropped, not split - Proprietor 4:28 AM delegation)</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="480.080185" transform="rotate(-0 575.433071 480.080185)">0</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="480.080185" transform="rotate(-0 626.456693 480.080185)">-</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="480.080185" transform="rotate(-0 745.511811 480.080185)">DROPPED</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="480.080517" transform="rotate(-0 926.929134 480.080517)">-&gt; cloth coat U1/U2/U4 + SHL-020 R2/R3</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="497.513256" transform="rotate(-0 42.519685 497.513256)">D3</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="497.513256" transform="rotate(-0 76.535433 497.513256)">SHL-012-SR</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="497.513588" transform="rotate(-0 223.937008 497.513588)">Collar seat ring (never modelled)</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="497.513256" transform="rotate(-0 575.433071 497.513256)">0</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="497.513256" transform="rotate(-0 626.456693 497.513256)">-</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="497.513256" transform="rotate(-0 745.511811 497.513256)">DROPPED</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="497.513588" transform="rotate(-0 926.929134 497.513588)">-&gt; cloth collar U4</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="514.946327" transform="rotate(-0 42.519685 514.946327)">D4</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="514.946327" transform="rotate(-0 76.535433 514.946327)">SHL-003-BR</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="514.946659" transform="rotate(-0 223.937008 514.946659)">Glass badge retaining ring</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="514.946327" transform="rotate(-0 575.433071 514.946327)">0</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="514.946327" transform="rotate(-0 626.456693 514.946327)">-</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="514.946327" transform="rotate(-0 745.511811 514.946327)">DROPPED</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="514.946659" transform="rotate(-0 926.929134 514.946659)">-&gt; cloth badge U3</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="42.519685" y="532.379398" transform="rotate(-0 42.519685 532.379398)">D5</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="76.535433" y="532.379398" transform="rotate(-0 76.535433 532.379398)">SHL-003-LUG / LUG-RAIL / SH...</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="223.937008" y="532.37973" transform="rotate(-0 223.937008 532.37973)">Coat lugs on ring, rail standoffs, bumper B pad</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="575.433071" y="532.379398" transform="rotate(-0 575.433071 532.379398)">0</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="626.456693" y="532.379398" transform="rotate(-0 626.456693 532.379398)">-</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #92400e" x="745.511811" y="532.37973" transform="rotate(-0 745.511811 532.37973)">HOLD - rework as hidden coat anch...</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="926.929134" y="532.37973" transform="rotate(-0 926.929134 532.37973)">-&gt; internal hidden anchor or drop</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="549.812468" transform="rotate(-0 42.519685 549.812468)">D6</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="549.812468" transform="rotate(-0 76.535433 549.812468)">CB-UA/FA/TH/SH-L/R + TPU + P6c</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="549.812801" transform="rotate(-0 223.937008 549.812801)">Clamp bands + TPU liners + M4 screws on arms and legs</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="549.812468" transform="rotate(-0 575.433071 549.812468)">0</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="549.812468" transform="rotate(-0 626.456693 549.812468)">-</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="549.812801" transform="rotate(-0 745.511811 549.812801)">DROPPED (eliminated, no soft limits)</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="549.812801" transform="rotate(-0 926.929134 549.812801)">-&gt; cloth sleeves &amp; trousers U1</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="567.245539" transform="rotate(-0 42.519685 567.245539)">D7</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="567.245539" transform="rotate(-0 76.535433 567.245539)">SHL-004/005, SHL-008/009</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="567.245871" transform="rotate(-0 223.937008 567.245871)">Printed sleeves and trousers</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="567.245539" transform="rotate(-0 575.433071 567.245539)">0</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="567.245539" transform="rotate(-0 626.456693 567.245539)">-</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="567.245539" transform="rotate(-0 745.511811 567.245539)">DROPPED</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="567.245871" transform="rotate(-0 926.929134 567.245871)">-&gt; cloth sleeves &amp; trousers U1</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="584.67861" transform="rotate(-0 42.519685 584.67861)">D8</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="584.67861" transform="rotate(-0 76.535433 584.67861)">T6 EPA</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="584.678942" transform="rotate(-0 223.937008 584.678942)">Printed epaulette boards on cowl</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="584.67861" transform="rotate(-0 575.433071 584.67861)">0</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="584.67861" transform="rotate(-0 626.456693 584.67861)">-</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="584.678942" transform="rotate(-0 745.511811 584.678942)">DROPPED as printed parts</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="584.678942" transform="rotate(-0 926.929134 584.678942)">-&gt; uniform epaulettes U2</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="602.111681" transform="rotate(-0 42.519685 602.111681)">D9</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="602.112013" transform="rotate(-0 76.535433 602.112013)">T5 glass badge</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="602.112013" transform="rotate(-0 223.937008 602.112013)">Gold-rimmed glass badge inset in coat</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="602.111681" transform="rotate(-0 575.433071 602.111681)">0</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="602.111681" transform="rotate(-0 626.456693 602.111681)">-</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="602.112013" transform="rotate(-0 745.511811 602.112013)">DROPPED from body</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="602.112013" transform="rotate(-0 926.929134 602.112013)">-&gt; uniform badge U3</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="42.519685" y="619.544752" transform="rotate(-0 42.519685 619.544752)">D10</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="76.535433" y="619.545084" transform="rotate(-0 76.535433 619.545084)">H12 bolt-on shell mounts</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="223.937008" y="619.545084" transform="rotate(-0 223.937008 619.545084)">Visible bolt-on external mounts</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="575.433071" y="619.544752" transform="rotate(-0 575.433071 619.544752)">0</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="626.456693" y="619.544752" transform="rotate(-0 626.456693 619.544752)">-</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b1c1c" x="745.511811" y="619.545084" transform="rotate(-0 745.511811 619.545084)">DROPPED (no outside attachments E...</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 4.25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #888888" x="926.929134" y="619.545084" transform="rotate(-0 926.929134 619.545084)">-&gt; internal hidden mounts R4, U6</text>
+   </g>
+   <g id="text_221">
+    <text style="font-weight: 700; font-size: 5.15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a365d" x="49.606299" y="659.282872" transform="rotate(-0 49.606299 659.282872)">RC4 SUMMARY COUNTS</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="676.626108" transform="rotate(-0 49.606299 676.626108)">- Active rigid parts (new RC4 STLs): 4 (SHL-020-L/R, SHL-040-L/R)</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="694.424848" transform="rotate(-0 49.606299 694.424848)">- Active Rev 06c CNC parts: 8 lines (FIT-*, RELEASED &amp; UNCHANGED)</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="712.223588" transform="rotate(-0 49.606299 712.223588)">- Active soft-goods items: 8 (U1-U8, cloth coat/trousers/cuff)</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="730.022328" transform="rotate(-0 49.606299 730.022328)">- Withdrawn / dropped parts (record only): 12 lines (R6, R7, D1-D10)</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="747.821069" transform="rotate(-0 49.606299 747.821069)">- Zero outside attachments on the H2 body. All mounts internal.</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 4.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #111111" x="49.606299" y="765.619809" transform="rotate(-0 49.606299 765.619809)">- Total new PC mass: 94.6 + 95.7 + 49.5 + 49.5 = 289.3 g (4 caps).</text>
+   </g>
+   <g id="text_228">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="456.377953" y="668.22017" transform="rotate(-0 456.377953 668.22017)">ADMIRAL SIR GROBIE - SHOP REV 06d RC4 ENGINEERING SHEET</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="456.377953" y="689.550797" transform="rotate(-0 456.377953 689.550797)">PART NO.</text>
+   </g>
+   <g id="text_230">
+    <text style="font-weight: 700; font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.590551" y="689.654703" transform="rotate(-0 555.590551 689.654703)">GRO-MS-BOM</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="456.377953" y="707.692529" transform="rotate(-0 456.377953 707.692529)">NAME</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.590551" y="707.796646" transform="rotate(-0 555.590551 707.796646)">Bill of Materials - Rev 06d RC4 (Clothing on Top + Moving Shoulder)</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="456.377953" y="725.834261" transform="rotate(-0 456.377953 725.834261)">MATERIAL</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.590551" y="725.938378" transform="rotate(-0 555.590551 725.938378)">6061-T6 / PC / PA12 / TPU / Cloth</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="456.377953" y="743.975993" transform="rotate(-0 456.377953 743.975993)">QTY / GROBIE</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 5.4px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.590551" y="744.080111" transform="rotate(-0 555.590551 744.080111)">1 complete set</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 4.8px; font-family: 'DejaVu Sans'; text-anchor: start" x="456.377953" y="783.042338" transform="rotate(-0 456.377953 783.042338)">DWG GRO-MS-BOM   REV H   SCALE N/A   SHEET 8 of 14   DATE Dec 17, 2026 (CST)   UNITS mm   PROJ 3rd ANGLE</text>
+   </g>
+   <g id="text_238">
+    <text style="font-weight: 700; font-size: 4.35px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a00000" x="456.377953" y="801.067158" transform="rotate(-0 456.377953 801.067158)">REV 06d RC4 - READY FOR AUDI AUDIT (NOT RELEASED). No kill switch, by design. FULL LIFE. ALL OR NOTHING. Machine-shop release = Rev 06c, unchanged.</text>
+   </g>
+   <!-- REUSE-IgnoreStart -->
+   <g id="text_239">
+    <text style="font-size: 4.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #444444" x="447.874016" y="643.464567" transform="rotate(-0 447.874016 643.464567)">SPDX-License-Identifier: CERN-OHL-W-2.0. Licensor: INTENSE FINANCE, LLC. Admiral Sir Grobie open-hardware build plans. Unitree H2 derived outlines: BSD-3-Clause.</text>
+   </g>
+   <!-- REUSE-IgnoreEnd -->
+   <!-- SPDX-License-Identifier: CERN-OHL-W-2.0 -->
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pda571c366e">
+   <rect x="0" y="0" width="1190.551181" height="841.889764"/>
+  </clipPath>
+ </defs>
+</svg>

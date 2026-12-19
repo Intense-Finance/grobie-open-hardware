@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: CC0-1.0
+# Licensor: INTENSE FINANCE, LLC
+# Admiral Sir Grobie Rev 07 Bill of Materials (Clothing on Top with moving shoulder) - Ready for Audi Audit, Dec 17 2026 CST
+# Standing basis: Unitree H2 Plus Ultimate, dual SharpaWave hands, NVIDIA Jetson Thor. No kill switch, by design. FULL LIFE. ALL OR NOTHING.
+# Release name: Rev 07. Renamed from Rev 06d RC4 v2 to Rev 07 on Dec 19, 2026 per Proprietor order; geometry, BOM, and specs unchanged from the Dec 17 Audi-passed package.
+item,part_no,description,qty,material,process,files,status,disposition
+R1,"FIT-* (06c M1-M8, H1-H7, C1)","Rev 06c coat-support frame: back-mount plates, spine rails, spacers, lower-torso ring, splice plates + fasteners. Unchanged; hidden internal coat anchor",as 06c,6061-T6 / A2-70,as 06c,Rev 06c package (unchanged),RELEASED in 06c (unchanged),internal (kept)
+R2,SHL-020-L,"Moving shoulder segment L (deltoid look), integral; rides H2 left_shoulder_roll_link on hidden internal mount; 78.83 cm3, 94.6 g",1,PC 3.0 mm wall,print / machine (TBD),cad-stl/SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl,RC4 READY FOR AUDIT,replaces cowl shoulder + epaulette mount
+R3,SHL-020-R,"Moving shoulder segment R (deltoid look), integral; rides H2 right_shoulder_roll_link on hidden internal mount; 79.77 cm3, 95.7 g",1,PC 3.0 mm wall,print / machine (TBD),cad-stl/SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl,RC4 READY FOR AUDIT,replaces cowl shoulder + epaulette mount
+R2a,SHL-040-L/R,"Knee caps L/R (patella look), integral; ride H2 knee_link on hidden internal mount; cut for -5..145 deg + 7 mm; 41.23/41.24 cm3, 49.5 g ea",2 (L+R),PC 3.0 mm wall,print / machine (TBD),"cad-stl/SHL-040-{L,R}-rev06d-RC4-knee-cap-patella.stl",RC4 READY FOR AUDIT,new (Proprietor Dec 13 4:17 AM)
+R4,SHL-020-MNT-L/R & SHL-040-MNT-L/R,"Hidden internal clamp saddles inside shoulder & knee caps (M3 brass heat-set inserts + captive ISO 7380 M3x8 A2 screws, TPU pad)",4 (2 shl + 2 knee),PA12 / A2 / TPU,print + buy,none (dealer warranty TBD),TO DESIGN (after H2 arrives),internal hidden mount
+R4a,ISO 7380 M3x8 A2 (captive),"PROVISIONAL cap-mount screws named on sheets GRO-MS-110/112: 2 per cap x 4 caps (SHL-020 L/R, SHL-040 L/R); part of mount R4",8 (provisional),stainless A2,buy,none,TO DESIGN with R4 (confirm at fit-up),internal hidden mount hardware
+R4b,M3 brass heat-set insert,PROVISIONAL inserts for R4a screws in the hidden R4 saddles: 1 per R4a screw (sheets GRO-MS-110/112),8 (provisional),brass,buy,none,TO DESIGN with R4 (confirm at fit-up),internal hidden mount hardware
+R5,SHL-020-WS-L/R,"Replaceable snap-in wear strips on shoulder cap inner edge (over H2 pitch link, 6.5 mm clear) and outer top (under coat lining)",2 sets,TPU 95A 1.5 mm,print,none,TO DESIGN (service part),new service part
+R8,CMP-ACC-001,"Compute/storage service access: through H2 internal compute bay (PC3 Thor, PC4 TBD) via unbuttoned coat front; no torso shell, no outside attach",1,-,-,none,TO DESIGN (dealer TBD),internal H2 bay
+U1,GRO-UNI-001-R1,"Admiral coat and trousers: heavy-duty seaworthy cloth, low-friction lining; action-back pleats, underarm/crotch stretch gussets, vents, knee/elbow ease",1 set,melton wool / waxed canvas / marine tech,cut & sew,cad-stl/GRO-UNI-001-R1-uniform-blocks-first-revision.svg,RC4 PATTERN R1 (confirm at fit),replaces SHL-003/004/005/008/009
+U2,GRO-UNI-EPA-001,"Admiral epaulette shoulder boards, sewn/buttoned to cloth coat shoulders; NO attachment to body",1 pair,wool / gold bullion,sewn / bought,on GRO-UNI-001-R1,RC4 READY FOR AUDIT,replaces T6 EPA on cowl
+U3,GRO-UNI-BDG-001,"Admiral chest insignia badge, embroidered or sewn to cloth coat; NO glass or rigid ring on body",1,embroidered cloth,sewn,on GRO-UNI-001-R1,RC4 READY FOR AUDIT,replaces T5 glass badge + SHL-003-BR
+U4,GRO-UNI-COL-001,"Standing admiral collar, stiffened cloth part of coat; 12 mm clearance around H2 neck; no head soft limits",1,stiffened cloth,sewn,on GRO-UNI-001-R1,RC4 READY FOR AUDIT,replaces COL-001 rev B printed collar
+U5,GRO-UNI-TRM-001,"Gold piping, brass buttons, collar/cuff stars, fringe; all sewn to uniform",1 set,braid / brass / thread,sewn,on GRO-UNI-001-R1,RC4 READY FOR AUDIT,moved from rigid shells to cloth
+U6,GRO-UNI-ANC-001,Hidden coat anchor tapes/snaps inside coat lining to Rev 06c frame (FIT-*) so coat stays seated during motion,1 set,nylon tape / snaps,sewn,on GRO-UNI-001-R1,TO CONFIRM AT FIT-UP,hidden internal coat anchor
+U7,GRO-UNI-SLV-001,"Cloth forearm sleeve (continuation of coat sleeve over proximal forearm to wrist cuff); no rigid parts, no body fixings",1 pair,coat cloth + lining,cut & sew,on GRO-UNI-001-R1,RC4 READY FOR AUDIT,replaces withdrawn ARM-001a
+U8,GRO-UNI-CUFF-001-R1,"Cloth wrist cuff (mirror L/R), sewn to coat sleeve end; covers distal forearm s 40-105 mm; 360 mm inner circ, 405x94 mm cut, 25 mm snap-tape overlap",1 pair,coat cloth + lining + snap tape,cut & sew,drawings/GRO-MS-113-revA-GRO-UNI-001-R1-uniform-and-cuff-RC4.pdf,RC4 READY FOR AUDIT (check 57 mm ease at fit),replaces withdrawn ARM-001b
+K1,"P5 SHL-010/011, S1-S3, S2a-c/e, P8","Boots, face lens/display, neck skin, hand/finger shells, joint covers, deferred CORE-001 (S2d forearm shells WITHDRAWN -> U7/U8)",as before,as before,as before,as before,UNCHANGED BY RC4 (S2d WITHDRAWN),-
+R6,SHL-030-1..9,Rigid torso shell - WITHDRAWN Dec 13 2026: 63% of largest piece inside open H2 torso mesh; outside pieces weak lace; skin is designed later,0,-,-,cad-rc4/SHL-030-*.stl (record only),WITHDRAWN - DO NOT MAKE,-> no torso shell on first body
+R7,ARM-001a / ARM-001b L/R,Rigid forearm shells - WITHDRAWN Dec 13 2026 10:16 AM CST: 0.0 cm3 left after body + full other-arm pair sweep trim,0,-,-,work/rc4/superseded-parts/pass4-20261213/ (record only),WITHDRAWN - DO NOT MAKE,-> cloth sleeve U7 + wrist cuff U8
+D1,SHL-003 T1-T4 (16 panels),Printed closed rigid coat shell,0,-,-,rev06d/cad-rc (record only),SUPERSEDED BY RC4,-> cloth coat U1
+D2,SHL-012,"Printed yoke cowl (dropped, not split - Proprietor 4:28 AM delegation)",0,-,-,rev06d/cad-rc (record only),DROPPED,-> cloth coat U1/U2/U4 + SHL-020 R2/R3
+D3,SHL-012-SR,Collar seat ring (never modelled),0,-,-,-,DROPPED,-> cloth collar U4
+D4,SHL-003-BR,Glass badge retaining ring,0,-,-,-,DROPPED,-> cloth badge U3
+D5,SHL-003-LUG / LUG-RAIL / SHL-014-BPR-B,"Coat lugs on ring, rail standoffs, bumper B pad",0,-,-,print-parts (record only),"HOLD - rework as hidden coat anchors at fit-up, or drop",-> internal hidden anchor or drop
+D6,CB-UA/FA/TH/SH-L/R + TPU + P6c,Clamp bands + TPU liners + M4 screws on arms and legs,0,-,-,rev06d/cad-rc (record only),"DROPPED (eliminated, no soft limits)",-> cloth sleeves & trousers U1
+D7,"SHL-004/005, SHL-008/009",Printed sleeves and trousers,0,-,-,cad/work/parts_rev01 (record only),DROPPED,-> cloth sleeves & trousers U1
+D8,T6 EPA,Printed epaulette boards on cowl,0,-,-,cad/current-figure (record only),DROPPED as printed parts,-> uniform epaulettes U2
+D9,T5 glass badge,Gold-rimmed glass badge inset in coat,0,-,-,-,DROPPED from body,-> uniform badge U3
+D10,H12 bolt-on shell mounts,Visible bolt-on external mounts,0,-,-,-,DROPPED (no outside attachments EVER),"-> internal hidden mounts R4, U6"

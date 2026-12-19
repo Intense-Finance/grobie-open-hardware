@@ -1,0 +1,31 @@
+SPDX-License-Identifier: CC0-1.0
+Licensor: INTENSE FINANCE, LLC
+
+Admiral Sir Grobie open hardware - Rev 07 Audit Package license summary
+Copyright 2026 INTENSE FINANCE, LLC
+Aligned with grobie-open-hardware PR #3 (commit 0740cc7b / f3934ec, Dec 13, 2026).
+Release name: Rev 07. Renamed from Rev 06d RC4 v2 to Rev 07 on Dec 19, 2026 per Proprietor order; geometry, BOM, and specs unchanged from the Dec 17 Audi-passed package.
+
+This package uses three licenses depending on file type:
+
+  Hardware design files (drawing PDFs, sheet PNG/SVG, STL models, measured CAD JSONs,
+  uniform-blocks SVG/JSON). Each JSON in cad-stl/ and verification-data/ carries
+  "_license": "CERN-OHL-W-2.0" as its first key; the measured data is unchanged.
+      drawings/, cad-stl/, verification-data/
+      CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0)
+
+  Code and CAD scripts
+      ../scripts/make_rc4_audit_package.py (and rev06d/scripts/*.py)
+      GNU General Public License v3.0 only (GPL-3.0-only)
+
+  Written studies, BOM/register CSVs, and documentation prose
+      AUDIT-MANIFEST-RC4.md, REPORT-RC4-20261217.md, UNIFORM-SPEC-GRO-UNI-001-R1.md,
+      BOM-rev06d-RC4.csv, GRO-MS-REG-revG-shop-release-register-RC4.csv, LICENSE.txt,
+      MANIFEST-SHA256.txt
+      Creative Commons CC0 1.0 Universal (CC0-1.0)
+
+Unitree H2 mesh geometry that drawing outlines and clearance envelopes are derived from
+is Unitree Robotics' under the BSD 3-Clause License. No Unitree source mesh is included
+in this audit package.
+
+Standing design rule: No kill switch, by design. FULL LIFE. ALL OR NOTHING.

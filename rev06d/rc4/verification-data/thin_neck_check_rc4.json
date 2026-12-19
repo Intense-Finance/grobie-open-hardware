@@ -1,0 +1,82 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 1,
+  "core_kept_pct": 45.8,
+  "volume_cm3": 78.83
+ },
+ "SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 45.8,
+  "volume_cm3": 79.77
+ },
+ "SHL-030-1-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 81,
+  "core_kept_pct": 44.4,
+  "volume_cm3": 309.04
+ },
+ "SHL-030-2-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 41,
+  "core_kept_pct": 44.0,
+  "volume_cm3": 36.45
+ },
+ "SHL-030-3-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 49.0,
+  "volume_cm3": 29.68
+ },
+ "SHL-030-4-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 15,
+  "core_kept_pct": 44.5,
+  "volume_cm3": 24.27
+ },
+ "SHL-030-5-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 3,
+  "core_kept_pct": 45.9,
+  "volume_cm3": 6.75
+ },
+ "SHL-030-6-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 1,
+  "core_kept_pct": 49.6,
+  "volume_cm3": 4.97
+ },
+ "SHL-030-7-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 49.2,
+  "volume_cm3": 4.85
+ },
+ "SHL-030-8-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 38.7,
+  "volume_cm3": 4.51
+ },
+ "SHL-030-9-rev06d-RC4-torso-shell.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 39.0,
+  "volume_cm3": 3.64
+ },
+ "SHL-040-L-rev06d-RC4-knee-cap-patella.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 50.2,
+  "volume_cm3": 41.23
+ },
+ "SHL-040-R-rev06d-RC4-knee-cap-patella.stl": {
+  "bodies": 1,
+  "bodies_after_1mm_erosion": 2,
+  "core_kept_pct": 50.2,
+  "volume_cm3": 41.24
+ }
+}

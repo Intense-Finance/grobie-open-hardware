@@ -1,0 +1,421 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "rule_mm": 3.0,
+ "finesse_target_mm": 7.0,
+ "date": "Dec 13, 2026 (CST)",
+ "arm_L_natural": {
+  "poses": 1188,
+  "blocked_skipped": 18,
+  "A_segment_vs_H2_torso_head": {
+   "n": 1170,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_torso_shell": {
+   "n": 1170,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_head_full_sweep": {
+   "n": 1170,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_own_arm": {
+   "n": 1170,
+   "min_mm": 6.64,
+   "under_3": 0,
+   "under_7": 1170,
+   "p05_mm": 6.6
+  },
+  "B_arm_vs_torso_shell": {
+   "n": 1170,
+   "min_mm": 6.68,
+   "under_3": 0,
+   "under_7": 1170,
+   "p05_mm": 6.7
+  },
+  "E_forearm_hand_vs_H2_torso_head": {
+   "n": 1170,
+   "min_mm": 0.09,
+   "under_3": 13,
+   "under_7": 20,
+   "p05_mm": 12.0
+  },
+  "worst_pose_deg": {
+   "seg_vs_torso_head": [
+    12.0,
+    [
+     -90.0,
+     -10.0,
+     -45.0,
+     0.0
+    ]
+   ],
+   "seg_vs_torso_shell": [
+    12.0,
+    [
+     -90.0,
+     -10.0,
+     -45.0,
+     0.0
+    ]
+   ],
+   "arm_vs_torso_shell": [
+    6.68,
+    [
+     -30.0,
+     60.0,
+     45.0,
+     120.0
+    ]
+   ]
+  }
+ },
+ "arm_L_full_limits": {
+  "poses": 2808,
+  "blocked_skipped": 192,
+  "A_segment_vs_H2_torso_head": {
+   "n": 2616,
+   "min_mm": 6.76,
+   "under_3": 0,
+   "under_7": 50,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_torso_shell": {
+   "n": 2616,
+   "min_mm": 6.89,
+   "under_3": 0,
+   "under_7": 12,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_head_full_sweep": {
+   "n": 2616,
+   "min_mm": 0.06,
+   "under_3": 118,
+   "under_7": 142,
+   "p05_mm": 5.1
+  },
+  "A_segment_vs_own_arm": {
+   "n": 2616,
+   "min_mm": 6.46,
+   "under_3": 0,
+   "under_7": 2616,
+   "p05_mm": 6.5
+  },
+  "B_arm_vs_torso_shell": {
+   "n": 2616,
+   "min_mm": 5.78,
+   "under_3": 0,
+   "under_7": 2616,
+   "p05_mm": 6.5
+  },
+  "E_forearm_hand_vs_H2_torso_head": {
+   "n": 2616,
+   "min_mm": 0.03,
+   "under_3": 169,
+   "under_7": 193,
+   "p05_mm": 0.3
+  },
+  "worst_pose_deg": {
+   "seg_vs_torso_head": [
+    6.76,
+    [
+     60.0,
+     -30.0,
+     150.0,
+     86.0
+    ]
+   ],
+   "seg_vs_torso_shell": [
+    6.89,
+    [
+     100.0,
+     -30.0,
+     -150.0,
+     -56.0
+    ]
+   ],
+   "arm_vs_torso_shell": [
+    5.78,
+    [
+     -130.0,
+     -30.0,
+     -150.0,
+     -56.0
+    ]
+   ]
+  }
+ },
+ "leg_L_natural": {
+  "poses": 540,
+  "C_leg_vs_torso_shell": {
+   "n": 540,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "E_shin_foot_vs_other_leg_pelvis": {
+   "n": 540,
+   "min_mm": 0.06,
+   "under_3": 24,
+   "under_7": 24,
+   "p05_mm": 10.9
+  }
+ },
+ "leg_L_full_limits": {
+  "poses": 1296,
+  "C_leg_vs_torso_shell": {
+   "n": 1296,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "E_shin_foot_vs_other_leg_pelvis": {
+   "n": 1296,
+   "min_mm": 0.07,
+   "under_3": 56,
+   "under_7": 59,
+   "p05_mm": 16.8
+  }
+ },
+ "arm_R_natural": {
+  "poses": 1188,
+  "blocked_skipped": 19,
+  "A_segment_vs_H2_torso_head": {
+   "n": 1169,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_torso_shell": {
+   "n": 1169,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_head_full_sweep": {
+   "n": 1169,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_own_arm": {
+   "n": 1169,
+   "min_mm": 6.61,
+   "under_3": 0,
+   "under_7": 1169,
+   "p05_mm": 6.6
+  },
+  "B_arm_vs_torso_shell": {
+   "n": 1169,
+   "min_mm": 6.67,
+   "under_3": 0,
+   "under_7": 1169,
+   "p05_mm": 6.7
+  },
+  "E_forearm_hand_vs_H2_torso_head": {
+   "n": 1169,
+   "min_mm": 0.05,
+   "under_3": 12,
+   "under_7": 19,
+   "p05_mm": 12.0
+  },
+  "worst_pose_deg": {
+   "seg_vs_torso_head": [
+    12.0,
+    [
+     -90.0,
+     10.0,
+     -45.0,
+     0.0
+    ]
+   ],
+   "seg_vs_torso_shell": [
+    12.0,
+    [
+     -90.0,
+     10.0,
+     -45.0,
+     0.0
+    ]
+   ],
+   "arm_vs_torso_shell": [
+    6.67,
+    [
+     0.0,
+     -60.0,
+     45.0,
+     120.0
+    ]
+   ]
+  }
+ },
+ "arm_R_full_limits": {
+  "poses": 2808,
+  "blocked_skipped": 192,
+  "A_segment_vs_H2_torso_head": {
+   "n": 2616,
+   "min_mm": 2.25,
+   "under_3": 19,
+   "under_7": 83,
+   "p05_mm": 11.8
+  },
+  "A_segment_vs_torso_shell": {
+   "n": 2616,
+   "min_mm": 6.38,
+   "under_3": 0,
+   "under_7": 12,
+   "p05_mm": 12.0
+  },
+  "A_segment_vs_head_full_sweep": {
+   "n": 2616,
+   "min_mm": 0.06,
+   "under_3": 142,
+   "under_7": 142,
+   "p05_mm": 2.9
+  },
+  "A_segment_vs_own_arm": {
+   "n": 2616,
+   "min_mm": 6.46,
+   "under_3": 0,
+   "under_7": 2616,
+   "p05_mm": 6.5
+  },
+  "B_arm_vs_torso_shell": {
+   "n": 2616,
+   "min_mm": 5.93,
+   "under_3": 0,
+   "under_7": 2616,
+   "p05_mm": 6.5
+  },
+  "E_forearm_hand_vs_H2_torso_head": {
+   "n": 2616,
+   "min_mm": 0.03,
+   "under_3": 169,
+   "under_7": 193,
+   "p05_mm": 0.3
+  },
+  "worst_pose_deg": {
+   "seg_vs_torso_head": [
+    2.25,
+    [
+     50.0,
+     30.0,
+     -150.0,
+     -56.0
+    ]
+   ],
+   "seg_vs_torso_shell": [
+    6.38,
+    [
+     100.0,
+     30.0,
+     150.0,
+     176.0
+    ]
+   ],
+   "arm_vs_torso_shell": [
+    5.93,
+    [
+     -130.0,
+     30.0,
+     150.0,
+     -56.0
+    ]
+   ]
+  }
+ },
+ "leg_R_natural": {
+  "poses": 540,
+  "C_leg_vs_torso_shell": {
+   "n": 540,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "E_shin_foot_vs_other_leg_pelvis": {
+   "n": 540,
+   "min_mm": 0.13,
+   "under_3": 24,
+   "under_7": 24,
+   "p05_mm": 11.0
+  }
+ },
+ "leg_R_full_limits": {
+  "poses": 1296,
+  "C_leg_vs_torso_shell": {
+   "n": 1296,
+   "min_mm": 12.0,
+   "under_3": 0,
+   "under_7": 0,
+   "p05_mm": 12.0
+  },
+  "E_shin_foot_vs_other_leg_pelvis": {
+   "n": 1296,
+   "min_mm": 0.03,
+   "under_3": 56,
+   "under_7": 59,
+   "p05_mm": 16.8
+  }
+ },
+ "G_waist_pelvis_hips_vs_torso_shell": {
+  "n": 462,
+  "min_mm": 12.0,
+  "under_3": 0,
+  "under_7": 0,
+  "p05_mm": 12.0
+ },
+ "G_head_full_sweep_vs_torso_shell": {
+  "n": 1,
+  "min_mm": 6.31,
+  "under_3": 0,
+  "under_7": 1,
+  "p05_mm": 6.3
+ },
+ "H_06c_frame_vs_torso_shell_mm": 4.75,
+ "H_H2_torso_vs_torso_shell_mm": 4.29,
+ "F_stl_qa": {
+  "ARM-001a1-L-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a1-R-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a2-L-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a2-R-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a3-L-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a3-R-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a4-L-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001a4-R-rev06d-RC4-forearm-shell-proximal.stl": true,
+  "ARM-001b1-L-rev06d-RC4-forearm-shell-distal.stl": true,
+  "ARM-001b1-R-rev06d-RC4-forearm-shell-distal.stl": true,
+  "ARM-001b2-L-rev06d-RC4-forearm-shell-distal.stl": true,
+  "ARM-001b2-R-rev06d-RC4-forearm-shell-distal.stl": true,
+  "ARM-001b3-L-rev06d-RC4-forearm-shell-distal.stl": true,
+  "ARM-001b3-R-rev06d-RC4-forearm-shell-distal.stl": true,
+  "SHL-020-L-rev06d-RC4-shoulder-segment-deltoid.stl": true,
+  "SHL-020-R-rev06d-RC4-shoulder-segment-deltoid.stl": true,
+  "SHL-030-1-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-2-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-3-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-4-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-5-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-6-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-7-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-8-rev06d-RC4-torso-shell.stl": true,
+  "SHL-030-9-rev06d-RC4-torso-shell.stl": true,
+  "SHL-040-L-rev06d-RC4-knee-cap-patella.stl": true,
+  "SHL-040-R-rev06d-RC4-knee-cap-patella.stl": true
+ },
+ "runtime_s": 651
+}

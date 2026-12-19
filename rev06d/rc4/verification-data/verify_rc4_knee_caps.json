@@ -1,0 +1,88 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "L_natural": {
+  "poses": 540,
+  "cap_vs_own_thigh": {
+   "n": 540,
+   "min_mm": 7.14,
+   "under_3": 0,
+   "under_7": 0
+  },
+  "cap_vs_other_leg_pelvis_other_cap": {
+   "n": 540,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  },
+  "cap_vs_torso_shell": {
+   "n": 540,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  }
+ },
+ "L_full_limits": {
+  "poses": 1296,
+  "cap_vs_own_thigh": {
+   "n": 1296,
+   "min_mm": 6.23,
+   "under_3": 0,
+   "under_7": 432
+  },
+  "cap_vs_other_leg_pelvis_other_cap": {
+   "n": 1296,
+   "min_mm": 0.05,
+   "under_3": 17,
+   "under_7": 17
+  },
+  "cap_vs_torso_shell": {
+   "n": 1296,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  }
+ },
+ "R_natural": {
+  "poses": 540,
+  "cap_vs_own_thigh": {
+   "n": 540,
+   "min_mm": 7.14,
+   "under_3": 0,
+   "under_7": 0
+  },
+  "cap_vs_other_leg_pelvis_other_cap": {
+   "n": 540,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  },
+  "cap_vs_torso_shell": {
+   "n": 540,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  }
+ },
+ "R_full_limits": {
+  "poses": 1296,
+  "cap_vs_own_thigh": {
+   "n": 1296,
+   "min_mm": 6.11,
+   "under_3": 0,
+   "under_7": 432
+  },
+  "cap_vs_other_leg_pelvis_other_cap": {
+   "n": 1296,
+   "min_mm": 0.02,
+   "under_3": 17,
+   "under_7": 17
+  },
+  "cap_vs_torso_shell": {
+   "n": 1296,
+   "min_mm": 30.0,
+   "under_3": 0,
+   "under_7": 0
+  }
+ }
+}

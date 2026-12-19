@@ -1,0 +1,174 @@
+{
+ "_license": "CERN-OHL-W-2.0",
+ "_licensor": "INTENSE FINANCE, LLC",
+ "L": {
+  "n_cap_under7": 142,
+  "n_cap_under3": 118,
+  "of_which_bare_arm_also_under3": 118,
+  "head_pitch_range_needed_deg": [
+   18.0,
+   48.0
+  ],
+  "head_yaw_range_needed_deg": [
+   50.0,
+   90.0
+  ],
+  "worst": [
+   {
+    "arm_deg": [
+     -130.0,
+     -8.0,
+     -150.0,
+     -56.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     90.0,
+     48.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.08
+   },
+   {
+    "arm_deg": [
+     -130.0,
+     -8.0,
+     -150.0,
+     0.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     90.0,
+     48.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.03
+   },
+   {
+    "arm_deg": [
+     -130.0,
+     -8.0,
+     -150.0,
+     86.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     90.0,
+     48.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.08
+   },
+   {
+    "arm_deg": [
+     -130.0,
+     -8.0,
+     -150.0,
+     176.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     90.0,
+     48.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.05
+   },
+   {
+    "arm_deg": [
+     -130.0,
+     -8.0,
+     0.0,
+     -56.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     90.0,
+     48.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.02
+   }
+  ]
+ },
+ "R": {
+  "n_cap_under7": 142,
+  "n_cap_under3": 142,
+  "of_which_bare_arm_also_under3": 142,
+  "head_pitch_range_needed_deg": [
+   6.0,
+   48.0
+  ],
+  "head_yaw_range_needed_deg": [
+   -90.0,
+   -60.0
+  ],
+  "worst": [
+   {
+    "arm_deg": [
+     -150.0,
+     8.0,
+     -150.0,
+     -56.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     -80.0,
+     6.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.03
+   },
+   {
+    "arm_deg": [
+     -150.0,
+     8.0,
+     -150.0,
+     0.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     -80.0,
+     6.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.03
+   },
+   {
+    "arm_deg": [
+     -150.0,
+     8.0,
+     -150.0,
+     86.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     -80.0,
+     6.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.03
+   },
+   {
+    "arm_deg": [
+     -150.0,
+     8.0,
+     -150.0,
+     176.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     -80.0,
+     6.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.02
+   },
+   {
+    "arm_deg": [
+     -150.0,
+     8.0,
+     0.0,
+     -56.0
+    ],
+    "cap_mm": 0.04,
+    "head_pose_yaw_pitch_deg": [
+     -80.0,
+     6.0
+    ],
+    "bare_H2_arm_to_head_mm": 0.02
+   }
+  ]
+ }
+}
